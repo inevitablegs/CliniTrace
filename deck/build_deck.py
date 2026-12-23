@@ -281,7 +281,7 @@ def slide_tech(sl):
             ("Backend", "FastAPI, Pydantic schemas, hash-chained audit log, role-based access"),
             ("Frontend", "Next.js 16 + React 19, Tailwind CSS"),
             ("AI / NLP", "Rules + own ConText-style negation; DeBERTa-v3 NLI (ONNX, CPU); Gemini 2.5 Flash optional, strict JSON"),
-            ("OCR", "RapidOCR (PP-OCR, on this computer) or Vertex AI Gemini 3.5 Flash (online)"),
+            ("OCR", "RapidOCR (PP-OCR, on CPU) or Vertex AI Gemini 3.5 Flash (online); both live in the demo"),
             ("Data", "Own synthetic generator; FHIR / CSV / notes; SQLite fact store + BM25; YAML alert rules"),
             ("Hardware", "Standard laptop, CPU only; fully offline mode (rules + local OCR)")]
     for i, (a, b) in enumerate(rows):
@@ -329,7 +329,7 @@ def slide_tech(sl):
         P(("Code: ", {"bold": True, "italic": False, "color": NAVY}),
           (REPO_URL.replace("https://", ""), {"italic": False, "color": "1D4ED8", "link": REPO_URL, "size": 9.5}))],
        size=10, italic=True, color=GREY, margin=(0, 0))
-    footer(sl, "Screenshot of the running prototype on synthetic data. Hosted AI (Gemini, Vertex AI) is used only with synthetic or de-identified records.")
+    footer(sl, "Screenshot on synthetic data. The live demo offers local and Vertex AI OCR (rate-limited); hosted AI is used only with synthetic or de-identified records.")
 
 
 def slide_feas(sl):
@@ -547,7 +547,7 @@ def slide_limits(sl):
     # 1425x818 crop at 6.3in wide -> 3.62in tall: ends ~5.62
     box(sl, 0.5, 5.78, 6.3, 1.27, fillc=BLUE_F, line="9DB3D1", lw=1, radius=0.05, name="OCR facts",
         paras=[P(("Local OCR (RapidOCR, CPU): ", {"bold": True, "color": NAVY}), "most lines 97-100% confidence, 1-3 s per file.", after=3),
-               P(("Handwriting test: ", {"bold": True, "color": RED}), 'local OCR read "Glycomet" as "Glycome+" at 100% confidence; Vertex AI (Gemini 3.5 Flash) read it correctly in 14 s.', after=3),
+               P(("Handwriting test: ", {"bold": True, "color": RED}), 'local OCR read "Glycomet" as "Glycome+" at 100% confidence; Vertex AI (Gemini 3.5 Flash) read it correctly (try it in the live demo).', after=3),
                P(("So: ", {"bold": True, "color": NAVY}), "every line keeps its confidence, weak lines hold the claim, and the transcript is reviewed beside the original.")],
         size=10.5, anchor="t", margin=(0.14, 0.06))
 
@@ -572,7 +572,7 @@ def slide_limits(sl):
           P("Extractor and grader share one drug lexicon.", bullet="C98A0B", after=2),
           P("Gemini returned HTTP 503 errors: LLM figures cover only 11 patients.", bullet="C98A0B")],
          "Limits card")
-    footer(sl, "Online OCR and LLM calls are used only with synthetic or de-identified records, and every Vertex AI upload is audit-logged.")
+    footer(sl, "Live demo: local and Vertex AI OCR, Vertex capped at 5 files per visitor per hour. Online calls use synthetic records only and are audit-logged.")
 
 
 def duplicate_blank(prs, src_idx):

@@ -12,14 +12,14 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Literal, Optional
 
-from fastapi import Depends, FastAPI, File, Form, Header, HTTPException, Query, UploadFile
+from fastapi import Depends, FastAPI, File, Form, Header, HTTPException, Query, Request, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from starlette.concurrency import run_in_threadpool
 from pydantic import BaseModel
 
-from clinitrace import audit
+from clinitrace import audit, ratelimit
 from clinitrace.compose.llm import compose_llm
 from clinitrace.compose.template import compose_template
 from clinitrace.config import OCR_MIN_CONF, PUBLIC_DEMO, ROOT, SAMPLE_DIR
@@ -161,8 +161,8 @@ def timeline(pid: str, u: str = Depends(user)) -> dict[str, Any]:
 
 
 @app.get("/api/patients/{pid}/summary")
-def summary(pid: str, view: Literal["30s", "2min", "full"] = "2min", mode: Literal["template", "llm"] = "template",
-            refresh: bool = False, u: str = Depends(user)) -> dict[str, Any]:
+def summary(request: Request, pid: str, view: Literal["30s", "2min", "full"] = "2min",
+            mode: Literal["template", "llm"] = "template", refresh: bool = False, u: str = Depends(user)) -> dict[str, Any]:
     need(u, "summary:read")
     if mode == "llm":
         need(u, "summary:llm")
@@ -170,6 +170,10 @@ def summary(pid: str, view: Literal["30s", "2min", "full"] = "2min", mode: Liter
     key = f"summary:{mode}:{view}"
     cached = None if refresh else db.load_output(pid, key)
     if cached is None:
+        if mode == "llm" and available():  # a new LLM summary costs a call: count it against the demo's limits
+            msg = ratelimit.take_llm(_client_ip(request))
+            if msg:
+                raise HTTPException(429, msg)
         try:
             claims = compose_llm(rec, view) if mode == "llm" else compose_template(rec, view)
         except LLMUnavailable as e:
@@ -194,10 +198,15 @@ class Ask(BaseModel):
 
 
 @app.post("/api/patients/{pid}/ask")
-def ask(pid: str, body: Ask, u: str = Depends(user)) -> dict[str, Any]:
+def ask(request: Request, pid: str, body: Ask, u: str = Depends(user)) -> dict[str, Any]:
     need(u, "qa:ask")
     rec = record(pid)
-    res = answer(rec, body.question[:500])
+    ip = _client_ip(request)
+    # Most questions are answered by the structured router; only free-text ones reach the LLM. Over the limit,
+    # those fall back to retrieval-only answers instead of failing.
+    res = answer(rec, body.question[:500], use_llm=ratelimit.llm_check(ip) is None)
+    if res["mode"].startswith("rag:"):
+        ratelimit.take_llm(ip)
     audit.log(u, "ask", pid, {"question": body.question[:500], "intent": res["intent"], "mode": res["mode"],
                               "abstained": res["abstained"], "answer": [c["text"] for c in res["claims"]]})
     return {**res, "disclaimer": DISCLAIMER}
@@ -268,6 +277,22 @@ def _alert_keys(rec: Optional[dict[str, Any]]) -> set[tuple[str, str]]:
     return {(a["rule"], a.get("subject", "")) for a in (rec or {}).get("alerts", [])}
 
 
+def _client_ip(request: Request) -> str:
+    # Cloud Run (and most proxies) put the visitor first in X-Forwarded-For
+    fwd = request.headers.get("x-forwarded-for", "")
+    return fwd.split(",")[0].strip() or (request.client.host if request.client else "unknown")
+
+
+def _vertex_quota(request: Request, ocr: str, files: list[UploadFile]) -> None:
+    """Online OCR costs money per call: refuse the whole upload (HTTP 429) if it would pass the demo's limits."""
+    if ocr != "vertex":
+        return
+    n = sum(Path(f.filename or "").suffix.lower() in (ocr_mod.IMAGE_EXT | {".pdf"}) for f in files)
+    msg = ratelimit.take_vertex(_client_ip(request), n)
+    if msg:
+        raise HTTPException(429, msg)
+
+
 async def _ingest(pid: str, files: list[UploadFile], u: str, ocr: str, doc_date: Optional[str], title: Optional[str]) -> dict[str, Any]:
     if ocr not in ("local", "vertex"):
         raise HTTPException(400, "ocr must be 'local' or 'vertex'")
@@ -285,7 +310,7 @@ async def _ingest(pid: str, files: list[UploadFile], u: str, ocr: str, doc_date:
             report.append({"status": "ok", **r})
             audit.log(u, "upload", pid, {"doc_id": r["doc_id"], "file": r["file"], "kind": r["kind"],
                                          "ocr_engine": (r["ocr"] or {}).get("engine"),
-                                         **({"sent_to": f"Vertex AI project {ocr_mod.VERTEX_PROJECT}"} if r["ocr"] and r["ocr"]["engine"] == "vertex" else {})})
+                                         **({"sent_to": "Vertex AI (Google Cloud)"} if r["ocr"] and r["ocr"]["engine"] == "vertex" else {})})
         except up.UploadError as e:
             report.append({"status": "error", "file": f.filename, "message": str(e)})
             audit.log(u, "upload_failed", pid, {"file": f.filename, "error": str(e)[:200]})
@@ -297,10 +322,11 @@ async def _ingest(pid: str, files: list[UploadFile], u: str, ocr: str, doc_date:
 
 
 @app.post("/api/patients")
-async def create_patient(name: str = Form(...), age: Optional[int] = Form(None), sex: str = Form(""), uhid: str = Form(""),
-                         ocr: str = Form("local"), doc_date: Optional[str] = Form(None),
+async def create_patient(request: Request, name: str = Form(...), age: Optional[int] = Form(None), sex: str = Form(""),
+                         uhid: str = Form(""), ocr: str = Form("local"), doc_date: Optional[str] = Form(None),
                          files: list[UploadFile] = File(default=[]), u: str = Depends(user)) -> dict[str, Any]:
     need(u, "records:write")
+    _vertex_quota(request, ocr, files)  # before creating anything, so a refused upload leaves no empty patient
     try:
         pid = up.create_patient(name, age, sex, uhid, u)
     except up.UploadError as e:
@@ -322,7 +348,7 @@ def delete_patient(pid: str, u: str = Depends(user)) -> dict[str, Any]:
 
 
 @app.post("/api/patients/{pid}/documents")
-async def add_documents(pid: str, files: list[UploadFile] = File(...), ocr: str = Form("local"),
+async def add_documents(request: Request, pid: str, files: list[UploadFile] = File(...), ocr: str = Form("local"),
                         doc_date: Optional[str] = Form(None), title: Optional[str] = Form(None),
                         u: str = Depends(user)) -> dict[str, Any]:
     need(u, "records:write")
@@ -330,6 +356,7 @@ async def add_documents(pid: str, files: list[UploadFile] = File(...), ocr: str 
         raise HTTPException(404, f"Patient {pid} not found")
     if not files:
         raise HTTPException(400, "No files")
+    _vertex_quota(request, ocr, files)
     return await _ingest(pid, files, u, ocr, doc_date or None, title or None)
 
 

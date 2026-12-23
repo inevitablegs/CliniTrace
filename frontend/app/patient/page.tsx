@@ -72,7 +72,7 @@ function GlanceCard({
       )}
     >
       <div className="flex items-center gap-2.5">
-        <IconTile name={icon} tone={iconTone} className="h-8 w-8 rounded-lg" />
+        <IconTile name={icon} tone={iconTone} size="sm" />
         <h3
           className={cx(
             "min-w-0 flex-1 text-[13px] font-semibold",
@@ -176,7 +176,7 @@ function AtAGlance({ p, goTab }: { p: PatientDetail; goTab: (t: TabKey) => void 
             {alerts.slice(0, 2).map((a) => (
               <li key={a.alert_id} className="flex items-start gap-1.5">
                 <SeverityBadge severity={a.severity} />
-                <span className="line-clamp-2 text-sm leading-snug">{readableDates(a.message)}</span>
+                <span className="line-clamp-3 text-sm leading-snug">{readableDates(a.message)}</span>
               </li>
             ))}
             <More n={alerts.length - 2} />
@@ -335,7 +335,7 @@ function Workspace({ patient, version, reload }: { patient: PatientDetail; versi
             </Link>
             <div className="rise-in mt-2 flex flex-wrap items-center gap-4 rounded-3xl border border-slate-200/80 bg-white/90 p-4 shadow-[0_1px_2px_rgb(15_23_42/0.04),0_8px_24px_-8px_rgb(15_23_42/0.08)] backdrop-blur sm:p-5 dark:border-slate-800 dark:bg-slate-900/80">
               <Avatar name={m.name} size="lg" />
-              <div className="min-w-0 flex-1">
+              <div className="min-w-[12rem] flex-1">
                 <h1 className="flex flex-wrap items-center gap-2 text-2xl font-semibold tracking-tight sm:text-[28px]">
                   {m.name}
                   {uploaded ? <Badge tone="indigo">Uploaded</Badge> : <Badge>Synthetic demo</Badge>}
@@ -344,7 +344,7 @@ function Workspace({ patient, version, reload }: { patient: PatientDetail; versi
                   {[m.age != null ? `${m.age} years` : "", sexLabel(m.sex), m.uhid ? `UHID ${m.uhid}` : ""]
                     .filter(Boolean)
                     .map((x) => (
-                      <span key={x} className="rounded-full bg-slate-100 px-2.5 py-0.5 text-slate-700 dark:bg-slate-800 dark:text-slate-300">
+                      <span key={x} className="whitespace-nowrap rounded-full bg-slate-100 px-2.5 py-0.5 text-slate-700 dark:bg-slate-800 dark:text-slate-300">
                         {x}
                       </span>
                     ))}
@@ -362,7 +362,7 @@ function Workspace({ patient, version, reload }: { patient: PatientDetail; versi
                 </p>
               </div>
               {canWrite && (
-                <button className={btn.primary} onClick={() => setAdding(true)}>
+                <button className={cx(btn.primary, "w-full justify-center sm:w-auto")} onClick={() => setAdding(true)}>
                   <Icon name="plus" className="h-4 w-4" strokeWidth={2.2} />
                   Add records
                 </button>

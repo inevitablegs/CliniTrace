@@ -23,7 +23,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Optional
 
-from clinitrace.config import OCR_MAX_PAGES, OCR_PDF_DPI, VERTEX_MODEL, VERTEX_PROJECT
+from clinitrace.config import OCR_MAX_PAGES, OCR_PDF_DPI, VERTEX_MAX_PAGES, VERTEX_MODEL
 
 IMAGE_EXT = {".png", ".jpg", ".jpeg", ".webp", ".tif", ".tiff", ".bmp"}
 UNSURE_MARKERS = ("[?]", "[illegible]")
@@ -46,6 +46,12 @@ def local_available() -> bool:
         return False
 
 
+def vertex_limits() -> dict[str, int]:
+    from clinitrace.config import VERTEX_LIMIT_PER_DAY, VERTEX_LIMIT_PER_IP_HOUR, VERTEX_MAX_PAGES
+
+    return {"per_visitor_hour": VERTEX_LIMIT_PER_IP_HOUR, "per_day": VERTEX_LIMIT_PER_DAY, "max_pages": VERTEX_MAX_PAGES}
+
+
 def engines() -> dict[str, Any]:
     from clinitrace import gcp
 
@@ -53,9 +59,10 @@ def engines() -> dict[str, Any]:
         "default": "local",
         "local": {"available": local_available(), "name": "RapidOCR (on this machine)",
                   "note": "Nothing leaves this computer. Best on printed text; weak on handwriting."},
-        "vertex": {"available": gcp.configured(), "name": f"Vertex AI {VERTEX_MODEL}", "project": VERTEX_PROJECT,
-                   "note": f"Sends the file to Google Cloud project {VERTEX_PROJECT}. Better on handwriting and "
-                           "photos; use only synthetic or de-identified records."},
+        "vertex": {"available": gcp.configured(), "name": f"Vertex AI {VERTEX_MODEL}",
+                   "note": "Sends the file to Google Cloud (Vertex AI). Better on handwriting and "
+                           "photos; use only synthetic or de-identified records.",
+                   "limits": vertex_limits()},
     }
 
 
@@ -220,8 +227,13 @@ def _vertex(path: Path) -> dict[str, Any]:
             n_pages = len(PdfReader(str(path)).pages)
         except Exception:  # noqa: BLE001
             pass
+        if VERTEX_MAX_PAGES and n_pages > VERTEX_MAX_PAGES:
+            raise OCRError(f"Online OCR in this demo reads PDFs of up to {VERTEX_MAX_PAGES} pages "
+                           f"(this one has {n_pages}); use local OCR")
     else:
         pages = _page_images(path)
+        if VERTEX_MAX_PAGES and len(pages) > VERTEX_MAX_PAGES:
+            raise OCRError(f"Online OCR in this demo reads up to {VERTEX_MAX_PAGES} pages per file; use local OCR")
         n_pages = len(pages)
         for img in pages:
             buf = io.BytesIO()
@@ -242,7 +254,7 @@ def _vertex(path: Path) -> dict[str, Any]:
         s = str(ln).rstrip()
         # no per-line scores from an LLM: lines it marked unsure get a low score, others none
         lines.append({"text": s, "conf": 0.5 if any(m in s for m in UNSURE_MARKERS) else None})
-    return {"engine": "vertex", "model": f"Vertex AI {model}", "project": VERTEX_PROJECT, "pages": n_pages,
+    return {"engine": "vertex", "model": f"Vertex AI {model}", "pages": n_pages,
             "handwritten": bool(data.get("handwritten")), "lines": lines}
 
 

@@ -56,7 +56,7 @@ export function SummaryTab({ patientId }: { patientId: string }) {
 
   return (
     <div className="space-y-4">
-      <div className="flex flex-wrap items-center gap-3">
+      <div className="flex flex-wrap items-center gap-3 rounded-2xl border border-slate-200/80 bg-white/80 p-2.5 shadow-sm backdrop-blur dark:border-slate-800 dark:bg-slate-900/80">
         <SegmentedControl label="Summary length" options={VIEWS} value={view} onChange={setView} />
         <SegmentedControl
           label="Summary mode"
@@ -78,13 +78,13 @@ export function SummaryTab({ patientId }: { patientId: string }) {
           <button
             onClick={() => load(view, mode, true)}
             disabled={entry?.loading}
-            className="rounded border border-slate-300 px-2 py-1 text-xs font-medium hover:bg-slate-100 disabled:opacity-50 dark:border-slate-700 dark:hover:bg-slate-800"
+            className="rounded-full border border-slate-300 px-3 py-1 text-xs font-medium hover:bg-slate-100 disabled:opacity-50 dark:border-slate-700 dark:hover:bg-slate-800"
           >
             Regenerate
           </button>
         )}
         {data && (
-          <span className="text-xs text-slate-500 dark:text-slate-400">
+          <span className="ml-auto pr-1 text-xs text-slate-500 dark:text-slate-400">
             {data.model === "template" ? "Template" : data.model} {data.generated_at && `· generated ${formatTimestamp(data.generated_at)}`}
           </span>
         )}

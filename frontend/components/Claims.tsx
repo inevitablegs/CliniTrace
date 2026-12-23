@@ -5,7 +5,20 @@ import { SUMMARY_SECTIONS, sectionTitle, titleCase } from "@/lib/format";
 import type { Claim, Coverage } from "@/lib/types";
 import { EvidenceChips } from "./Chips";
 import { CheckList } from "./FactBits";
+import { IconTile, type IconName, type TileTone } from "./icons";
 import { Badge, CheckIcon, WarnIcon, cx } from "./ui";
+
+const SECTION_STYLE: Record<string, [IconName, TileTone]> = {
+  snapshot: ["stethoscope", "teal"],
+  allergies: ["allergy", "red"],
+  problems: ["heart", "rose"],
+  medications: ["pill", "violet"],
+  changes: ["sparkles", "indigo"],
+  labs: ["flask", "sky"],
+  pending: ["clock", "amber"],
+  social: ["users", "emerald"],
+  history: ["file", "slate"],
+};
 
 const CHECK_HELP: Record<string, string> = {
   citation: "Cites a source sentence",
@@ -111,23 +124,36 @@ export function ClaimSections({ claims, sections }: { claims: Claim[]; sections?
   const extra = Array.from(new Set(claims.map((c) => c.section))).filter((s) => !known.includes(s));
   const order = (sections ?? known).concat(sections ? [] : extra);
   return (
-    <div className="space-y-6">
+    <div className="grid gap-4">
       {order.map((key) => {
         const items = claims.filter((c) => c.section === key);
         if (items.length === 0) return null;
         const checked = items.filter((c) => c.status === "verified").length;
         return (
-          <section key={key}>
-            <h3 className="mb-2 flex items-baseline gap-2 border-b border-slate-100 pb-1 dark:border-slate-800">
-              <span className="text-sm font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-300">
-                {sectionTitle(key)}
-              </span>
-              <span className="text-xs text-slate-400">
-                {items.length} {items.length === 1 ? "statement" : "statements"}
-                {checked === items.length ? ", all checked" : `, ${checked} checked`}
+          <section
+            key={key}
+            className="rise-in rounded-2xl border border-slate-200/80 bg-white p-4 shadow-[0_1px_2px_rgb(15_23_42/0.04),0_4px_16px_-6px_rgb(15_23_42/0.08)] sm:p-5 dark:border-slate-800 dark:bg-slate-900"
+          >
+            <h3 className="mb-3 flex flex-wrap items-center gap-2.5">
+              <IconTile
+                name={(SECTION_STYLE[key] ?? ["file", "slate"])[0]}
+                tone={(SECTION_STYLE[key] ?? ["file", "slate"])[1]}
+                size="sm"
+              />
+              <span className="font-semibold text-slate-800 dark:text-slate-100">{sectionTitle(key)}</span>
+              <span
+                className={cx(
+                  "ml-auto inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-xs font-medium",
+                  checked === items.length
+                    ? "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300"
+                    : "bg-amber-50 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300",
+                )}
+              >
+                <CheckIcon className="h-3 w-3" />
+                {checked === items.length ? `${items.length} checked` : `${checked} of ${items.length} checked`}
               </span>
             </h3>
-            <ul className="space-y-2 text-base">
+            <ul className="space-y-2.5 text-[15px] [&>li]:border-t [&>li]:border-slate-100 [&>li]:pt-2.5 [&>li:first-child]:border-0 [&>li:first-child]:pt-0 dark:[&>li]:border-slate-800">
               {items.map((c) => (
                 <ClaimRow key={c.claim_id} claim={c} />
               ))}
@@ -143,9 +169,17 @@ export function CoverageBar({ coverage, held = 0 }: { coverage: Coverage; held?:
   const pct = coverage.required > 0 ? Math.round((coverage.covered / coverage.required) * 100) : 100;
   const complete = coverage.covered >= coverage.required;
   return (
-    <div className="rounded-lg border border-slate-200 bg-white px-4 py-3 dark:border-slate-800 dark:bg-slate-900">
+    <div
+      className={cx(
+        "rounded-2xl border px-4 py-3.5 shadow-sm",
+        complete
+          ? "border-emerald-200 bg-gradient-to-r from-emerald-50 to-white dark:border-emerald-900 dark:from-emerald-950/40 dark:to-slate-900"
+          : "border-amber-200 bg-gradient-to-r from-amber-50 to-white dark:border-amber-900 dark:from-amber-950/30 dark:to-slate-900",
+      )}
+    >
       <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
-        <span className="font-medium">
+        <span className="inline-flex items-center gap-1.5 font-semibold">
+          {complete && <CheckIcon className="text-emerald-600" />}
           {complete
             ? `All ${coverage.required} must-show items are in this summary`
             : `${coverage.covered} of ${coverage.required} must-show items are in this summary`}
@@ -154,8 +188,11 @@ export function CoverageBar({ coverage, held = 0 }: { coverage: Coverage; held?:
           <span className="text-xs text-slate-500">Omission rate {(coverage.omission_rate * 100).toFixed(1)}%</span>
         )}
       </div>
-      <div className="mt-2 h-2 overflow-hidden rounded bg-slate-200 dark:bg-slate-800">
-        <div className={cx("h-full rounded", complete ? "bg-emerald-600" : "bg-amber-500")} style={{ width: `${pct}%` }} />
+      <div className="mt-2.5 h-2.5 overflow-hidden rounded-full bg-white ring-1 ring-slate-200 dark:bg-slate-800 dark:ring-slate-700">
+        <div
+          className={cx("h-full rounded-full bg-gradient-to-r", complete ? "from-emerald-500 to-teal-500" : "from-amber-400 to-amber-500")}
+          style={{ width: `${pct}%` }}
+        />
       </div>
       {coverage.missing.length > 0 && (
         <div className="mt-2 text-sm text-amber-800 dark:text-amber-300">
@@ -173,7 +210,7 @@ export function CoverageBar({ coverage, held = 0 }: { coverage: Coverage; held?:
 export function HeldForReview({ claims, label = "Held for review" }: { claims: Claim[]; label?: string }) {
   if (claims.length === 0) return null;
   return (
-    <details className="group rounded-lg border border-amber-300 bg-amber-50/60 dark:border-amber-900 dark:bg-amber-950/20">
+    <details className="group rounded-2xl border border-amber-300 bg-amber-50/60 dark:border-amber-900 dark:bg-amber-950/20">
       <summary className="flex cursor-pointer list-none flex-wrap items-center gap-2 px-4 py-2.5 text-sm font-medium text-amber-900 dark:text-amber-200">
         <WarnIcon />
         {label} ({claims.length})

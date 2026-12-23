@@ -298,7 +298,7 @@ export interface OcrEngineInfo {
   available: boolean;
   name: string;
   note: string;
-  project?: string;
+  limits?: { per_visitor_hour: number; per_day: number; max_pages: number };
 }
 
 export interface OcrInfo {

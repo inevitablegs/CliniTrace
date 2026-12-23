@@ -13,7 +13,8 @@ AUDIT_PATH = Path(os.environ.get("CLINITRACE_AUDIT", ROOT / "out" / "audit.jsonl
 CACHE_DIR = Path(os.environ.get("CLINITRACE_CACHE", ROOT / "out" / "llm_cache"))
 NLI_MODEL_DIR = Path(os.environ.get("CLINITRACE_NLI_DIR", ROOT / "models" / "nli-deberta-v3-xsmall"))
 
-# LLM: "gemini" (hosted, synthetic data only) or "none" (fully deterministic/offline).
+# LLM: "gemini" (Gemini API key), "vertex" (Gemini on Vertex AI, see VERTEX_* below) or "none"
+# (fully deterministic/offline). Hosted LLMs are used with synthetic data only.
 LLM_PROVIDER = os.environ.get("CLINITRACE_LLM", "gemini" if os.environ.get("GEMINI_API_KEY") else "none")
 GEMINI_MODEL = os.environ.get("CLINITRACE_GEMINI_MODEL", "gemini-2.5-flash")
 # tried in order when the primary model is overloaded (HTTP 429/503)
@@ -48,3 +49,13 @@ VERTEX_LOCATION = os.environ.get("CLINITRACE_VERTEX_LOCATION", "global")
 VERTEX_MODEL = os.environ.get("CLINITRACE_VERTEX_MODEL", "gemini-3.5-flash")
 VERTEX_FALLBACKS = [m for m in os.environ.get("CLINITRACE_VERTEX_FALLBACKS", "gemini-3-flash-preview").split(",") if m]
 VERTEX_TIMEOUT_S = float(os.environ.get("CLINITRACE_VERTEX_TIMEOUT", "180"))
+# Online-OCR rate limits (files sent to Vertex AI). On by default in the public demo; 0 = no limit.
+VERTEX_LIMIT_PER_IP_HOUR = int(os.environ.get("CLINITRACE_VERTEX_LIMIT_PER_IP_HOUR", "5" if PUBLIC_DEMO else "0"))
+VERTEX_LIMIT_PER_DAY = int(os.environ.get("CLINITRACE_VERTEX_LIMIT_PER_DAY", "60" if PUBLIC_DEMO else "0"))
+VERTEX_MAX_PAGES = int(os.environ.get("CLINITRACE_VERTEX_MAX_PAGES", "4" if PUBLIC_DEMO else "0"))
+# LLM via Vertex AI (CLINITRACE_LLM=vertex); defaults to the OCR model (Gemini 2.5 is not served there any more).
+VERTEX_LLM_MODEL = os.environ.get("CLINITRACE_VERTEX_LLM_MODEL", VERTEX_MODEL)
+VERTEX_LLM_FALLBACKS = [m for m in os.environ.get("CLINITRACE_VERTEX_LLM_FALLBACKS", ",".join(VERTEX_FALLBACKS)).split(",") if m]
+# LLM calls (new summaries and free-text Q&A answers) per visitor per hour / per day. 0 = no limit.
+LLM_LIMIT_PER_IP_HOUR = int(os.environ.get("CLINITRACE_LLM_LIMIT_PER_IP_HOUR", "20" if PUBLIC_DEMO else "0"))
+LLM_LIMIT_PER_DAY = int(os.environ.get("CLINITRACE_LLM_LIMIT_PER_DAY", "300" if PUBLIC_DEMO else "0"))

@@ -164,3 +164,21 @@ def test_public_demo_caps(client, monkeypatch):
     r = c.post("/api/patients", headers=DR, data={"name": "One Too Many"})
     assert r.status_code == 400 and "at most" in r.json()["detail"]
     c.delete(f"/api/patients/{pid}", headers=DR)
+
+
+def test_vertex_rate_limit_refuses_before_creating(client, monkeypatch):
+    from clinitrace import ratelimit
+
+    c, _ = client
+    monkeypatch.setattr(ratelimit, "VERTEX_LIMIT_PER_IP_HOUR", 1)
+    ratelimit.reset()
+    before = len(c.get("/api/patients", headers=DR).json())
+    r = c.post("/api/patients", headers={**DR, "X-Forwarded-For": "9.9.9.9"}, data={"name": "Too Many", "ocr": "vertex"},
+               files=_files("01_lab_report_printed.png", "02_prescription_photo.jpg"))
+    assert r.status_code == 429 and "per visitor per hour" in r.json()["detail"]
+    assert len(c.get("/api/patients", headers=DR).json()) == before
+    # local OCR is never limited
+    r = c.post("/api/patients/P005/documents", headers={**DR, "X-Forwarded-For": "9.9.9.9"}, data={"ocr": "local"},
+               files=[("files", ("k.csv", b"test,value,unit,date\nK,4.1,mmol/L,2026-12-01\n"))])
+    assert r.status_code == 200
+    ratelimit.reset()

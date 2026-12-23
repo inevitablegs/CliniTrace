@@ -7,6 +7,7 @@ import { useSource } from "@/lib/source";
 import type { TimelineEvent } from "@/lib/types";
 import { EvidenceChips } from "../Chips";
 import { EmptyState, ErrorBox, Skeleton, cx } from "../ui";
+import { Icon } from "../icons";
 
 const KIND_STYLE: Record<string, { dot: string; chip: string; label: string }> = {
   encounter: { dot: "bg-slate-500", chip: "border-slate-400 text-slate-700 dark:text-slate-300", label: "Encounters" },
@@ -109,8 +110,8 @@ export function TimelineTab({ patientId }: { patientId: string }) {
 
   return (
     <div className="space-y-4">
-      <div className="flex flex-wrap items-center gap-2">
-        <span className="text-xs font-medium text-slate-500">Show:</span>
+      <div className="flex flex-wrap items-center gap-2 rounded-2xl border border-slate-200/80 bg-white/80 p-3 shadow-sm backdrop-blur dark:border-slate-800 dark:bg-slate-900/80">
+        <span className="text-xs font-semibold uppercase tracking-wider text-slate-400">Show</span>
         {kinds.map((k) => {
           const st = KIND_STYLE[k] ?? FALLBACK;
           const on = !hidden.has(k);
@@ -121,7 +122,7 @@ export function TimelineTab({ patientId }: { patientId: string }) {
               onClick={() => toggle(k)}
               aria-pressed={on}
               className={cx(
-                "inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 text-xs font-medium",
+                "inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-xs font-medium transition",
                 on ? st.chip : "border-slate-200 text-slate-400 line-through dark:border-slate-800",
               )}
             >
@@ -132,7 +133,7 @@ export function TimelineTab({ patientId }: { patientId: string }) {
         })}
         <button
           onClick={() => setNewestFirst((v) => !v)}
-          className="ml-auto rounded border border-slate-300 px-2 py-0.5 text-xs font-medium hover:bg-slate-100 dark:border-slate-700 dark:hover:bg-slate-800"
+          className="ml-auto rounded-full border border-slate-300 bg-white px-3 py-1 text-xs font-medium hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-900 dark:hover:bg-slate-800"
         >
           {newestFirst ? "Newest first" : "Oldest first"}
         </button>
@@ -140,14 +141,16 @@ export function TimelineTab({ patientId }: { patientId: string }) {
 
       {groups.length === 0 && <EmptyState>All event types are hidden.</EmptyState>}
 
-      <ol className="relative ml-3 border-l-2 border-slate-200 dark:border-slate-800">
+      <ol className="relative ml-3 border-l-2 border-dashed border-teal-200 dark:border-teal-900">
         {groups.map((g) => (
-          <li key={g.date || "undated"} className="mb-5 ml-6">
-            <div className="absolute -left-[7px] mt-1.5 h-3 w-3 rounded-full border-2 border-white bg-slate-400 dark:border-slate-950" />
-            <h3 className="text-sm font-semibold text-slate-800 dark:text-slate-200">
+          <li key={g.date || "undated"} className="rise-in mb-5 ml-6">
+            <div className="absolute -left-[9px] mt-3 h-4 w-4 rounded-full border-[3px] border-white bg-gradient-to-br from-teal-500 to-teal-700 shadow ring-1 ring-teal-200 dark:border-slate-950 dark:ring-teal-900" />
+            <div className="rounded-2xl border border-slate-200/80 bg-white p-3.5 shadow-[0_1px_2px_rgb(15_23_42/0.04),0_4px_14px_-6px_rgb(15_23_42/0.08)] dark:border-slate-800 dark:bg-slate-900">
+            <h3 className="inline-flex items-center gap-1.5 rounded-full bg-slate-100 px-2.5 py-0.5 text-sm font-semibold text-slate-800 dark:bg-slate-800 dark:text-slate-200">
+              <Icon name="calendar" className="h-3.5 w-3.5 text-teal-600" />
               {g.date ? formatDate(g.date) : "Undated"}
             </h3>
-            <ul className="mt-1.5 space-y-1.5">
+            <ul className="mt-2.5 space-y-2">
               {g.events.map((e, i) => {
                 const st = KIND_STYLE[e.kind] ?? FALLBACK;
                 return (
@@ -173,6 +176,7 @@ export function TimelineTab({ patientId }: { patientId: string }) {
                 );
               })}
             </ul>
+            </div>
           </li>
         ))}
       </ol>

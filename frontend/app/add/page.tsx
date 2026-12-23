@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { Uploader, type NewPatientFields } from "@/components/Uploader";
+import { IconTile } from "@/components/icons";
 import { Card, btn, cx } from "@/components/ui";
 import { RequireUser } from "@/components/UserPicker";
 
@@ -37,7 +38,10 @@ function AddPatient() {
       </p>
 
       <Card className="mt-5 p-5">
-        <h2 className="font-semibold">1. Patient details</h2>
+        <h2 className="flex items-center gap-2.5 font-semibold">
+          <IconTile name="user" tone="teal" size="sm" />
+          1. Patient details
+        </h2>
         {created ? (
           <p className="mt-2 text-sm">
             <span className="font-medium">{f.name}</span>
@@ -78,7 +82,10 @@ function AddPatient() {
       </Card>
 
       <Card className="mt-4 p-5">
-        <h2 className="mb-3 font-semibold">2. Records</h2>
+        <h2 className="mb-3 flex items-center gap-2.5 font-semibold">
+          <IconTile name="upload" tone="indigo" size="sm" />
+          2. Records
+        </h2>
         <Uploader newPatient={f} validate={validate} onComplete={(pid) => setCreated(pid)} submitLabel={undefined} />
       </Card>
     </div>

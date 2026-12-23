@@ -83,6 +83,7 @@ export function friendlyError(err: unknown): string {
     if (err.status === 403) return `Your role does not have access to this. (${err.detail})`;
     if (err.status === 404) return err.detail || "Not found.";
     if (err.status === 503) return err.detail || "Service temporarily unavailable.";
+    if (err.status === 429) return err.detail || "Too many requests. Please wait and try again.";
     if (err.status === 0) return err.detail;
     return `The server returned an error (${err.status}). ${err.detail}`;
   }

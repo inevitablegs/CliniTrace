@@ -61,7 +61,9 @@ python -m uvicorn clinitrace.api:app --port 8000              # open http://loca
 Demo users (pick one on the first screen): `dr.mehta` (doctor), `nurse.asha` (nurse), `qa.admin` (quality reviewer).
 
 LLM: set `GEMINI_API_KEY` to enable the LLM composer, LLM Q&A and LLM extraction (default model
-`gemini-2.5-flash`, with fallbacks). Set `CLINITRACE_LLM=none` for a fully offline, deterministic run:
+`gemini-2.5-flash`, with fallbacks). Or set `CLINITRACE_LLM=vertex` to use Gemini on Vertex AI instead (same
+auth as online OCR; model `CLINITRACE_VERTEX_LLM_MODEL`, default `gemini-3.5-flash`); the public demo does this, with
+`CLINITRACE_LLM_LIMIT_PER_IP_HOUR` / `CLINITRACE_LLM_LIMIT_PER_DAY` limits. Set `CLINITRACE_LLM=none` for a fully offline, deterministic run:
 the template composer, rule-based Q&A, alerts and verifier all work without any network.
 
 Evaluate: `python -m clinitrace.eval.run` writes `out/eval/report.json` and `out/eval/report.md`.
@@ -79,9 +81,11 @@ Photos and image-only PDFs are OCR'd once, at upload time, with the engine the u
 | engine | where it runs | strengths | confidence |
 |---|---|---|---|
 | **Local** (default): RapidOCR, PP-OCR models on onnxruntime | this machine; nothing leaves it | printed text, typed prescriptions | per line |
-| **Online**: Gemini `gemini-3.5-flash` on Vertex AI, project `aaroca-staging` | Google Cloud; **the file is sent there** | handwriting, photos, messy layouts | none; unsure words marked `[?]` |
+| **Online**: Gemini `gemini-3.5-flash` on Vertex AI, in your Google Cloud project | Google Cloud; **the file is sent there** | handwriting, photos, messy layouts | none; unsure words marked `[?]` |
 
-Vertex auth uses your gcloud login (`gcloud auth login`), or `VERTEX_ACCESS_TOKEN`. Project, region
+Vertex auth uses your gcloud login (`gcloud auth login`), `VERTEX_ACCESS_TOKEN`, or on Cloud Run the
+service account's token. Rate limits for public hosting: `CLINITRACE_VERTEX_LIMIT_PER_IP_HOUR`,
+`CLINITRACE_VERTEX_LIMIT_PER_DAY`, `CLINITRACE_VERTEX_MAX_PAGES` (on by default when `CLINITRACE_PUBLIC_DEMO=1`). Project, region
 and model can be changed with `CLINITRACE_VERTEX_PROJECT`, `CLINITRACE_VERTEX_LOCATION`, `CLINITRACE_VERTEX_MODEL`.
 
 Safety around OCR:

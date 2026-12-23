@@ -43,9 +43,15 @@ same generator family as the development data.
 
 ## Differences in this hosted demo (Google Cloud Run)
 
-- **OCR.** Online OCR (Vertex AI) is turned off. Uploads are read by RapidOCR running in this container,
-  which is good on printed text and weak on handwriting.
-- **LLM.** Summaries use the deterministic template. The optional Gemini path needs an API key and is off here.
+- **OCR.** Local OCR (RapidOCR in this container) is the default: good on printed text, weak on handwriting.
+  Online OCR (Gemini on Vertex AI) is also on, for handwriting and phone photos (try
+  `04_prescription_handwritten.jpg`). It is rate-limited: 5 files per visitor per hour, 4 pages per file,
+  and a daily cap for the whole demo. Upload only synthetic documents, since online OCR sends the file to Google Cloud.
+- **LLM.** The template summary is the default. Switch the Summary tab to **LLM** (signed in as the doctor) for a
+  summary written by Gemini 3.5 Flash on Vertex AI; every sentence still goes through the same verifier, and
+  sentences that fail a check are held for review. Free-text questions in **Ask** use it too. Limits: 20 LLM calls
+  per visitor per hour and a daily cap; cached summaries do not count. Our evaluation figures for the LLM path
+  were measured with Gemini 2.5 Flash, so treat the hosted LLM as a preview of that path.
 - **Upload limits.** At most 40 new patients, 12 uploaded files per patient, and 25 MB per file.
 
 Decision-support prototype only: a qualified clinician must review every output. Not clinically validated.

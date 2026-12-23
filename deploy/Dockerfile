@@ -7,8 +7,9 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     PIP_NO_CACHE_DIR=1 \
     PORT=7860 \
     PYTHONPATH=/app \
-    # Public demo: online OCR (Vertex AI) is off; uploads are read by local OCR only.
-    CLINITRACE_VERTEX_PROJECT= \
+    # Public demo: upload caps; rate-limited online OCR and LLM summaries/Q&A, both Gemini on Vertex AI
+    # via the Cloud Run service account.
+    CLINITRACE_LLM=vertex \
     CLINITRACE_PUBLIC_DEMO=1
 
 RUN apt-get update \

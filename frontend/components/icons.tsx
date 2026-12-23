@@ -53,10 +53,27 @@ export function Icon({ name, className, strokeWidth = 1.8 }: { name: IconName; c
 }
 
 /** Icon in a soft coloured rounded square. */
-export function IconTile({ name, tone = "teal", className }: { name: IconName; tone?: TileTone; className?: string }) {
+export function IconTile({
+  name,
+  tone = "teal",
+  size = "md",
+  className,
+}: {
+  name: IconName;
+  tone?: TileTone;
+  size?: "sm" | "md";
+  className?: string;
+}) {
   return (
-    <span className={cx("flex h-9 w-9 shrink-0 items-center justify-center rounded-xl", TILE[tone], className)}>
-      <Icon name={name} className="h-[18px] w-[18px]" />
+    <span
+      className={cx(
+        "flex shrink-0 items-center justify-center",
+        size === "sm" ? "h-8 w-8 rounded-lg" : "h-9 w-9 rounded-xl",
+        TILE[tone],
+        className,
+      )}
+    >
+      <Icon name={name} className={size === "sm" ? "h-4 w-4" : "h-[18px] w-[18px]"} />
     </span>
   );
 }

@@ -63,11 +63,19 @@ export function EngineChooser({
     {
       key: "vertex",
       title: "Google Vertex AI",
-      model: info.public_demo && !info.vertex.available
-        ? "Turned off in the public demo"
-        : `${info.vertex.name}${info.vertex.project ? ` (project ${info.vertex.project})` : ""}`,
+      model: info.public_demo && !info.vertex.available ? "Turned off in the public demo" : info.vertex.name,
       available: info.vertex.available,
-      points: ["Better on handwriting and phone photos", "Sends the file to Google Cloud", "No confidence scores; unsure words marked [?]"],
+      points: [
+        "Better on handwriting and phone photos",
+        "Sends the file to Google Cloud",
+        "No confidence scores; unsure words marked [?]",
+        ...(info.vertex.limits?.per_visitor_hour
+          ? [
+              `Demo limit: ${plural(info.vertex.limits.per_visitor_hour, "file")} per hour` +
+                (info.vertex.limits.max_pages ? `, up to ${info.vertex.limits.max_pages} pages each` : ""),
+            ]
+          : []),
+      ],
     },
   ];
   return (
@@ -128,7 +136,7 @@ export function EngineChooser({
         <div className="mt-3 flex gap-2 rounded-md border border-amber-300 bg-amber-50 px-3 py-2 text-sm text-amber-900 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-100">
           <WarnIcon className="mt-0.5 shrink-0" />
           <span>
-            Files will be sent to Google Cloud{info.vertex.project ? ` (project ${info.vertex.project})` : ""}.{" "}
+            Files will be sent to Google Cloud (Vertex AI).{" "}
             <strong>Use only synthetic or de-identified records.</strong>
           </span>
         </div>
