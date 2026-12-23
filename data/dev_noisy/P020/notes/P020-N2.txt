@@ -1,0 +1,23 @@
+NEPHROLOGY OPD NOTE
+Patient: Rajesh Sharma (SYNTHETIC)    Age/Sex: 52/M    UHID: CT-89434
+Date: 07/04/2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+oedema reduced. generalised weakness.
+
+Investigations:
+S. potassium: 5.8 mmol/L
+
+Diagnosis:
+1. CKD stage 3
+2. Hyperkalemia - mild
+3. Hypertension
+
+Rx:
+Continue Tab. Telmisartan 40mg once daily
+Tab. Istavel 50 mg once daily
+Tab. Amlong dose increased to 10 mg OD
+Tab. Lasix 20 mg once daily
+low potassium diet explained. repeat electrolytes in 1 week.
+Advised: S. electrolytes

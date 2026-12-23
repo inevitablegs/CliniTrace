@@ -1,0 +1,23 @@
+OPD FOLLOW-UP NOTE
+Patient: Pooja Kulkarni (SYNTHETIC)    Age/Sex: 53/F    UHID: CT-63351
+Date: 03 Aug 2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+complaints:
+Mild epigastric discomfort. Did not get HbA1c done.
+
+Examination:
+bp: 136/80 mmhg, pulse: 73/min, spo2: 98% on room air
+
+Diagnosis:
+1. Type 2 DM
+2. HTN
+3. Dyslipidemia
+4. Gastritis
+
+Rx:
+1. continue t. metformin 1000 mg bd
+2. Tab. Telma 40 mg once daily
+3. Continue Tab. Atorva 10 mg at bedtime
+4. Add Tab. Pantocid 40 mg once daily
+investigations advised: hba1c

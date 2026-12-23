@@ -1,0 +1,22 @@
+CARDIOLOGY OPD NOTE
+Patient: Mahesh Reddy (SYNTHETIC)    Age/Sex: 64/M    UHID: CT-99434
+Date: 20/06/2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+No chest pain. Mild cough and sore throat for 3 days, low grade fever.
+
+Examination:
+BP: 122/80 mmHg, Pulse: 68/min, SpO2: 98% on room air
+
+Assessment:
+1. CAD - post PTCA
+2. URTI
+
+Rx:
+Tab. Aspirin 75 mg 1-0-0 - continue
+Tab. Clopilet 75 mg OD
+Tab. Atorvastatin dose reduced to 40 mg 0-0-1
+Tab. Met XL 25 mg once daily - continue
+T. Augmentin 625 mg 1-0-1 x 5 days (new)
+Adv: 2D Echo

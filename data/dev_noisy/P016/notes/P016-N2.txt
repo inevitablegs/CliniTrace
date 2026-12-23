@@ -1,0 +1,23 @@
+OPD FOLLOW-UP NOTE
+Patient: Mahesh Gupta (SYNTHETIC)    Age/Sex: 54/M    UHID: CT-84682
+Date: 05/07/2026
+Consultant: Dr. R. Kale (MD Medicine)
+
+Complaints:
+Came with reports. No fresh complaints.
+
+Examination:
+BP: 138/83 mmHg, Pulse: 75/min, SpO2: 98% on room air
+Lipid profile and KFT reviewed (see lab report).
+
+Assessment:
+1. Type 2 DM
+2. HTN - better controlled
+3. Dyslipidemia - new
+
+Rx:
+Increase T. Metformin to 1000 mg 1-0-1
+T. Telmisartan 40 mg OD
+t. atorvastatin 10 mg hs (new)
+Counselled on smoking cessation.
+Investigations advised: HbA1c

@@ -1,0 +1,20 @@
+OPD FOLLOW-UP NOTE
+Patient: Rajesh Sharma (SYNTHETIC)    Age/Sex: 43/M    UHID: CT-36097
+Date: 22-Apr-2026
+Consultant: Dr. R. Kale (MD Medicine)
+
+complaints:
+Burning epigastric pain for 2 weeks. Knee pain better.
+
+Diagnosis:
+1. Hypothyroidism - now euthyroid
+2. OA knee
+3. Gastritis - NSAID related
+4. Vitamin D deficiency
+
+Rx:
+stop tab. zerodol (gastritis)
+Continue Tab. Thyronorm 75 mcg 1-0-0
+Start Tab. Pantoprazole 40 mg OD
+Tab. Shelcal 500 mg OD - continue
+Physiotherapy for knees advised.

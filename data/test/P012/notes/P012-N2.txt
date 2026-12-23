@@ -1,0 +1,22 @@
+CARDIOLOGY OPD NOTE
+Patient: Pooja Iyer (SYNTHETIC)    Age/Sex: 64/F    UHID: CT-26949
+Date: 23/05/2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+No chest pain. Mild cough and sore throat for 3 days, low grade fever.
+
+Examination:
+BP: 126/78 mmHg, Pulse: 68/min, SpO2: 98% on room air
+
+Diagnosis:
+1. CAD - post PTCA
+2. URTI
+
+Rx:
+Continue Tab. Ecosprin 75 mg once daily
+Continue Tab. Clopidogrel 75 mg once daily
+Reduce Tab. Atorvastatin to 40 mg HS
+T. Met XL 25 mg 1-0-0
+Tab. Augmentin 625 mg 1-0-1 x 5 days (new)
+Adv: 2D Echo

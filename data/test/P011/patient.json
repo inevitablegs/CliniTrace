@@ -1,0 +1,42 @@
+{
+ "patient_id": "P011",
+ "name": "Prakash Joshi",
+ "age": 69,
+ "sex": "M",
+ "uhid": "CT-44226",
+ "archetype": "diabetes_htn",
+ "synthetic": true,
+ "noise": 0.3,
+ "documents": [
+  {
+   "doc_id": "P011-N1",
+   "kind": "note",
+   "title": "OPD Consultation Note",
+   "date": "2026-03-03",
+   "author": "Dr. P. Nadkarni (MD Medicine)",
+   "file": "notes/P011-N1.txt"
+  },
+  {
+   "doc_id": "P011-N2",
+   "kind": "note",
+   "title": "OPD Follow-up Note",
+   "date": "2026-04-17",
+   "author": "Dr. P. Nadkarni (MD Medicine)",
+   "file": "notes/P011-N2.txt"
+  },
+  {
+   "doc_id": "P011-N3",
+   "kind": "note",
+   "title": "OPD Follow-up Note",
+   "date": "2026-06-27",
+   "author": "Dr. P. Nadkarni (MD Medicine)",
+   "file": "notes/P011-N3.txt"
+  },
+  {
+   "doc_id": "P011-LABS",
+   "kind": "csv",
+   "title": "Lab results",
+   "file": "labs.csv"
+  }
+ ]
+}

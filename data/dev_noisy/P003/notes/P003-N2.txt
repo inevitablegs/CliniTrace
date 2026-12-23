@@ -1,0 +1,20 @@
+OPD FOLLOW-UP NOTE
+Patient: Suresh Gupta (SYNTHETIC)    Age/Sex: 62/M    UHID: CT-64232
+Date: 04 Aug 2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Burning epigastric pain for 2 weeks. Knee pain better.
+
+Diagnosis:
+1. Hypothyroidism - now euthyroid
+2. OA knee
+3. Gastritis - NSAID related
+4. Vitamin D deficiency
+
+rx:
+Tab. Zerodol discontinued in view of gastritis
+Continue Tab. Levothyroxine 75 mcg 1-0-0
+Tab. Pantocid 40 mg 1-0-0 (new)
+Tab. Shelcal 500 mg OD
+Physiotherapy for knees advised.

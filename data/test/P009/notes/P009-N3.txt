@@ -1,0 +1,18 @@
+OPD FOLLOW-UP NOTE
+Patient: Vijay Joshi (SYNTHETIC)    Age/Sex: 46/M    UHID: CT-78176
+Date: 26 Apr 2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+complaints:
+Asthma well controlled. Rash resolved. Night symptoms once a week.
+
+Impression:
+1. Bronchial asthma - partly controlled
+2. drug rash - resolved
+3. urti - resolved
+
+rx:
+1. Inh. Froacort 200 mcg 2 puffs twice daily
+2. Continue Inh. Asthalin 100 mcg 2 puffs SOS
+3. tab. montair 10 mg 0-0-1
+Inhaler technique reviewed.

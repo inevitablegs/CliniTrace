@@ -1,0 +1,22 @@
+CARDIOLOGY OPD NOTE
+Patient: Vandana Joshi (SYNTHETIC)    Age/Sex: 59/F    UHID: CT-58467
+Date: 13 Jun 2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+No chest pain. Mild cough and sore throat for 3 days, low grade fever
+
+Examination:
+BP: 126/72 mmHg, Pulse: 63/min, SpO2: 98% on room air
+
+Assessment:
+1. CAD - post PTCA
+2. URTI
+
+rx:
+T. Ecosprin 75 mg 1-0-0 - continue
+Continue T. Clopidogrel 75 mg OD
+Reduce Tab. Atorva to 40 mg at bedtime
+Continue Tab. Met XL 25 mg once daily
+Start T. Augmentin 625 mg 1-0-1 x 5 days
+Adv: 2D Echo

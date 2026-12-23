@@ -1,0 +1,35 @@
+OPD CONSULTATION NOTE
+Patient: Mahesh Sharma (SYNTHETIC)    Age/Sex: 44/M    UHID: CT-80576
+Date: 04 Apr 2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+Pedal oedema for 1 month. Reduced urine output.
+
+History:
+K/C/O DM type 2 (since 13 yrs), HTN (since 7 yrs).
+Past history: Pulmonary TB treated in 2015, completed ATT.
+Allergies: NKDA
+Personal history: Non-smoker. Alcohol: occasional.
+
+Examination:
+BP: 153/92 mmHg, Pulse: 85/min, SpO2: 98% on room air
+
+Investigations:
+S. creatinine: 1.7 mg/dL
+eGFR: 36 mL/min/1.73m2
+HbA1c: 7.6 %
+
+assessment:
+1. CKD stage 3 - diabetic nephropathy
+2. DM type 2
+3. HTN
+
+Rx:
+Tab. Glycomet discontinued due to eGFR 36
+Start T. Istavel 50 mg 1-0-0
+T. Telma 40 mg once daily - continue
+T. Amlodipine 5mg OD (new)
+tab. lasix 20 mg once daily (new)
+Avoid NSAIDs. Low salt diet
+Investigations advised: S. electrolytes, fundus examination

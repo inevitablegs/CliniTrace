@@ -1,0 +1,26 @@
+DISCHARGE SUMMARY
+Patient: Pooja Iyer (SYNTHETIC)    Age/Sex: 64/F    UHID: CT-26949
+Date: 04/05/2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+diagnosis:
+1. Acute coronary syndrome - NSTEMI (anterior wall)
+2. Coronary artery disease - single vessel (LAD)
+3. DM type 2
+
+Course in hospital:
+Admitted with retrosternal chest pain for 2 hours. Troponin I was raised. PTCA with stent to LAD done.
+Troponin I: 2.63 ng/mL
+2D Echo: EF 45%, hypokinesia of LAD territory
+no history of cva or ckd stage 3.
+personal history: ex-smoker, quit 5 years ago. alcohol: occasional.
+
+Discharge medications:
+1. Tab. Ecosprin 75 mg OD (new)
+2. Add Tab. Clopidogrel 75 mg 1-0-0
+3. T. Atorvastatin 80 mg at bedtime (new)
+4. Start Tab. Met XL 25 mg once daily
+5. Tab. Metformin 500 mg BD
+6. Tab. Pantocid 40 mg 1-0-0 (new)
+adv: lipid profile
+Follow up in cardiology OPD after 2 weeks.

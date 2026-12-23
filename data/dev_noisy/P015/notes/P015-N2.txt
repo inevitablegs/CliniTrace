@@ -1,0 +1,23 @@
+NEPHROLOGY OPD NOTE
+Patient: Meena Reddy (SYNTHETIC)    Age/Sex: 50/F    UHID: CT-70087
+Date: 11 Jun 2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Oedema reduced. Generalised weakness
+
+Investigations:
+S. potassium: 5.7 mmol/L
+
+Assessment:
+1. ckd stage 3
+2. Hyperkalemia - mild
+3. Hypertension
+
+Rx:
+Continue Tab. Telma 40 mg once daily
+Continue T. Sitagliptin 50 mg once daily
+Tab. Amlong dose increased to 10 mg OD
+Continue T. Lasix 20 mg 1-0-0
+Low potassium diet explained. Repeat electrolytes in 1 week.
+advised: s. electrolytes

@@ -1,0 +1,18 @@
+OPD FOLLOW-UP NOTE
+Patient: Rekha Shinde (SYNTHETIC)    Age/Sex: 71/F    UHID: CT-59856
+Date: 06-Sep-2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+Complaints:
+knee pain controlled. gastric symptoms resolved.
+
+Impression:
+1. Hypothyroidism
+2. OA knee
+3. Gastritis - resolved
+
+rx:
+1. Tab. Thyronorm 75 mcg OD
+2. Continue Tab. Dolo 650 mg SOS
+3. Tab. Shelcal 500 mg OD
+Tab. Pantocid discontinued due to symptoms resolved

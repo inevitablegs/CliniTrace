@@ -1,0 +1,23 @@
+CARDIOLOGY OPD NOTE
+Patient: Pooja Patil (SYNTHETIC)    Age/Sex: 72/F    UHID: CT-98436
+Date: 13/05/2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+complaints:
+Occasional exertional chest tightness.
+
+examination:
+bp: 117/72 mmhg, pulse: 60/min, spo2: 98% on room air
+
+Assessment:
+1. CAD
+2. Type 2 DM
+
+Rx:
+1. T. Ecosprin 75 mg 1-0-0
+2. Continue T. Clopilet 75 mg OD
+3. Tab. Atorva 40 mg 0-0-1
+4. Tab. Met XL dose increased to 50 mg 1-0-0
+5. Continue Tab. Glycomet 500 mg 1-0-1
+6. Add Tab. Monotrate 30 mg 1-0-0
+Discontinue Tab. Pantoprazole due to symptoms settled

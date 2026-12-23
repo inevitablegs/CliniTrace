@@ -1,0 +1,23 @@
+OPD FOLLOW-UP NOTE
+Patient: Mahesh Gupta (SYNTHETIC)    Age/Sex: 54/M    UHID: CT-84682
+Date: 07/09/2026
+Consultant: Dr. R. Kale (MD Medicine)
+
+Complaints:
+Mild epigastric discomfort. Did not get HbA1c done
+
+Examination:
+BP: 135/81 mmHg, Pulse: 73/min, SpO2: 98% on room air
+
+Diagnosis:
+1. Type 2 DM
+2. HTN
+3. dyslipidemia
+4. Gastritis
+
+Rx:
+1. Continue T. Metformin 1000 mg 1-0-1
+2. Tab. Telmisartan 40 mg 1-0-0
+3. Continue Tab. Atorvastatin 10 mg 0-0-1
+4. Start Tab. Pantocid 40mg once daily
+Investigations advised: HbA1c

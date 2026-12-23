@@ -1,0 +1,29 @@
+OPD CONSULTATION NOTE
+Patient: Meena Sharma (SYNTHETIC)    Age/Sex: 69/F    UHID: CT-91029
+Date: 02/05/2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Fever, cough with sputum and wheeze for 4 days.
+
+History:
+K/C/O Bronchial asthma (since childhood).
+No past h/o TB.
+Family history: Mother - Bronchial asthma
+allergies: nkda
+Personal history: Non-smoker. Alcohol: occasional
+
+examination:
+BP: 119/75 mmHg, Pulse: 95/min, SpO2: 98% on room air
+Bilateral wheeze
+
+Diagnosis:
+1. Bronchial asthma - acute exacerbation
+2. URTI
+
+Rx:
+1. Continue Inh. Budesonide/formoterol 200 mcg 2 puffs 1-0-1
+2. Add Inh. Asthalin 100 mcg 2 puffs SOS
+3. tab. montair 10 mg hs (new)
+4. Add Tab. Amoxicillin-clavulanate 625 mg BD x 5 days
+Adv: chest X-ray, CBC

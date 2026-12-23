@@ -1,0 +1,23 @@
+NEPHROLOGY OPD NOTE
+Patient: Meena Patil (SYNTHETIC)    Age/Sex: 43/F    UHID: CT-69589
+Date: 14 Apr 2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Oedema reduced. Generalised weakness
+
+Investigations:
+S. potassium: 5.9 mmol/L
+
+Diagnosis:
+1. CKD stage 3
+2. Hyperkalemia - mild
+3. HTN
+
+Rx:
+Tab. Telmisartan 40 mg once daily
+Continue T. Istavel 50 mg 1-0-0
+Increase T. Amlodipine to 10 mg OD
+Continue Tab. Furosemide 20 mg once daily
+Low potassium diet explained. Repeat electrolytes in 1 week.
+Adv: S. electrolytes

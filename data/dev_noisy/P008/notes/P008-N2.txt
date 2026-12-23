@@ -1,0 +1,20 @@
+OPD FOLLOW-UP NOTE
+Patient: Sunita Reddy (SYNTHETIC)    Age/Sex: 48/F    UHID: CT-54294
+Date: 20 Apr 2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+Complaints:
+Burning epigastric pain for 2 weeks. Knee pain better.
+
+Assessment:
+1. Hypothyroidism - now euthyroid
+2. OA knee
+3. Gastritis - NSAID related
+4. Vitamin D deficiency
+
+Rx:
+Discontinue Tab. Zerodol in view of gastritis
+Continue Tab. Levothyroxine 75 mcg OD
+T. Pantocid 40 mg 1-0-0 (new)
+Tab. Shelcal 500 mg once daily - continue
+Physiotherapy for knees advised.

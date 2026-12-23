@@ -1,0 +1,23 @@
+OPD FOLLOW-UP NOTE
+Patient: Shobha Iyer (SYNTHETIC)    Age/Sex: 53/F    UHID: CT-20490
+Date: 22/06/2026
+Consultant: Dr. R. Kale (MD Medicine)
+
+Complaints:
+Came with reports. No fresh complaints.
+
+Examination:
+BP: 134/83 mmHg, Pulse: 74/min, SpO2: 98% on room air
+Lipid profile and KFT reviewed (see lab report).
+
+Assessment:
+1. DM type 2
+2. HTN - better controlled
+3. dyslipidemia - new
+
+Rx:
+Tab. Metformin dose increased to 1000 mg twice daily
+Continue Tab. Telma 40 mg OD
+T. Atorvastatin 10 mg 0-0-1 (new)
+Counselled on smoking cessation.
+Investigations advised: HbA1c

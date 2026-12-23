@@ -1,0 +1,42 @@
+{
+ "patient_id": "P005",
+ "name": "Mahesh Sharma",
+ "age": 44,
+ "sex": "M",
+ "uhid": "CT-80576",
+ "archetype": "ckd",
+ "synthetic": true,
+ "noise": 0.25,
+ "documents": [
+  {
+   "doc_id": "P005-N1",
+   "kind": "note",
+   "title": "OPD Consultation Note",
+   "date": "2026-04-04",
+   "author": "Dr. A. Rao (DM Cardiology)",
+   "file": "notes/P005-N1.txt"
+  },
+  {
+   "doc_id": "P005-N2",
+   "kind": "note",
+   "title": "Nephrology OPD Note",
+   "date": "2026-04-17",
+   "author": "Dr. P. Nadkarni (MD Medicine)",
+   "file": "notes/P005-N2.txt"
+  },
+  {
+   "doc_id": "P005-N3",
+   "kind": "note",
+   "title": "Nephrology OPD Note",
+   "date": "2026-04-29",
+   "author": "Dr. P. Nadkarni (MD Medicine)",
+   "file": "notes/P005-N3.txt"
+  },
+  {
+   "doc_id": "P005-LABS",
+   "kind": "csv",
+   "title": "Lab results",
+   "file": "labs.csv"
+  }
+ ]
+}

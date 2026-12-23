@@ -1,0 +1,31 @@
+OPD CONSULTATION NOTE
+Patient: Anjali Iyer (SYNTHETIC)    Age/Sex: 47/F    UHID: CT-19994
+Date: 23 Mar 2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+complaints:
+Routine follow-up. Increased thirst for 2 months.
+
+History:
+K/C/O T2DM (since 4 yrs), Hypertension (since 1 yrs).
+No h/o TB or Bronchial asthma.
+Family history: Father - CAD.
+Drug allergy: Nil known
+Personal history: Smoker - 10 cigarettes/day. Alcohol: occasional.
+
+Examination:
+BP: 159/90 mmHg, Pulse: 89/min, SpO2: 98% on room air
+
+Investigations:
+HbA1c: 9.4 %
+FBS: 171mg/dL
+
+assessment:
+1. T2DM - uncontrolled
+2. Hypertension
+
+Rx:
+1. Tab. Glycomet 500 mg BD - continue
+2. start tab. telma 40 mg once daily
+Advised: lipid profile, KFT
+Review after 6 weeks with reports.

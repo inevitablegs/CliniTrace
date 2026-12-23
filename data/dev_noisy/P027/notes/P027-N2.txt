@@ -1,0 +1,22 @@
+CARDIOLOGY OPD NOTE
+Patient: Asha Iyer (SYNTHETIC)    Age/Sex: 55/F    UHID: CT-90752
+Date: 25/03/2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+complaints:
+No chest pain. Mild cough and sore throat for 3 days, low grade fever
+
+Examination:
+BP: 128/73 mmHg, Pulse: 69/min, SpO2: 98% on room air
+
+Assessment:
+1. cad - post ptca
+2. URTI
+
+Rx:
+t. aspirin 75 mg once daily
+Tab. Clopilet 75 mg 1-0-0 - continue
+Reduce Tab. Atorvastatin to 40 mg 0-0-1
+Tab. Met XL 25 mg 1-0-0 - continue
+Start Tab. Amoxicillin-clavulanate 625 mg twice daily x 5 days
+Adv: 2D Echo

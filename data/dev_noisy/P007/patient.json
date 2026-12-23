@@ -1,0 +1,48 @@
+{
+ "patient_id": "P007",
+ "name": "Pooja Patil",
+ "age": 72,
+ "sex": "F",
+ "uhid": "CT-98436",
+ "archetype": "cad",
+ "synthetic": true,
+ "noise": 0.25,
+ "documents": [
+  {
+   "doc_id": "P007-N1",
+   "kind": "discharge_summary",
+   "title": "Discharge Summary",
+   "date": "2026-03-10",
+   "author": "Dr. A. Rao (DM Cardiology)",
+   "file": "notes/P007-N1.txt"
+  },
+  {
+   "doc_id": "P007-N2",
+   "kind": "note",
+   "title": "Cardiology OPD Note",
+   "date": "2026-03-28",
+   "author": "Dr. A. Rao (DM Cardiology)",
+   "file": "notes/P007-N2.txt"
+  },
+  {
+   "doc_id": "P007-N3",
+   "kind": "note",
+   "title": "Cardiology OPD Note",
+   "date": "2026-05-13",
+   "author": "Dr. A. Rao (DM Cardiology)",
+   "file": "notes/P007-N3.txt"
+  },
+  {
+   "doc_id": "P007-LABS",
+   "kind": "csv",
+   "title": "Lab results",
+   "file": "labs.csv"
+  },
+  {
+   "doc_id": "P007-FHIR",
+   "kind": "fhir",
+   "title": "Previous hospital record (FHIR)",
+   "file": "fhir_bundle.json"
+  }
+ ]
+}

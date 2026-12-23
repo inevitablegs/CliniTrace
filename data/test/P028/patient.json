@@ -1,0 +1,42 @@
+{
+ "patient_id": "P028",
+ "name": "Ashok Reddy",
+ "age": 54,
+ "sex": "M",
+ "uhid": "CT-93482",
+ "archetype": "thyroid_oa",
+ "synthetic": true,
+ "noise": 0.3,
+ "documents": [
+  {
+   "doc_id": "P028-N1",
+   "kind": "note",
+   "title": "OPD Consultation Note",
+   "date": "2026-03-13",
+   "author": "Dr. R. Kale (MD Medicine)",
+   "file": "notes/P028-N1.txt"
+  },
+  {
+   "doc_id": "P028-N2",
+   "kind": "note",
+   "title": "OPD Follow-up Note",
+   "date": "2026-04-27",
+   "author": "Dr. R. Kale (MD Medicine)",
+   "file": "notes/P028-N2.txt"
+  },
+  {
+   "doc_id": "P028-N3",
+   "kind": "note",
+   "title": "OPD Follow-up Note",
+   "date": "2026-07-08",
+   "author": "Dr. R. Kale (MD Medicine)",
+   "file": "notes/P028-N3.txt"
+  },
+  {
+   "doc_id": "P028-LABS",
+   "kind": "csv",
+   "title": "Lab results",
+   "file": "labs.csv"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+OPD FOLLOW-UP NOTE
+Patient: Meena Sharma (SYNTHETIC)    Age/Sex: 69/F    UHID: CT-91029
+Date: 09/06/2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Asthma well controlled. Rash resolved. Night symptoms once a week.
+
+Diagnosis:
+1. bronchial asthma - partly controlled
+2. Drug rash - resolved
+3. URTI - resolved
+
+Rx:
+1. Inh. Budesonide/formoterol 200 mcg 2 puffs 1-0-1 - continue
+2. Inh. Asthalin 100 mcg 2 puffs SOS
+3. Tab. Montair 10 mg HS
+Inhaler technique reviewed.

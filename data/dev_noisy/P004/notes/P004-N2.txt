@@ -1,0 +1,24 @@
+OPD FOLLOW-UP NOTE
+Patient: Anil Shinde (SYNTHETIC)    Age/Sex: 47/M    UHID: CT-73002
+Date: 22/06/2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+Complaints:
+Itchy red rash over trunk from day 3 of antibiotic. Cough improving.
+
+Investigations:
+Chest X-ray: No consolidation
+
+History:
+Allergies: Amoxicillin-clavulanate (Augmentin) (urticarial rash)
+
+Impression:
+1. Drug rash - amoxicillin-clavulanate
+2. Bronchial asthma - improving
+
+Rx:
+Stop Tab. Augmnetin in view of drug rash
+Add Tab. Azithral 500 mg OD x 3 days
+Tab. Cetzine 10 mg at bedtime x 5 days (new)
+Inh. Foracort 200 mcg 2 puffs twice daily - continue
+t. montair 10 mg hs

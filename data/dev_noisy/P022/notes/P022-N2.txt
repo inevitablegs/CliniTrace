@@ -1,0 +1,22 @@
+CARDIOLOGY OPD NOTE
+Patient: Vandana Shinde (SYNTHETIC)    Age/Sex: 59/F    UHID: CT-16200
+Date: 14 Jul 2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+No chest pain. Mild cough and sore throat for 3 days, low grade fever.
+
+Examination:
+BP: 118/73 mmHg, Pulse: 70/min, SpO2: 98% on room air
+
+Assessment:
+1. CAD - post PTCA
+2. URTI
+
+rx:
+Tab. Aspirin 75 mg 1-0-0 - continue
+Continue Tab. Clopilet 75mg once daily
+Reduce Tab. Atorva to 40 mg 0-0-1
+Continue T. Metoprolol 25 mg 1-0-0
+Start T. Augmentin 625 mg BD x 5 days
+Adv: 2D Echo

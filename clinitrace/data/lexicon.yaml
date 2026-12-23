@@ -1,0 +1,141 @@
+# CliniTrace clinical lexicon (prototype subset).
+# Brand names are common Indian trade names mapped to the generic.
+# Codes are illustrative ICD-10 subsets for display only; no coding claims are made.
+
+drugs:
+  metformin:            {class: biguanide, brands: [Glycomet, Glyciphage, Obimet], synonyms: []}
+  glimepiride:          {class: sulfonylurea, brands: [Amaryl, Glimy], synonyms: []}
+  sitagliptin:          {class: dpp4, brands: [Januvia, Istavel], synonyms: []}
+  vildagliptin:         {class: dpp4, brands: [Galvus], synonyms: []}
+  insulin glargine:     {class: insulin, brands: [Lantus, Basalog], synonyms: [glargine]}
+  telmisartan:          {class: arb, brands: [Telma, Telmikind], synonyms: []}
+  losartan:             {class: arb, brands: [Losar, Repace], synonyms: []}
+  amlodipine:           {class: ccb, brands: [Amlong, Amlodac, Stamlo], synonyms: []}
+  ramipril:             {class: acei, brands: [Cardace], synonyms: []}
+  metoprolol:           {class: beta_blocker, brands: [Met XL, Metolar, Betaloc], synonyms: [metoprolol succinate]}
+  atorvastatin:         {class: statin, brands: [Atorva, Storvas], synonyms: []}
+  rosuvastatin:         {class: statin, brands: [Rosuvas, Rozavel], synonyms: []}
+  aspirin:              {class: antiplatelet, brands: [Ecosprin], synonyms: [acetylsalicylic acid]}
+  clopidogrel:          {class: antiplatelet, brands: [Clopilet, Clavix], synonyms: []}
+  levothyroxine:        {class: thyroid, brands: [Thyronorm, Eltroxin, Thyrox], synonyms: [thyroxine]}
+  pantoprazole:         {class: ppi, brands: [Pan, Pantocid], synonyms: []}
+  rabeprazole:          {class: ppi, brands: [Razo, Rablet], synonyms: []}
+  paracetamol:          {class: analgesic, brands: [Dolo, Crocin, Calpol], synonyms: [acetaminophen]}
+  aceclofenac:          {class: nsaid, brands: [Zerodol, Hifenac], synonyms: []}
+  ibuprofen:            {class: nsaid, brands: [Brufen], synonyms: []}
+  diclofenac:           {class: nsaid, brands: [Voveran], synonyms: []}
+  amoxicillin-clavulanate: {class: penicillin, brands: [Augmentin, Clavam, Moxikind-CV], synonyms: [amoxicillin clavulanate, co-amoxiclav, amoxiclav]}
+  amoxicillin:          {class: penicillin, brands: [Novamox, Mox], synonyms: []}
+  azithromycin:         {class: macrolide, brands: [Azithral, Azee], synonyms: []}
+  cefixime:             {class: cephalosporin, brands: [Taxim-O, Zifi], synonyms: []}
+  salbutamol:           {class: saba, brands: [Asthalin], synonyms: [albuterol]}
+  budesonide-formoterol: {class: ics_laba, brands: [Foracort], synonyms: [budesonide formoterol, budesonide/formoterol]}
+  montelukast:          {class: ltra, brands: [Montair, Montek], synonyms: []}
+  furosemide:           {class: loop_diuretic, brands: [Lasix], synonyms: [frusemide]}
+  spironolactone:       {class: k_sparing, brands: [Aldactone], synonyms: []}
+  calcium-vitamin d3:   {class: supplement, brands: [Shelcal], synonyms: [calcium carbonate]}
+  cholecalciferol:      {class: supplement, brands: [Uprise-D3, Calcirol], synonyms: [vitamin d3]}
+  ondansetron:          {class: antiemetic, brands: [Emeset, Ondem], synonyms: []}
+  cetirizine:           {class: antihistamine, brands: [Cetzine, Okacet], synonyms: []}
+  isosorbide mononitrate: {class: nitrate, brands: [Monotrate], synonyms: []}
+
+# Allergy classes: an allergy to the key also covers every drug of these classes.
+allergy_classes:
+  penicillin: [penicillin]
+  amoxicillin: [penicillin]
+  amoxicillin-clavulanate: [penicillin]
+  sulfa: [sulfonamide]
+  nsaid: [nsaid]
+  aspirin: [antiplatelet_aspirin]
+
+problems:
+  type 2 diabetes mellitus: {icd10: E11.9, synonyms: [T2DM, DM2, DM type 2, DM-2, type 2 DM, type II DM, type 2 diabetes, diabetes mellitus, diabetes, DM]}
+  hypertension:          {icd10: I10, synonyms: [HTN, essential hypertension, high blood pressure, systemic hypertension]}
+  dyslipidemia:          {icd10: E78.5, synonyms: [dyslipidaemia, hyperlipidemia, hyperlipidaemia, high cholesterol]}
+  coronary artery disease: {icd10: I25.10, synonyms: [CAD, IHD, ischemic heart disease, ischaemic heart disease]}
+  myocardial infarction: {icd10: I21.4, synonyms: [NSTEMI, STEMI, MI, heart attack]}
+  hypothyroidism:        {icd10: E03.9, synonyms: [hypothyroid]}
+  bronchial asthma:      {icd10: J45.909, synonyms: [asthma]}
+  copd:                  {icd10: J44.9, synonyms: [COPD, chronic obstructive pulmonary disease]}
+  chronic kidney disease: {icd10: N18.9, synonyms: [CKD]}
+  gerd:                  {icd10: K21.9, synonyms: [GERD, gastroesophageal reflux disease, acid reflux]}
+  gastritis:             {icd10: K29.70, synonyms: [acid peptic disease, APD]}
+  osteoarthritis knee:   {icd10: M17.9, synonyms: [OA knee, OA knees, knee osteoarthritis, osteoarthritis of knee, osteoarthritis]}
+  anemia:                {icd10: D64.9, synonyms: [anaemia]}
+  upper respiratory tract infection: {icd10: J06.9, synonyms: [URTI, URI, upper respiratory infection]}
+  tuberculosis:          {icd10: A15.9, synonyms: [TB, pulmonary tuberculosis, Koch's, Kochs]}
+  heart failure:         {icd10: I50.9, synonyms: [CHF, congestive heart failure, cardiac failure]}
+  atrial fibrillation:   {icd10: I48.91, synonyms: [AF, AFib]}
+  stroke:                {icd10: I63.9, synonyms: [CVA, cerebrovascular accident]}
+  vitamin d deficiency:  {icd10: E55.9, synonyms: [vit D deficiency, hypovitaminosis D]}
+  obesity:               {icd10: E66.9, synonyms: []}
+  fatty liver:           {icd10: K76.0, synonyms: [NAFLD, non-alcoholic fatty liver disease]}
+  diabetic neuropathy:   {icd10: E11.40, synonyms: [peripheral neuropathy]}
+  hyperkalemia:          {icd10: E87.5, synonyms: [hyperkalaemia]}
+  drug rash:             {icd10: L27.0, synonyms: [drug eruption, skin rash, rash]}
+
+labs:
+  HbA1c:            {unit: "%", low: null, high: 6.5, synonyms: [Hb A1c, HbA1C, A1c, glycated hemoglobin, glycosylated hemoglobin]}
+  FBS:              {unit: mg/dL, low: 70, high: 100, synonyms: [fasting blood sugar, fasting glucose, FBG]}
+  PPBS:             {unit: mg/dL, low: null, high: 140, synonyms: [post prandial blood sugar, postprandial blood sugar, PPBG]}
+  RBS:              {unit: mg/dL, low: 70, high: 200, synonyms: [random blood sugar]}
+  serum creatinine: {unit: mg/dL, low: 0.6, high: 1.2, synonyms: [S. creatinine, Sr. creatinine, S.creatinine, creatinine]}
+  eGFR:             {unit: mL/min/1.73m2, low: 60, high: null, synonyms: [GFR, estimated GFR]}
+  hemoglobin:       {unit: g/dL, low: 12, high: 17, synonyms: [Hb, haemoglobin, Hgb]}
+  TSH:              {unit: mIU/L, low: 0.4, high: 4.5, synonyms: [thyroid stimulating hormone]}
+  LDL cholesterol:  {unit: mg/dL, low: null, high: 100, synonyms: [LDL, LDL-C]}
+  total cholesterol: {unit: mg/dL, low: null, high: 200, synonyms: [T. cholesterol, TC]}
+  triglycerides:    {unit: mg/dL, low: null, high: 150, synonyms: [TG, TGL]}
+  serum potassium:  {unit: mmol/L, low: 3.5, high: 5.1, synonyms: [potassium, S. potassium, K+]}
+  serum sodium:     {unit: mmol/L, low: 135, high: 145, synonyms: [sodium, S. sodium, Na+]}
+  vitamin D:        {unit: ng/mL, low: 30, high: 100, synonyms: [25-OH vitamin D, vit D, 25(OH)D]}
+  SGPT:             {unit: U/L, low: null, high: 40, synonyms: [ALT]}
+  troponin I:       {unit: ng/mL, low: null, high: 0.04, synonyms: [trop I, troponin]}
+
+# Orderable tests -> the lab results that complete them.
+tests:
+  HbA1c:            {synonyms: [Hb A1c, HbA1C, A1c], results: [HbA1c]}
+  FBS/PPBS:         {synonyms: [FBS / PPBS, FBS-PPBS, sugar profile], results: [FBS, PPBS]}
+  lipid profile:    {synonyms: [fasting lipid profile, lipid panel], results: [LDL cholesterol, total cholesterol, triglycerides]}
+  KFT:              {synonyms: [RFT, renal function test, kidney function test], results: [serum creatinine, eGFR]}
+  serum electrolytes: {synonyms: [electrolytes, S. electrolytes], results: [serum potassium, serum sodium]}
+  CBC:              {synonyms: [complete blood count, CBC], results: [hemoglobin]}
+  TSH:              {synonyms: [thyroid profile, TFT], results: [TSH]}
+  LFT:              {synonyms: [liver function test], results: [SGPT]}
+  vitamin D:        {synonyms: [vit D, 25-OH vitamin D], results: [vitamin D]}
+  2D echo:          {synonyms: [2D Echo, 2D-echo, echocardiography, echo], results: [2D echo]}
+  ECG:              {synonyms: [EKG, electrocardiogram], results: [ECG]}
+  chest X-ray:      {synonyms: [CXR, X-ray chest, chest xray], results: [chest X-ray]}
+  USG abdomen:      {synonyms: [ultrasound abdomen, USG abdomen], results: [USG abdomen]}
+  urine routine:    {synonyms: [urine R/M, urine routine], results: [urine routine]}
+  fundus examination: {synonyms: [fundus exam, fundoscopy], results: [fundus examination]}
+  TMT:              {synonyms: [treadmill test, stress test], results: [TMT]}
+
+frequencies:
+  OD:   [OD, o.d., once daily, once a day, QD, q.d., daily, 1-0-0, 0-1-0]
+  BD:   [BD, b.d., BID, b.i.d., twice daily, twice a day, 1-0-1]
+  TDS:  [TDS, t.d.s., TID, t.i.d., thrice daily, three times daily, three times a day, 1-1-1]
+  QID:  [QID, q.i.d., four times daily]
+  HS:   [HS, h.s., at bedtime, at night, 0-0-1]
+  SOS:  [SOS, PRN, as needed, when required]
+  weekly: [weekly, once a week]
+
+routes:
+  PO:   [PO, oral, orally, by mouth]
+  IV:   [IV, intravenous]
+  SC:   [SC, s/c, subcutaneous, subcut]
+  inhaled: [inhaler, inhalation, rotacap, MDI, puffs]
+
+# Query expansion for Q&A retrieval: condition -> drug classes and labs that usually go with it.
+related:
+  type 2 diabetes mellitus: {classes: [biguanide, sulfonylurea, dpp4, insulin], labs: [HbA1c, FBS, PPBS, RBS]}
+  hypertension: {classes: [arb, acei, ccb, beta_blocker, loop_diuretic], labs: []}
+  dyslipidemia: {classes: [statin], labs: [LDL cholesterol, total cholesterol, triglycerides]}
+  coronary artery disease: {classes: [antiplatelet, statin, beta_blocker, nitrate], labs: [troponin I, LDL cholesterol]}
+  hypothyroidism: {classes: [thyroid], labs: [TSH]}
+  bronchial asthma: {classes: [saba, ics_laba, ltra], labs: []}
+  chronic kidney disease: {classes: [loop_diuretic], labs: [serum creatinine, eGFR, serum potassium]}
+  gastritis: {classes: [ppi], labs: []}
+  gerd: {classes: [ppi], labs: []}
+  osteoarthritis knee: {classes: [nsaid, analgesic], labs: []}
+  hyperkalemia: {classes: [arb, acei, k_sparing], labs: [serum potassium]}

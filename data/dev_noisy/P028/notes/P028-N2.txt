@@ -1,0 +1,20 @@
+OPD FOLLOW-UP NOTE
+Patient: Rajesh Patil (SYNTHETIC)    Age/Sex: 47/M    UHID: CT-93037
+Date: 24 May 2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+Complaints:
+Burning epigastric pain for 2 weeks. Knee pain better.
+
+Diagnosis:
+1. Hypothyroidism - now euthyroid
+2. OA knee
+3. Gastritis - NSAID related
+4. vitamin d deficiency
+
+Rx:
+Discontinue Tab. Zerodol (gastritis)
+T. Levothyroxine 75 mcg once daily
+T. Pantoprazole 40 mg once daily (new)
+T. Shelcal 500 mg OD
+Physiotherapy for knees advised.

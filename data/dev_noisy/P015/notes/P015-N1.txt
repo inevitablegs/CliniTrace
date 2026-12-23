@@ -1,0 +1,35 @@
+OPD CONSULTATION NOTE
+Patient: Meena Reddy (SYNTHETIC)    Age/Sex: 50/F    UHID: CT-70087
+Date: 01 Jun 2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Pedal oedema for 1 month. Reduced urine output.
+
+History:
+K/C/O DM type 2 (since 13 yrs), Hypertension (since 7 yrs).
+Past history: Pulmonary TB treated in 2015, completed ATT.
+Drug allergy: Nil known
+Personal history: Non-smoker. Alcohol: occasional.
+
+examination:
+BP: 152/95 mmHg, Pulse: 85/min, SpO2: 98% on room air
+
+Investigations:
+S. creatinine: 1.8mg/dL
+eGFR: 39 mL/min/1.73m2
+HbA1c: 7.6 %
+
+diagnosis:
+1. CKD stage 3 - diabetic nephropathy
+2. dm type 2
+3. Hypertension
+
+Rx:
+Discontinue Tab. Glycomet in view of eGFR 39
+Start T. Sitagliptin 50 mg once daily
+tab. telma 40 mg od - continue
+Add Tab. Amlong 5 mg once daily
+Start T. Lasix 20 mg 1-0-0
+Avoid NSAIDs. Low salt diet.
+Adv: S. electrolytes, fundus examination

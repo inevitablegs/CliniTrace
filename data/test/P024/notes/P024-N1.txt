@@ -1,0 +1,29 @@
+OPD CONSULTATION NOTE
+Patient: Vijay Joshi (SYNTHETIC)    Age/Sex: 52/M    UHID: CT-25759
+Date: 17 Apr 2026
+Consultant: Dr. R. Kale (MD Medicine)
+
+Complaints:
+Fever, cough with sputum and wheeze for 4 days.
+
+history:
+K/C/O Bronchial asthma (since childhood).
+No past h/o TB.
+Family history: Mother - Bronchial asthma.
+Drug allergy: Nil known
+Personal history: Never smoker. Alcohol: occasional.
+
+Examination:
+bp: 123/74 mmhg, pulse: 98/min, spo2: 98% on room air
+Bilateral wheeze.
+
+Diagnosis:
+1. Bronchial asthma - acute exacerbation
+2. URTI
+
+Rx:
+1. continue inh. budesonide/formoterol 200 mcg 2 puffs twice daily
+2. inh. asthalin 100 mcg 2 puffs sos (new)
+3. Tab. Montelukast 10mg HS (new)
+4. Add T. Amoxicillin-clavulanate 625 mg twice daily x 5 days
+Adv: chest X-ray, CBC

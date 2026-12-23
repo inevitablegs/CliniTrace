@@ -1,0 +1,18 @@
+OPD FOLLOW-UP NOTE
+Patient: Vijay Kulkarni (SYNTHETIC)    Age/Sex: 42/M    UHID: CT-27289
+Date: 26 Jul 2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Asthma well controlled. Rash resolved. Night symptoms once a week.
+
+impression:
+1. Bronchial asthma - partly controlled
+2. Drug rash - resolved
+3. URTI - resolved
+
+Rx:
+1. Inh. Budesonide/formoterol 200 mcg 2 puffs twice daily - continue
+2. Continue Inh. Salbutamol 100 mcg 2 puffs SOS
+3. Continue Tab. Montair 10 mg 0-0-1
+Inhaler technique reviewed.

@@ -1,0 +1,35 @@
+OPD CONSULTATION NOTE
+Patient: Asha Kulkarni (SYNTHETIC)    Age/Sex: 66/F    UHID: CT-50921
+Date: 03/03/2026
+Consultant: Dr. R. Kale (MD Medicine)
+
+Complaints:
+pedal oedema for 1 month. reduced urine output.
+
+History:
+K/C/O DM type 2 (since 15 yrs), HTN (since 10 yrs).
+Past history: Pulmonary TB treated in 2015, completed ATT.
+Allergies: NKDA
+Personal history: Never smoker. Alcohol: occasional.
+
+Examination:
+BP: 153/92 mmHg, Pulse: 77/min, SpO2: 98% on room air
+
+Investigations:
+S. creatinine: 2.1mg/dL
+eGFR: 42 mL/min/1.73m2
+HbA1c: 7.8 %
+
+Impression:
+1. CKD stage 3 - diabetic nephropathy
+2. DM type 2
+3. HTN
+
+Rx:
+Tab. Glycomet discontinued (eGFR 42)
+Tab. Istavel 50mg once daily (new)
+t. telma 40 mg 1-0-0
+Tab. Amlong 5 mg OD (new)
+Add T. Lasix 20 mg OD
+Avoid NSAIDs. Low salt diet.
+Investigations advised: S. electrolytes, fundus examination

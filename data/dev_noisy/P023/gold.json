@@ -1,0 +1,464 @@
+{
+ "patient_id": "P023",
+ "facts": [
+  {
+   "type": "encounter",
+   "name": "note",
+   "doc_id": "P023-N1",
+   "date": "2026-03-31",
+   "assertion": "present",
+   "attrs": {
+    "provider": "Dr. P. Nadkarni (MD Medicine)"
+   },
+   "line": "Date: 31/03/2026"
+  },
+  {
+   "type": "problem",
+   "name": "hypothyroidism",
+   "doc_id": "P023-N1",
+   "date": "2026-03-31",
+   "assertion": "present",
+   "attrs": {},
+   "line": "K/C/O Hypothyroidism (since 2 yrs)."
+  },
+  {
+   "type": "problem",
+   "name": "type 2 diabetes mellitus",
+   "doc_id": "P023-N1",
+   "date": "2026-03-31",
+   "assertion": "negated",
+   "attrs": {},
+   "line": "No h/o Type 2 DM or HTN."
+  },
+  {
+   "type": "problem",
+   "name": "hypertension",
+   "doc_id": "P023-N1",
+   "date": "2026-03-31",
+   "assertion": "negated",
+   "attrs": {},
+   "line": "No h/o Type 2 DM or HTN."
+  },
+  {
+   "type": "vital",
+   "name": "blood pressure",
+   "doc_id": "P023-N1",
+   "date": "2026-03-31",
+   "assertion": "present",
+   "attrs": {
+    "value": "125/81",
+    "unit": "mmHg"
+   },
+   "line": "BP: 125/81 mmHg, Pulse: 70/min, SpO2: 98% on room air"
+  },
+  {
+   "type": "lab",
+   "name": "TSH",
+   "doc_id": "P023-N1",
+   "date": "2026-03-31",
+   "assertion": "present",
+   "attrs": {
+    "value": "8.6",
+    "unit": "mIU/L"
+   },
+   "line": "TSH: 8.6 mIU/L"
+  },
+  {
+   "type": "problem",
+   "name": "hypothyroidism",
+   "doc_id": "P023-N1",
+   "date": "2026-03-31",
+   "assertion": "present",
+   "attrs": {},
+   "line": "1. Hypothyroidism - inadequately replaced"
+  },
+  {
+   "type": "problem",
+   "name": "osteoarthritis knee",
+   "doc_id": "P023-N1",
+   "date": "2026-03-31",
+   "assertion": "present",
+   "attrs": {},
+   "line": "2. OA knee - bilateral"
+  },
+  {
+   "type": "medication",
+   "name": "levothyroxine",
+   "doc_id": "P023-N1",
+   "date": "2026-03-31",
+   "assertion": "present",
+   "attrs": {
+    "action": "change",
+    "dose": "75",
+    "unit": "mcg",
+    "frequency": "OD"
+   },
+   "line": "1. Increase Tab. Thyronorm to 75mcg 1-0-0"
+  },
+  {
+   "type": "medication",
+   "name": "aceclofenac",
+   "doc_id": "P023-N1",
+   "date": "2026-03-31",
+   "assertion": "present",
+   "attrs": {
+    "action": "start",
+    "dose": "100",
+    "unit": "mg",
+    "frequency": "BD"
+   },
+   "line": "2. Start T. Aceclofenac 100 mg twice daily"
+  },
+  {
+   "type": "medication",
+   "name": "paracetamol",
+   "doc_id": "P023-N1",
+   "date": "2026-03-31",
+   "assertion": "present",
+   "attrs": {
+    "action": "start",
+    "dose": "650",
+    "unit": "mg",
+    "frequency": "SOS"
+   },
+   "line": "3. Add Tab. Paracetamol 650 mg SOS"
+  },
+  {
+   "type": "medication",
+   "name": "calcium-vitamin d3",
+   "doc_id": "P023-N1",
+   "date": "2026-03-31",
+   "assertion": "present",
+   "attrs": {
+    "action": "start",
+    "dose": "",
+    "unit": "",
+    "frequency": "OD"
+   },
+   "line": "4. Tab. Shelcal once daily (new)"
+  },
+  {
+   "type": "test_order",
+   "name": "TSH",
+   "doc_id": "P023-N1",
+   "date": "2026-03-31",
+   "assertion": "present",
+   "attrs": {},
+   "line": "Investigations advised: TSH, Vit D level"
+  },
+  {
+   "type": "test_order",
+   "name": "vitamin D",
+   "doc_id": "P023-N1",
+   "date": "2026-03-31",
+   "assertion": "present",
+   "attrs": {},
+   "line": "Investigations advised: TSH, Vit D level"
+  },
+  {
+   "type": "encounter",
+   "name": "note",
+   "doc_id": "P023-N2",
+   "date": "2026-05-23",
+   "assertion": "present",
+   "attrs": {
+    "provider": "Dr. P. Nadkarni (MD Medicine)"
+   },
+   "line": "Date: 23/05/2026"
+  },
+  {
+   "type": "problem",
+   "name": "hypothyroidism",
+   "doc_id": "P023-N2",
+   "date": "2026-05-23",
+   "assertion": "present",
+   "attrs": {},
+   "line": "1. hypothyroidism - now euthyroid"
+  },
+  {
+   "type": "problem",
+   "name": "osteoarthritis knee",
+   "doc_id": "P023-N2",
+   "date": "2026-05-23",
+   "assertion": "present",
+   "attrs": {},
+   "line": "2. OA knee"
+  },
+  {
+   "type": "problem",
+   "name": "gastritis",
+   "doc_id": "P023-N2",
+   "date": "2026-05-23",
+   "assertion": "present",
+   "attrs": {},
+   "line": "3. Gastritis - NSAID related"
+  },
+  {
+   "type": "problem",
+   "name": "vitamin d deficiency",
+   "doc_id": "P023-N2",
+   "date": "2026-05-23",
+   "assertion": "present",
+   "attrs": {},
+   "line": "4. Vitamin D deficiency"
+  },
+  {
+   "type": "medication",
+   "name": "aceclofenac",
+   "doc_id": "P023-N2",
+   "date": "2026-05-23",
+   "assertion": "present",
+   "attrs": {
+    "action": "stop",
+    "reason": "gastritis"
+   },
+   "line": "Tab. Aceclofenac discontinued in view of gastritis"
+  },
+  {
+   "type": "medication",
+   "name": "levothyroxine",
+   "doc_id": "P023-N2",
+   "date": "2026-05-23",
+   "assertion": "present",
+   "attrs": {
+    "action": "continue",
+    "dose": "75",
+    "unit": "mcg",
+    "frequency": "OD"
+   },
+   "line": "Continue T. Thyronorm 75 mcg OD"
+  },
+  {
+   "type": "medication",
+   "name": "pantoprazole",
+   "doc_id": "P023-N2",
+   "date": "2026-05-23",
+   "assertion": "present",
+   "attrs": {
+    "action": "start",
+    "dose": "40",
+    "unit": "mg",
+    "frequency": "OD"
+   },
+   "line": "Add T. Pantocid 40 mg OD"
+  },
+  {
+   "type": "medication",
+   "name": "calcium-vitamin d3",
+   "doc_id": "P023-N2",
+   "date": "2026-05-23",
+   "assertion": "present",
+   "attrs": {
+    "action": "continue",
+    "dose": "500",
+    "unit": "mg",
+    "frequency": "OD"
+   },
+   "line": "Tab. Shlecal 500 mg once daily - continue"
+  },
+  {
+   "type": "encounter",
+   "name": "note",
+   "doc_id": "P023-N3",
+   "date": "2026-08-10",
+   "assertion": "present",
+   "attrs": {
+    "provider": "Dr. P. Nadkarni (MD Medicine)"
+   },
+   "line": "Date: 10/08/2026"
+  },
+  {
+   "type": "problem",
+   "name": "hypothyroidism",
+   "doc_id": "P023-N3",
+   "date": "2026-08-10",
+   "assertion": "present",
+   "attrs": {},
+   "line": "1. Hypothyroidism"
+  },
+  {
+   "type": "problem",
+   "name": "osteoarthritis knee",
+   "doc_id": "P023-N3",
+   "date": "2026-08-10",
+   "assertion": "present",
+   "attrs": {},
+   "line": "2. OA knee"
+  },
+  {
+   "type": "problem",
+   "name": "gastritis",
+   "doc_id": "P023-N3",
+   "date": "2026-08-10",
+   "assertion": "present",
+   "attrs": {
+    "status": "resolved"
+   },
+   "line": "3. Gastritis - resolved"
+  },
+  {
+   "type": "medication",
+   "name": "levothyroxine",
+   "doc_id": "P023-N3",
+   "date": "2026-08-10",
+   "assertion": "present",
+   "attrs": {
+    "action": "continue",
+    "dose": "75",
+    "unit": "mcg",
+    "frequency": "OD"
+   },
+   "line": "1. T. Thyronorm 75 mcg OD - continue"
+  },
+  {
+   "type": "medication",
+   "name": "paracetamol",
+   "doc_id": "P023-N3",
+   "date": "2026-08-10",
+   "assertion": "present",
+   "attrs": {
+    "action": "continue",
+    "dose": "650",
+    "unit": "mg",
+    "frequency": "SOS"
+   },
+   "line": "2. Tab. Paracetamol 650 mg SOS - continue"
+  },
+  {
+   "type": "medication",
+   "name": "calcium-vitamin d3",
+   "doc_id": "P023-N3",
+   "date": "2026-08-10",
+   "assertion": "present",
+   "attrs": {
+    "action": "continue",
+    "dose": "500",
+    "unit": "mg",
+    "frequency": "OD"
+   },
+   "line": "3. Continue T. Shelcal 500 mg 1-0-0"
+  },
+  {
+   "type": "medication",
+   "name": "pantoprazole",
+   "doc_id": "P023-N3",
+   "date": "2026-08-10",
+   "assertion": "present",
+   "attrs": {
+    "action": "stop",
+    "reason": "symptoms resolved"
+   },
+   "line": "Stop Tab. Pantocid due to symptoms resolved"
+  },
+  {
+   "type": "lab",
+   "name": "TSH",
+   "doc_id": "P023-LABS",
+   "date": "2026-05-20",
+   "assertion": "present",
+   "attrs": {
+    "value": "2.3",
+    "unit": "mIU/L"
+   },
+   "line": "2026-05-20,TSH,2.3,mIU/L"
+  },
+  {
+   "type": "lab",
+   "name": "vitamin D",
+   "doc_id": "P023-LABS",
+   "date": "2026-05-20",
+   "assertion": "present",
+   "attrs": {
+    "value": "15",
+    "unit": "ng/mL"
+   },
+   "line": "2026-05-20,Vit D,15,ng/mL"
+  }
+ ],
+ "expected": {
+  "as_of": "2026-08-10",
+  "medications": {
+   "aceclofenac": {
+    "status": "stopped",
+    "dose": "100",
+    "unit": "mg",
+    "frequency": "BD",
+    "stopped_on": "2026-05-23",
+    "reason": "gastritis"
+   },
+   "calcium-vitamin d3": {
+    "status": "active",
+    "dose": "500",
+    "unit": "mg",
+    "frequency": "OD",
+    "stopped_on": null,
+    "reason": ""
+   },
+   "levothyroxine": {
+    "status": "active",
+    "dose": "75",
+    "unit": "mcg",
+    "frequency": "OD",
+    "stopped_on": null,
+    "reason": ""
+   },
+   "pantoprazole": {
+    "status": "stopped",
+    "dose": "40",
+    "unit": "mg",
+    "frequency": "OD",
+    "stopped_on": "2026-08-10",
+    "reason": "symptoms resolved"
+   },
+   "paracetamol": {
+    "status": "active",
+    "dose": "650",
+    "unit": "mg",
+    "frequency": "SOS",
+    "stopped_on": null,
+    "reason": ""
+   }
+  },
+  "active_medications": [
+   "calcium-vitamin d3",
+   "levothyroxine",
+   "paracetamol"
+  ],
+  "problems": {
+   "gastritis": "resolved",
+   "hypothyroidism": "active",
+   "osteoarthritis knee": "active",
+   "vitamin d deficiency": "active"
+  },
+  "active_problems": [
+   "hypothyroidism",
+   "osteoarthritis knee",
+   "vitamin d deficiency"
+  ],
+  "allergies": {},
+  "allergy_documented": false,
+  "smoking_status": null,
+  "pending_tests": [],
+  "missing_info": [
+   "allergy status",
+   "smoking status"
+  ],
+  "planted": [
+   {
+    "rule": "allergy_status_missing",
+    "subject": "",
+    "text": "Allergy status never documented (missing-info alert)"
+   },
+   {
+    "rule": "smoking_status_missing",
+    "subject": "",
+    "text": "Smoking status never documented (missing-info alert)"
+   },
+   {
+    "rule": "med_dose_missing",
+    "subject": "calcium-vitamin d3",
+    "text": "Shelcal prescribed without a dose (incomplete-medication alert)"
+   }
+  ]
+ }
+}

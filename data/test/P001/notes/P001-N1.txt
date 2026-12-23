@@ -1,0 +1,31 @@
+OPD CONSULTATION NOTE
+Patient: Anjali Kulkarni (SYNTHETIC)    Age/Sex: 64/F    UHID: CT-99642
+Date: 17/05/2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+Complaints:
+Routine follow-up. Increased thirst for 2 months.
+
+History:
+K/C/O T2DM (since 4 yrs), Hypertension (since 1 yrs)
+no h/o tb or bronchial asthma.
+Family history: Father - CAD.
+Allergies: No known drug allergies
+Personal history: Smoker - 10 cigarettes/day. Alcohol: occasional.
+
+examination:
+BP: 158/90 mmHg, Pulse: 84/min, SpO2: 98% on room air
+
+Investigations:
+HbA1c: 9.4 %
+FBS: 169 mg/dL
+
+Impression:
+1. T2DM - uncontrolled
+2. Hypertension
+
+Rx:
+1. Continue Tab. Metformin 500 mg 1-0-1
+2. Tab. Telma 40 mg OD (new)
+Investigations advised: lipid profile, KFT
+Review after 6 weeks with reports

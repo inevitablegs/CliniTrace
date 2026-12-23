@@ -1,0 +1,24 @@
+OPD FOLLOW-UP NOTE
+Patient: Meena Sharma (SYNTHETIC)    Age/Sex: 69/F    UHID: CT-91029
+Date: 08/05/2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+complaints:
+Itchy red rash over trunk from day 3 of antibiotic. Cough improving.
+
+Investigations:
+Chest X-ray: No consolidation
+
+History:
+Allergies: Amoxicillin-clavulanate (Augmentin) (urticarial rash)
+
+Diagnosis:
+1. Drug rash - amoxicillin-clavulanate
+2. Bronchial asthma - improving
+
+Rx:
+Tab. Amoxicillin-clavulanate discontinued (drug rash)
+Tab. Azithral 500 mg once daily x 3 days (new)
+Add Tab. Cetzine 10 mg 0-0-1 x 5 days
+Inh. Budesonide/formoterol 200 mcg 2 puffs twice daily - continue
+Continue Tab. Montair 10 mg 0-0-1

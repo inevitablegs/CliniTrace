@@ -1,0 +1,23 @@
+OPD FOLLOW-UP NOTE
+Patient: Deepak Joshi (SYNTHETIC)    Age/Sex: 43/M    UHID: CT-63436
+Date: 02 Sep 2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+Complaints:
+Mild epigastric discomfort. Did not get HbA1c done.
+
+Examination:
+BP: 133/82 mmHg, Pulse: 79/min, SpO2: 98% on room air
+
+Impression:
+1. DM type 2
+2. HTN
+3. Dyslipidemia
+4. Gastritis
+
+Rx:
+1. T. Glycomet 1000 mg BD
+2. Tab. Telmisartan 40 mg 1-0-0
+3. Tab. Atorva 10 mg at bedtime - continue
+4. Start Tab. Pantoprazole 40 mg 1-0-0
+Adv: HbA1c

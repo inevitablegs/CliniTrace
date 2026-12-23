@@ -1,0 +1,23 @@
+OPD FOLLOW-UP NOTE
+Patient: Meena Deshmukh (SYNTHETIC)    Age/Sex: 61/F    UHID: CT-60226
+Date: 06-Jun-2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+Complaints:
+Came with reports. No fresh complaints.
+
+Examination:
+BP: 132/86 mmHg, Pulse: 77/min, SpO2: 98% on room air
+lipid profile and kft reviewed (see lab report).
+
+Diagnosis:
+1. Type 2 DM
+2. Hypertension - better controlled
+3. Dyslipidemia - new
+
+Rx:
+Tab. Glycomet dose increased to 1000 mg 1-0-1
+Continue T. Telma 40 mg once daily
+Tab. Atorva 10 mg 0-0-1 (new)
+Counselled on smoking cessation.
+Adv: HbA1c

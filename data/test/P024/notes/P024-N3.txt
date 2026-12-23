@@ -1,0 +1,18 @@
+OPD FOLLOW-UP NOTE
+Patient: Vijay Joshi (SYNTHETIC)    Age/Sex: 52/M    UHID: CT-25759
+Date: 27 May 2026
+Consultant: Dr. R. Kale (MD Medicine)
+
+Complaints:
+asthma well controlled. rash resolved. night symptoms once a week.
+
+Impression:
+1. bronchial asthma - partly controlled
+2. Drug rash - resolved
+3. URTI - resolved
+
+Rx:
+1. Inh. Budesonide/formoterol 200mcg 2 puffs BD
+2. Continue Inh. Asthalin 100 mcg 2 puffs SOS
+3. Tab. Montelukast 10 mg 0-0-1 - continue
+Inhaler technique reviewed.

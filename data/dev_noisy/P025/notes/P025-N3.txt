@@ -1,0 +1,23 @@
+NEPHROLOGY OPD NOTE
+Patient: Prakash Reddy (SYNTHETIC)    Age/Sex: 67/M    UHID: CT-19482
+Date: 10-May-2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Feels better.
+
+Examination:
+BP: 142/85 mmHg, Pulse: 77/min, SpO2: 98% on room air
+Potassium improved on repeat (see lab report).
+
+Diagnosis:
+1. CKD stage 3
+2. Type 2 DM
+3. Hypertension
+4. Hyperkalemia - resolved
+
+Rx:
+1. Continue Tab. Telma 40 mg 1-0-0
+2. Tab. Sitagliptin 50 mg 1-0-0
+3. T. Amlong 10 mg once daily - continue
+4. Continue Tab. Lasix 20 mg once daily

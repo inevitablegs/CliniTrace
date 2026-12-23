@@ -1,0 +1,29 @@
+OPD CONSULTATION NOTE
+Patient: Pooja Deshmukh (SYNTHETIC)    Age/Sex: 43/F    UHID: CT-15722
+Date: 04 Apr 2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+Bilateral knee pain for 6 months, worse on climbing stairs. Fatigue.
+
+History:
+K/C/O Hypothyroidism (since 4 yrs).
+No h/o Type 2 DM or Hypertension.
+
+Examination:
+bp: 132/81 mmhg, pulse: 77/min, spo2: 98% on room air
+Crepitus both knees.
+
+Investigations:
+tsh: 8.6 miu/l
+
+Assessment:
+1. Hypothyroidism - inadequately replaced
+2. OA knee - bilateral
+
+Rx:
+1. Tab. Thyronorm dose increased to 75 mcg once daily
+2. Add Tab. Zerodol 100 mg 1-0-1
+3. Start T. Dolo 650 mg SOS
+4. Add Tab. Shelcal OD
+Adv: TSH, Vit D level

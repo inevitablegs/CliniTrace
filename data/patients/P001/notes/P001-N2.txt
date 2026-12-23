@@ -1,0 +1,23 @@
+OPD FOLLOW-UP NOTE
+Patient: Sunita Reddy (SYNTHETIC)    Age/Sex: 60/F    UHID: CT-39318
+Date: 31-Jul-2026
+Consultant: Dr. R. Kale (MD Medicine)
+
+Complaints:
+Came with reports. No fresh complaints.
+
+Examination:
+BP: 135/84 mmHg, Pulse: 74/min, SpO2: 98% on room air
+Lipid profile and KFT reviewed (see lab report).
+
+Impression:
+1. Type 2 DM
+2. HTN - better controlled
+3. Dyslipidemia - new
+
+Rx:
+Increase Tab. Metformin to 1000 mg 1-0-1
+Continue Tab. Telma 40 mg 1-0-0
+Tab. Atorva 10 mg HS (new)
+Counselled on smoking cessation.
+Advised: HbA1c

@@ -1,0 +1,23 @@
+NEPHROLOGY OPD NOTE
+Patient: Rajesh Sharma (SYNTHETIC)    Age/Sex: 52/M    UHID: CT-89434
+Date: 20/04/2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Feels better
+
+Examination:
+bp: 135/88 mmhg, pulse: 73/min, spo2: 98% on room air
+Potassium improved on repeat (see lab report).
+
+Impression:
+1. CKD stage 3
+2. DM type 2
+3. Hypertension
+4. Hyperkalemia - resolved
+
+Rx:
+1. T. Telmisartan 40 mg once daily
+2. T. Istavel 50 mg once daily - continue
+3. Tab. Amlnog 10 mg 1-0-0
+4. Tab. Lasix 20 mg o.d. - continue

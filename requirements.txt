@@ -1,0 +1,20 @@
+# CliniTrace backend (Python 3.12). Pinned for reproducible, deterministic output.
+onnxruntime==1.26.0      # NLI verifier model
+tokenizers==0.23.2
+numpy==2.5.5
+pydantic==2.14.4
+pydantic-settings==2.16.4
+PyYAML==6.0.5
+fastapi==0.168.4
+uvicorn[standard]==0.58.0
+httpx==0.29.0            # Gemini REST client
+python-docx==1.2.0       # .docx notes
+pypdf==7.4.2             # text PDFs
+python-multipart==0.0.37 # file uploads
+# OCR for photos and scanned PDFs (local engine; models download on first run, ~15 MB)
+rapidocr==3.10.1
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+pymupdf==2.3             # renders scanned PDF pages
+# Online OCR uses Vertex AI over REST with your gcloud login; no extra package needed.
+pytest==9.2.0

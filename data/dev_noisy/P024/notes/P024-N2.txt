@@ -1,0 +1,24 @@
+OPD FOLLOW-UP NOTE
+Patient: Pooja Kulkarni (SYNTHETIC)    Age/Sex: 63/F    UHID: CT-66501
+Date: 03/04/2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Itchy red rash over trunk from day 3 of antibiotic. Cough improving.
+
+Investigations:
+chest x-ray: no consolidation
+
+History:
+Allergies: Amoxicillin-clavulanate (Augmentin) (urticarial rash)
+
+Assessment:
+1. Drug rash - amoxicillin-clavulanate
+2. Bronchial asthma - improving
+
+Rx:
+Tab. Amoxicillin-clavulanate discontinued in view of drug rash
+add t. azithromycin 500 mg 1-0-0 x 3 days
+Add Tab. Cetzine 10 mg 0-0-1 x 5 days
+Inh. Foracort 200 mcg 2 puffs twice daily - continue
+Continue Tab. Montair 10 mg at bedtime

@@ -1,0 +1,23 @@
+CARDIOLOGY OPD NOTE
+Patient: Pooja Iyer (SYNTHETIC)    Age/Sex: 64/F    UHID: CT-26949
+Date: 21/07/2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+Occasional exertional chest tightness
+
+Examination:
+BP: 122/73 mmHg, Pulse: 62/min, SpO2: 98% on room air
+
+Diagnosis:
+1. CAD
+2. DM type 2
+
+Rx:
+1. Continue Tab. Ecosprin 75 mg once daily
+2. Tab. Clopidogrel 75 mg OD - continue
+3. Continue T. Atorvastatin 40 mg 0-0-1
+4. Tab. Met XL dose increased to 50 mg 1-0-0
+5. Tab. Metformin 500 mg BD - continue
+6. Start Tab. Monotrate 30 mg 1-0-0
+Stop Tab. Pnatocid in view of symptoms settled

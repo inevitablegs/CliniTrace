@@ -1,0 +1,23 @@
+OPD FOLLOW-UP NOTE
+Patient: Sunita Joshi (SYNTHETIC)    Age/Sex: 61/F    UHID: CT-36348
+Date: 01/10/2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Mild epigastric discomfort. Did not get HbA1c done.
+
+Examination:
+bp: 136/81 mmhg, pulse: 80/min, spo2: 98% on room air
+
+assessment:
+1. T2DM
+2. HTN
+3. Dyslipidemia
+4. gastritis
+
+Rx:
+1. Tab. Metformin 1000 mg 1-0-1
+2. Tab. Telma 40 mg once daily - continue
+3. Continue Tab. Atorvastatin 10 mg HS
+4. Start Tab. Pantoprazole 40 mg once daily
+Advised: HbA1c

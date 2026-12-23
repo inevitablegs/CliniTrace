@@ -1,0 +1,42 @@
+{
+ "patient_id": "P010",
+ "name": "Lata Reddy",
+ "age": 53,
+ "sex": "F",
+ "uhid": "CT-54899",
+ "archetype": "ckd",
+ "synthetic": true,
+ "noise": 0.3,
+ "documents": [
+  {
+   "doc_id": "P010-N1",
+   "kind": "note",
+   "title": "OPD Consultation Note",
+   "date": "2026-03-21",
+   "author": "Dr. P. Nadkarni (MD Medicine)",
+   "file": "notes/P010-N1.txt"
+  },
+  {
+   "doc_id": "P010-N2",
+   "kind": "note",
+   "title": "Nephrology OPD Note",
+   "date": "2026-04-05",
+   "author": "Dr. P. Nadkarni (MD Medicine)",
+   "file": "notes/P010-N2.txt"
+  },
+  {
+   "doc_id": "P010-N3",
+   "kind": "note",
+   "title": "Nephrology OPD Note",
+   "date": "2026-04-16",
+   "author": "Dr. P. Nadkarni (MD Medicine)",
+   "file": "notes/P010-N3.txt"
+  },
+  {
+   "doc_id": "P010-LABS",
+   "kind": "csv",
+   "title": "Lab results",
+   "file": "labs.csv"
+  }
+ ]
+}

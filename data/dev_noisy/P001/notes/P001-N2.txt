@@ -1,0 +1,23 @@
+OPD FOLLOW-UP NOTE
+Patient: Sanjay Patil (SYNTHETIC)    Age/Sex: 71/M    UHID: CT-64619
+Date: 14 Jul 2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+complaints:
+Came with reports. No fresh complaints
+
+Examination:
+BP: 135/86 mmHg, Pulse: 83/min, SpO2: 98% on room air
+Lipid profile and KFT reviewed (see lab report).
+
+impression:
+1. Type 2 DM
+2. Hypertension - better controlled
+3. Dyslipidemia - new
+
+rx:
+Tab. Glycomet dose increased to 1000 mg b.d.
+Tab. Telma 40 mg 1-0-0 - continue
+Add Tab. Atovrastatin 10 mg HS
+Counselled on smoking cessation.
+Investigations advised: HbA1c

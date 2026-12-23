@@ -1,0 +1,23 @@
+NEPHROLOGY OPD NOTE
+Patient: Meena Patil (SYNTHETIC)    Age/Sex: 43/F    UHID: CT-69589
+Date: 25 Apr 2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Feels better.
+
+Examination:
+BP: 139/88 mmHg, Pulse: 76/min, SpO2: 98% on room air
+Potassium improved on repeat (see lab report).
+
+Assessment:
+1. CKD stage 3
+2. DM type 2
+3. HTN
+4. Hyperkalemia - resolved
+
+Rx:
+1. T. Telmisartan 40 mg 1-0-0
+2. T. Istavel 50 mg OD
+3. Continue Tab. Amlodipine 10 mg 1-0-0
+4. tab. furosemide 20 mg 1-0-0 - continue

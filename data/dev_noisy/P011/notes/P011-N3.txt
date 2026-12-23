@@ -1,0 +1,23 @@
+OPD FOLLOW-UP NOTE
+Patient: Sunita Sharma (SYNTHETIC)    Age/Sex: 63/F    UHID: CT-54776
+Date: 26-Aug-2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+complaints:
+Mild epigastric discomfort. Did not get HbA1c done.
+
+Examination:
+BP: 134/80 mmHg, Pulse: 72/min, SpO2: 98% on room air
+
+Diagnosis:
+1. DM type 2
+2. HTN
+3. Dyslipidemia
+4. Gastritis
+
+Rx:
+1. Continue Tab. Glycomet 1000 mg BD
+2. continue tab. telmisartan 40 mg once daily
+3. Continue Tab. Atorva 10 mg at bedtime
+4. Start Tab. Pantocid 40 mg once daily
+Adv: HbA1c

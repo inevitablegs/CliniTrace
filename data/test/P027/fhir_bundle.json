@@ -1,0 +1,49 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "P027",
+    "name": [
+     {
+      "text": "Ashok Patil (SYNTHETIC)"
+     }
+    ],
+    "gender": "male"
+   }
+  },
+  {
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "P027-alg1",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "Penicillin"
+    },
+    "recordedDate": "2025-05-24",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "urticaria"
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "Imported from previous hospital record"
+     }
+    ]
+   }
+  }
+ ]
+}

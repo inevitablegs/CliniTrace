@@ -1,0 +1,20 @@
+OPD FOLLOW-UP NOTE
+Patient: Anil Shinde (SYNTHETIC)    Age/Sex: 63/M    UHID: CT-49033
+Date: 18-Aug-2026
+Consultant: Dr. R. Kale (MD Medicine)
+
+Complaints:
+Burning epigastric pain for 2 weeks. Knee pain better.
+
+Impression:
+1. Hypothyroidism - now euthyroid
+2. OA knee
+3. Gastritis - NSAID related
+4. Vitamin D deficiency
+
+Rx:
+Stop Tab. Zerodol due to gastritis
+Tab. Thyronorm 75 mcg OD
+Start Tab. Pantoprazole 40 mg OD
+T. Shelcal 500 mg 1-0-0 - continue
+Physiotherapy for knees advised.

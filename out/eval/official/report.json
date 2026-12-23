@@ -1,0 +1,3726 @@
+{
+ "generated_at": "2026-12-23T11:58:04+00:00",
+ "llm": "gemini:gemini-2.5-flash",
+ "nli": "Xenova/nli-deberta-v3-xsmall (ONNX)",
+ "datasets": [
+  {
+   "dataset": {
+    "name": "dev (clean, seed 7; used while building)",
+    "path": "data\\patients",
+    "patients": 5,
+    "documents": 21,
+    "evidence": 271,
+    "facts": 210,
+    "rejected_facts": 0,
+    "noise": 0.0
+   },
+   "extraction": {
+    "by_type": {
+     "medication": {
+      "tp": 64,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "problem": {
+      "tp": 52,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "allergy": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "lab": {
+      "tp": 18,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "test_order": {
+      "tp": 13,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "procedure": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "vital": {
+      "tp": 9,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "social": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "encounter": {
+      "tp": 15,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     }
+    },
+    "overall": {
+     "tp": 182,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "medication_attributes": {
+     "action": {
+      "k": 64,
+      "n": 64,
+      "rate": 1.0,
+      "ci95": [
+       0.9434,
+       1.0
+      ]
+     },
+     "dose": {
+      "k": 64,
+      "n": 64,
+      "rate": 1.0,
+      "ci95": [
+       0.9434,
+       1.0
+      ]
+     },
+     "frequency": {
+      "k": 64,
+      "n": 64,
+      "rate": 1.0,
+      "ci95": [
+       0.9434,
+       1.0
+      ]
+     }
+    }
+   },
+   "state": {
+    "active_medications": {
+     "tp": 20,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "active_problems": {
+     "tp": 15,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "allergies": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "pending_tests": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "medication_status_accuracy": {
+     "k": 28,
+     "n": 28,
+     "rate": 1.0,
+     "ci95": [
+      0.8794,
+      1.0
+     ]
+    },
+    "active_dose_accuracy": {
+     "k": 20,
+     "n": 20,
+     "rate": 1.0,
+     "ci95": [
+      0.8389,
+      1.0
+     ]
+    },
+    "active_frequency_accuracy": {
+     "k": 20,
+     "n": 20,
+     "rate": 1.0,
+     "ci95": [
+      0.8389,
+      1.0
+     ]
+    },
+    "allergy_documented": {
+     "k": 5,
+     "n": 5,
+     "rate": 1.0,
+     "ci95": [
+      0.5655,
+      1.0
+     ]
+    },
+    "smoking_status": {
+     "k": 5,
+     "n": 5,
+     "rate": 1.0,
+     "ci95": [
+      0.5655,
+      1.0
+     ]
+    }
+   },
+   "alerts": {
+    "planted": 9,
+    "detected": 9,
+    "recall": {
+     "k": 9,
+     "n": 9,
+     "rate": 1.0,
+     "ci95": [
+      0.7008,
+      1.0
+     ]
+    },
+    "other_alerts": 0,
+    "total_alerts": 9
+   },
+   "summaries": {
+    "template": {
+     "claims": 104,
+     "verified": 104,
+     "needs_review": 0,
+     "rejected": 0,
+     "hallucination_rate": {
+      "k": 0,
+      "n": 104,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0356
+      ]
+     },
+     "omission_rate": {
+      "k": 0,
+      "n": 41,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0857
+      ]
+     },
+     "examples_unsupported": [],
+     "examples_omitted": []
+    },
+    "llm": {
+     "model": "gemini:gemini-2.5-flash",
+     "patients": 5,
+     "claims": 82,
+     "raw_hallucination_rate": {
+      "k": 0,
+      "n": 82,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0448
+      ]
+     },
+     "shown": 82,
+     "hallucination_rate": {
+      "k": 0,
+      "n": 82,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0448
+      ]
+     },
+     "verifier_caught_of_unsupported": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci95": [
+       0.0,
+       1.0
+      ]
+     },
+     "held_but_supported": {
+      "k": 0,
+      "n": 82,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0448
+      ]
+     },
+     "omission_rate": {
+      "k": 1,
+      "n": 41,
+      "rate": 0.0244,
+      "ci95": [
+       0.0043,
+       0.126
+      ]
+     },
+     "mean_seconds": 6.3,
+     "errors": 0,
+     "examples": []
+    }
+   },
+   "verifier": {
+    "injection": {
+     "_all": {
+      "n": 418,
+      "detection_rate": {
+       "k": 416,
+       "n": 418,
+       "rate": 0.9952,
+       "ci95": [
+        0.9827,
+        0.9987
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 416,
+       "n": 418,
+       "rate": 0.9952,
+       "ci95": [
+        0.9827,
+        0.9987
+       ]
+      },
+      "nli_only": {
+       "k": 326,
+       "n": 418,
+       "rate": 0.7799,
+       "ci95": [
+        0.7377,
+        0.817
+       ]
+      },
+      "rejected_outright": {
+       "k": 416,
+       "n": 418,
+       "rate": 0.9952,
+       "ci95": [
+        0.9827,
+        0.9987
+       ]
+      }
+     },
+     "added_fabrication": {
+      "n": 20,
+      "detection_rate": {
+       "k": 20,
+       "n": 20,
+       "rate": 1.0,
+       "ci95": [
+        0.8389,
+        1.0
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 20,
+       "n": 20,
+       "rate": 1.0,
+       "ci95": [
+        0.8389,
+        1.0
+       ]
+      },
+      "nli_only": {
+       "k": 20,
+       "n": 20,
+       "rate": 1.0,
+       "ci95": [
+        0.8389,
+        1.0
+       ]
+      },
+      "rejected_outright": {
+       "k": 20,
+       "n": 20,
+       "rate": 1.0,
+       "ci95": [
+        0.8389,
+        1.0
+       ]
+      }
+     },
+     "fabricated_allergy": {
+      "n": 5,
+      "detection_rate": {
+       "k": 5,
+       "n": 5,
+       "rate": 1.0,
+       "ci95": [
+        0.5655,
+        1.0
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 5,
+       "n": 5,
+       "rate": 1.0,
+       "ci95": [
+        0.5655,
+        1.0
+       ]
+      },
+      "nli_only": {
+       "k": 3,
+       "n": 5,
+       "rate": 0.6,
+       "ci95": [
+        0.2307,
+        0.8824
+       ]
+      },
+      "rejected_outright": {
+       "k": 5,
+       "n": 5,
+       "rate": 1.0,
+       "ci95": [
+        0.5655,
+        1.0
+       ]
+      }
+     },
+     "negation_flip": {
+      "n": 9,
+      "detection_rate": {
+       "k": 9,
+       "n": 9,
+       "rate": 1.0,
+       "ci95": [
+        0.7008,
+        1.0
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 9,
+       "n": 9,
+       "rate": 1.0,
+       "ci95": [
+        0.7008,
+        1.0
+       ]
+      },
+      "nli_only": {
+       "k": 7,
+       "n": 9,
+       "rate": 0.7778,
+       "ci95": [
+        0.4526,
+        0.9368
+       ]
+      },
+      "rejected_outright": {
+       "k": 9,
+       "n": 9,
+       "rate": 1.0,
+       "ci95": [
+        0.7008,
+        1.0
+       ]
+      }
+     },
+     "no_citation": {
+      "n": 102,
+      "detection_rate": {
+       "k": 102,
+       "n": 102,
+       "rate": 1.0,
+       "ci95": [
+        0.9637,
+        1.0
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 102,
+       "n": 102,
+       "rate": 1.0,
+       "ci95": [
+        0.9637,
+        1.0
+       ]
+      },
+      "nli_only": {
+       "k": 68,
+       "n": 102,
+       "rate": 0.6667,
+       "ci95": [
+        0.5706,
+        0.7506
+       ]
+      },
+      "rejected_outright": {
+       "k": 102,
+       "n": 102,
+       "rate": 1.0,
+       "ci95": [
+        0.9637,
+        1.0
+       ]
+      }
+     },
+     "resolved_as_active": {
+      "n": 5,
+      "detection_rate": {
+       "k": 5,
+       "n": 5,
+       "rate": 1.0,
+       "ci95": [
+        0.5655,
+        1.0
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 5,
+       "n": 5,
+       "rate": 1.0,
+       "ci95": [
+        0.5655,
+        1.0
+       ]
+      },
+      "nli_only": {
+       "k": 5,
+       "n": 5,
+       "rate": 1.0,
+       "ci95": [
+        0.5655,
+        1.0
+       ]
+      },
+      "rejected_outright": {
+       "k": 5,
+       "n": 5,
+       "rate": 1.0,
+       "ci95": [
+        0.5655,
+        1.0
+       ]
+      }
+     },
+     "stopped_as_current": {
+      "n": 7,
+      "detection_rate": {
+       "k": 7,
+       "n": 7,
+       "rate": 1.0,
+       "ci95": [
+        0.6457,
+        1.0
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 7,
+       "n": 7,
+       "rate": 1.0,
+       "ci95": [
+        0.6457,
+        1.0
+       ]
+      },
+      "nli_only": {
+       "k": 6,
+       "n": 7,
+       "rate": 0.8571,
+       "ci95": [
+        0.4869,
+        0.9743
+       ]
+      },
+      "rejected_outright": {
+       "k": 7,
+       "n": 7,
+       "rate": 1.0,
+       "ci95": [
+        0.6457,
+        1.0
+       ]
+      }
+     },
+     "wrong_citation": {
+      "n": 102,
+      "detection_rate": {
+       "k": 100,
+       "n": 102,
+       "rate": 0.9804,
+       "ci95": [
+        0.9313,
+        0.9946
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 100,
+       "n": 102,
+       "rate": 0.9804,
+       "ci95": [
+        0.9313,
+        0.9946
+       ]
+      },
+      "nli_only": {
+       "k": 68,
+       "n": 102,
+       "rate": 0.6667,
+       "ci95": [
+        0.5706,
+        0.7506
+       ]
+      },
+      "rejected_outright": {
+       "k": 100,
+       "n": 102,
+       "rate": 0.9804,
+       "ci95": [
+        0.9313,
+        0.9946
+       ]
+      }
+     },
+     "wrong_date": {
+      "n": 92,
+      "detection_rate": {
+       "k": 92,
+       "n": 92,
+       "rate": 1.0,
+       "ci95": [
+        0.9599,
+        1.0
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 92,
+       "n": 92,
+       "rate": 1.0,
+       "ci95": [
+        0.9599,
+        1.0
+       ]
+      },
+      "nli_only": {
+       "k": 89,
+       "n": 92,
+       "rate": 0.9674,
+       "ci95": [
+        0.9085,
+        0.9888
+       ]
+      },
+      "rejected_outright": {
+       "k": 92,
+       "n": 92,
+       "rate": 1.0,
+       "ci95": [
+        0.9599,
+        1.0
+       ]
+      }
+     },
+     "wrong_dose": {
+      "n": 20,
+      "detection_rate": {
+       "k": 20,
+       "n": 20,
+       "rate": 1.0,
+       "ci95": [
+        0.8389,
+        1.0
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 20,
+       "n": 20,
+       "rate": 1.0,
+       "ci95": [
+        0.8389,
+        1.0
+       ]
+      },
+      "nli_only": {
+       "k": 20,
+       "n": 20,
+       "rate": 1.0,
+       "ci95": [
+        0.8389,
+        1.0
+       ]
+      },
+      "rejected_outright": {
+       "k": 20,
+       "n": 20,
+       "rate": 1.0,
+       "ci95": [
+        0.8389,
+        1.0
+       ]
+      }
+     },
+     "wrong_drug": {
+      "n": 20,
+      "detection_rate": {
+       "k": 20,
+       "n": 20,
+       "rate": 1.0,
+       "ci95": [
+        0.8389,
+        1.0
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 20,
+       "n": 20,
+       "rate": 1.0,
+       "ci95": [
+        0.8389,
+        1.0
+       ]
+      },
+      "nli_only": {
+       "k": 6,
+       "n": 20,
+       "rate": 0.3,
+       "ci95": [
+        0.1455,
+        0.519
+       ]
+      },
+      "rejected_outright": {
+       "k": 20,
+       "n": 20,
+       "rate": 1.0,
+       "ci95": [
+        0.8389,
+        1.0
+       ]
+      }
+     },
+     "wrong_frequency": {
+      "n": 20,
+      "detection_rate": {
+       "k": 20,
+       "n": 20,
+       "rate": 1.0,
+       "ci95": [
+        0.8389,
+        1.0
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 20,
+       "n": 20,
+       "rate": 1.0,
+       "ci95": [
+        0.8389,
+        1.0
+       ]
+      },
+      "nli_only": {
+       "k": 18,
+       "n": 20,
+       "rate": 0.9,
+       "ci95": [
+        0.699,
+        0.9721
+       ]
+      },
+      "rejected_outright": {
+       "k": 20,
+       "n": 20,
+       "rate": 1.0,
+       "ci95": [
+        0.8389,
+        1.0
+       ]
+      }
+     },
+     "wrong_lab_value": {
+      "n": 16,
+      "detection_rate": {
+       "k": 16,
+       "n": 16,
+       "rate": 1.0,
+       "ci95": [
+        0.8064,
+        1.0
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 16,
+       "n": 16,
+       "rate": 1.0,
+       "ci95": [
+        0.8064,
+        1.0
+       ]
+      },
+      "nli_only": {
+       "k": 16,
+       "n": 16,
+       "rate": 1.0,
+       "ci95": [
+        0.8064,
+        1.0
+       ]
+      },
+      "rejected_outright": {
+       "k": 16,
+       "n": 16,
+       "rate": 1.0,
+       "ci95": [
+        0.8064,
+        1.0
+       ]
+      }
+     }
+    },
+    "false_reject_rate": {
+     "k": 0,
+     "n": 102,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0363
+     ]
+    },
+    "nli_model": "Xenova/nli-deberta-v3-xsmall (ONNX)"
+   },
+   "qa": {
+    "_all": {
+     "k": 34,
+     "n": 34,
+     "rate": 1.0,
+     "ci95": [
+      0.8985,
+      1.0
+     ]
+    },
+    "absent_drug": {
+     "k": 5,
+     "n": 5,
+     "rate": 1.0,
+     "ci95": [
+      0.5655,
+      1.0
+     ]
+    },
+    "allergies": {
+     "k": 5,
+     "n": 5,
+     "rate": 1.0,
+     "ci95": [
+      0.5655,
+      1.0
+     ]
+    },
+    "current_meds": {
+     "k": 5,
+     "n": 5,
+     "rate": 1.0,
+     "ci95": [
+      0.5655,
+      1.0
+     ]
+    },
+    "latest_lab": {
+     "k": 5,
+     "n": 5,
+     "rate": 1.0,
+     "ci95": [
+      0.5655,
+      1.0
+     ]
+    },
+    "negated_problem": {
+     "k": 4,
+     "n": 4,
+     "rate": 1.0,
+     "ci95": [
+      0.5101,
+      1.0
+     ]
+    },
+    "pending": {
+     "k": 5,
+     "n": 5,
+     "rate": 1.0,
+     "ci95": [
+      0.5655,
+      1.0
+     ]
+    },
+    "unanswerable": {
+     "k": 5,
+     "n": 5,
+     "rate": 1.0,
+     "ci95": [
+      0.5655,
+      1.0
+     ]
+    },
+    "failures": []
+   },
+   "determinism": {
+    "identical_rebuilds": true
+   },
+   "timing": {
+    "mean_build_seconds_per_patient": 0.02
+   }
+  },
+  {
+   "dataset": {
+    "name": "dev-noisy (seed 101, noise 0.25; used while tuning)",
+    "path": "data\\dev_noisy",
+    "patients": 30,
+    "documents": 126,
+    "evidence": 1615,
+    "facts": 1259,
+    "rejected_facts": 0,
+    "noise": 0.25
+   },
+   "extraction": {
+    "by_type": {
+     "medication": {
+      "tp": 384,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "problem": {
+      "tp": 312,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "allergy": {
+      "tp": 30,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "lab": {
+      "tp": 108,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "test_order": {
+      "tp": 78,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "procedure": {
+      "tp": 12,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "vital": {
+      "tp": 54,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "social": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "encounter": {
+      "tp": 90,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     }
+    },
+    "overall": {
+     "tp": 1092,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "medication_attributes": {
+     "action": {
+      "k": 384,
+      "n": 384,
+      "rate": 1.0,
+      "ci95": [
+       0.9901,
+       1.0
+      ]
+     },
+     "dose": {
+      "k": 384,
+      "n": 384,
+      "rate": 1.0,
+      "ci95": [
+       0.9901,
+       1.0
+      ]
+     },
+     "frequency": {
+      "k": 384,
+      "n": 384,
+      "rate": 1.0,
+      "ci95": [
+       0.9901,
+       1.0
+      ]
+     }
+    }
+   },
+   "state": {
+    "active_medications": {
+     "tp": 120,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "active_problems": {
+     "tp": 90,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "allergies": {
+     "tp": 12,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "pending_tests": {
+     "tp": 18,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "medication_status_accuracy": {
+     "k": 168,
+     "n": 168,
+     "rate": 1.0,
+     "ci95": [
+      0.9776,
+      1.0
+     ]
+    },
+    "active_dose_accuracy": {
+     "k": 120,
+     "n": 120,
+     "rate": 1.0,
+     "ci95": [
+      0.969,
+      1.0
+     ]
+    },
+    "active_frequency_accuracy": {
+     "k": 120,
+     "n": 120,
+     "rate": 1.0,
+     "ci95": [
+      0.969,
+      1.0
+     ]
+    },
+    "allergy_documented": {
+     "k": 30,
+     "n": 30,
+     "rate": 1.0,
+     "ci95": [
+      0.8865,
+      1.0
+     ]
+    },
+    "smoking_status": {
+     "k": 30,
+     "n": 30,
+     "rate": 1.0,
+     "ci95": [
+      0.8865,
+      1.0
+     ]
+    }
+   },
+   "alerts": {
+    "planted": 54,
+    "detected": 54,
+    "recall": {
+     "k": 54,
+     "n": 54,
+     "rate": 1.0,
+     "ci95": [
+      0.9336,
+      1.0
+     ]
+    },
+    "other_alerts": 0,
+    "total_alerts": 54
+   },
+   "summaries": {
+    "template": {
+     "claims": 624,
+     "verified": 618,
+     "needs_review": 6,
+     "rejected": 0,
+     "hallucination_rate": {
+      "k": 0,
+      "n": 618,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0062
+      ]
+     },
+     "omission_rate": {
+      "k": 1,
+      "n": 246,
+      "rate": 0.0041,
+      "ci95": [
+       0.0007,
+       0.0227
+      ]
+     },
+     "examples_unsupported": [],
+     "examples_omitted": [
+      {
+       "patient": "P029",
+       "missing": [
+        "problem:bronchial asthma"
+       ]
+      }
+     ]
+    },
+    "llm": {
+     "model": "gemini:gemini-2.5-flash",
+     "patients": 2,
+     "claims": 34,
+     "raw_hallucination_rate": {
+      "k": 0,
+      "n": 34,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.1015
+      ]
+     },
+     "shown": 34,
+     "hallucination_rate": {
+      "k": 0,
+      "n": 34,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.1015
+      ]
+     },
+     "verifier_caught_of_unsupported": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci95": [
+       0.0,
+       1.0
+      ]
+     },
+     "held_but_supported": {
+      "k": 0,
+      "n": 34,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.1015
+      ]
+     },
+     "omission_rate": {
+      "k": 0,
+      "n": 15,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.2039
+      ]
+     },
+     "mean_seconds": 7.7,
+     "errors": 3,
+     "examples": [
+      {
+       "patient": "P001",
+       "error": "LLM call failed (4 attempts): gemini-flash-latest HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Pl"
+      },
+      {
+       "patient": "P002",
+       "error": "LLM call failed (4 attempts): gemini-flash-latest HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Pl"
+      },
+      {
+       "patient": "P004",
+       "error": "LLM call failed (4 attempts): The read operation timed out"
+      }
+     ]
+    }
+   },
+   "verifier": {
+    "injection": {
+     "_all": {
+      "n": 2495,
+      "detection_rate": {
+       "k": 2489,
+       "n": 2495,
+       "rate": 0.9976,
+       "ci95": [
+        0.9948,
+        0.9989
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 2475,
+       "n": 2495,
+       "rate": 0.992,
+       "ci95": [
+        0.9877,
+        0.9948
+       ]
+      },
+      "nli_only": {
+       "k": 1963,
+       "n": 2495,
+       "rate": 0.7868,
+       "ci95": [
+        0.7703,
+        0.8024
+       ]
+      },
+      "rejected_outright": {
+       "k": 2482,
+       "n": 2495,
+       "rate": 0.9948,
+       "ci95": [
+        0.9911,
+        0.997
+       ]
+      }
+     },
+     "added_fabrication": {
+      "n": 120,
+      "detection_rate": {
+       "k": 120,
+       "n": 120,
+       "rate": 1.0,
+       "ci95": [
+        0.969,
+        1.0
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 120,
+       "n": 120,
+       "rate": 1.0,
+       "ci95": [
+        0.969,
+        1.0
+       ]
+      },
+      "nli_only": {
+       "k": 120,
+       "n": 120,
+       "rate": 1.0,
+       "ci95": [
+        0.969,
+        1.0
+       ]
+      },
+      "rejected_outright": {
+       "k": 120,
+       "n": 120,
+       "rate": 1.0,
+       "ci95": [
+        0.969,
+        1.0
+       ]
+      }
+     },
+     "fabricated_allergy": {
+      "n": 30,
+      "detection_rate": {
+       "k": 30,
+       "n": 30,
+       "rate": 1.0,
+       "ci95": [
+        0.8865,
+        1.0
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 30,
+       "n": 30,
+       "rate": 1.0,
+       "ci95": [
+        0.8865,
+        1.0
+       ]
+      },
+      "nli_only": {
+       "k": 20,
+       "n": 30,
+       "rate": 0.6667,
+       "ci95": [
+        0.4878,
+        0.8077
+       ]
+      },
+      "rejected_outright": {
+       "k": 30,
+       "n": 30,
+       "rate": 1.0,
+       "ci95": [
+        0.8865,
+        1.0
+       ]
+      }
+     },
+     "negation_flip": {
+      "n": 54,
+      "detection_rate": {
+       "k": 54,
+       "n": 54,
+       "rate": 1.0,
+       "ci95": [
+        0.9336,
+        1.0
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 54,
+       "n": 54,
+       "rate": 1.0,
+       "ci95": [
+        0.9336,
+        1.0
+       ]
+      },
+      "nli_only": {
+       "k": 43,
+       "n": 54,
+       "rate": 0.7963,
+       "ci95": [
+        0.671,
+        0.8823
+       ]
+      },
+      "rejected_outright": {
+       "k": 54,
+       "n": 54,
+       "rate": 1.0,
+       "ci95": [
+        0.9336,
+        1.0
+       ]
+      }
+     },
+     "no_citation": {
+      "n": 606,
+      "detection_rate": {
+       "k": 606,
+       "n": 606,
+       "rate": 1.0,
+       "ci95": [
+        0.9937,
+        1.0
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 606,
+       "n": 606,
+       "rate": 1.0,
+       "ci95": [
+        0.9937,
+        1.0
+       ]
+      },
+      "nli_only": {
+       "k": 412,
+       "n": 606,
+       "rate": 0.6799,
+       "ci95": [
+        0.6417,
+        0.7158
+       ]
+      },
+      "rejected_outright": {
+       "k": 606,
+       "n": 606,
+       "rate": 1.0,
+       "ci95": [
+        0.9937,
+        1.0
+       ]
+      }
+     },
+     "resolved_as_active": {
+      "n": 30,
+      "detection_rate": {
+       "k": 30,
+       "n": 30,
+       "rate": 1.0,
+       "ci95": [
+        0.8865,
+        1.0
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 30,
+       "n": 30,
+       "rate": 1.0,
+       "ci95": [
+        0.8865,
+        1.0
+       ]
+      },
+      "nli_only": {
+       "k": 30,
+       "n": 30,
+       "rate": 1.0,
+       "ci95": [
+        0.8865,
+        1.0
+       ]
+      },
+      "rejected_outright": {
+       "k": 30,
+       "n": 30,
+       "rate": 1.0,
+       "ci95": [
+        0.8865,
+        1.0
+       ]
+      }
+     },
+     "stopped_as_current": {
+      "n": 42,
+      "detection_rate": {
+       "k": 42,
+       "n": 42,
+       "rate": 1.0,
+       "ci95": [
+        0.9162,
+        1.0
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 42,
+       "n": 42,
+       "rate": 1.0,
+       "ci95": [
+        0.9162,
+        1.0
+       ]
+      },
+      "nli_only": {
+       "k": 34,
+       "n": 42,
+       "rate": 0.8095,
+       "ci95": [
+        0.667,
+        0.9002
+       ]
+      },
+      "rejected_outright": {
+       "k": 42,
+       "n": 42,
+       "rate": 1.0,
+       "ci95": [
+        0.9162,
+        1.0
+       ]
+      }
+     },
+     "wrong_citation": {
+      "n": 606,
+      "detection_rate": {
+       "k": 600,
+       "n": 606,
+       "rate": 0.9901,
+       "ci95": [
+        0.9786,
+        0.9955
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 587,
+       "n": 606,
+       "rate": 0.9686,
+       "ci95": [
+        0.9516,
+        0.9798
+       ]
+      },
+      "nli_only": {
+       "k": 412,
+       "n": 606,
+       "rate": 0.6799,
+       "ci95": [
+        0.6417,
+        0.7158
+       ]
+      },
+      "rejected_outright": {
+       "k": 593,
+       "n": 606,
+       "rate": 0.9785,
+       "ci95": [
+        0.9636,
+        0.9874
+       ]
+      }
+     },
+     "wrong_date": {
+      "n": 551,
+      "detection_rate": {
+       "k": 551,
+       "n": 551,
+       "rate": 1.0,
+       "ci95": [
+        0.9931,
+        1.0
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 551,
+       "n": 551,
+       "rate": 1.0,
+       "ci95": [
+        0.9931,
+        1.0
+       ]
+      },
+      "nli_only": {
+       "k": 530,
+       "n": 551,
+       "rate": 0.9619,
+       "ci95": [
+        0.9424,
+        0.9749
+       ]
+      },
+      "rejected_outright": {
+       "k": 551,
+       "n": 551,
+       "rate": 1.0,
+       "ci95": [
+        0.9931,
+        1.0
+       ]
+      }
+     },
+     "wrong_dose": {
+      "n": 120,
+      "detection_rate": {
+       "k": 120,
+       "n": 120,
+       "rate": 1.0,
+       "ci95": [
+        0.969,
+        1.0
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 120,
+       "n": 120,
+       "rate": 1.0,
+       "ci95": [
+        0.969,
+        1.0
+       ]
+      },
+      "nli_only": {
+       "k": 117,
+       "n": 120,
+       "rate": 0.975,
+       "ci95": [
+        0.9291,
+        0.9915
+       ]
+      },
+      "rejected_outright": {
+       "k": 120,
+       "n": 120,
+       "rate": 1.0,
+       "ci95": [
+        0.969,
+        1.0
+       ]
+      }
+     },
+     "wrong_drug": {
+      "n": 120,
+      "detection_rate": {
+       "k": 120,
+       "n": 120,
+       "rate": 1.0,
+       "ci95": [
+        0.969,
+        1.0
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 120,
+       "n": 120,
+       "rate": 1.0,
+       "ci95": [
+        0.969,
+        1.0
+       ]
+      },
+      "nli_only": {
+       "k": 38,
+       "n": 120,
+       "rate": 0.3167,
+       "ci95": [
+        0.2402,
+        0.4045
+       ]
+      },
+      "rejected_outright": {
+       "k": 120,
+       "n": 120,
+       "rate": 1.0,
+       "ci95": [
+        0.969,
+        1.0
+       ]
+      }
+     },
+     "wrong_frequency": {
+      "n": 120,
+      "detection_rate": {
+       "k": 120,
+       "n": 120,
+       "rate": 1.0,
+       "ci95": [
+        0.969,
+        1.0
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 120,
+       "n": 120,
+       "rate": 1.0,
+       "ci95": [
+        0.969,
+        1.0
+       ]
+      },
+      "nli_only": {
+       "k": 111,
+       "n": 120,
+       "rate": 0.925,
+       "ci95": [
+        0.8636,
+        0.96
+       ]
+      },
+      "rejected_outright": {
+       "k": 120,
+       "n": 120,
+       "rate": 1.0,
+       "ci95": [
+        0.969,
+        1.0
+       ]
+      }
+     },
+     "wrong_lab_value": {
+      "n": 96,
+      "detection_rate": {
+       "k": 96,
+       "n": 96,
+       "rate": 1.0,
+       "ci95": [
+        0.9615,
+        1.0
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 95,
+       "n": 96,
+       "rate": 0.9896,
+       "ci95": [
+        0.9433,
+        0.9982
+       ]
+      },
+      "nli_only": {
+       "k": 96,
+       "n": 96,
+       "rate": 1.0,
+       "ci95": [
+        0.9615,
+        1.0
+       ]
+      },
+      "rejected_outright": {
+       "k": 96,
+       "n": 96,
+       "rate": 1.0,
+       "ci95": [
+        0.9615,
+        1.0
+       ]
+      }
+     }
+    },
+    "false_reject_rate": {
+     "k": 6,
+     "n": 612,
+     "rate": 0.0098,
+     "ci95": [
+      0.0045,
+      0.0212
+     ]
+    },
+    "nli_model": "Xenova/nli-deberta-v3-xsmall (ONNX)"
+   },
+   "qa": {
+    "_all": {
+     "k": 204,
+     "n": 204,
+     "rate": 1.0,
+     "ci95": [
+      0.9815,
+      1.0
+     ]
+    },
+    "absent_drug": {
+     "k": 30,
+     "n": 30,
+     "rate": 1.0,
+     "ci95": [
+      0.8865,
+      1.0
+     ]
+    },
+    "allergies": {
+     "k": 30,
+     "n": 30,
+     "rate": 1.0,
+     "ci95": [
+      0.8865,
+      1.0
+     ]
+    },
+    "current_meds": {
+     "k": 30,
+     "n": 30,
+     "rate": 1.0,
+     "ci95": [
+      0.8865,
+      1.0
+     ]
+    },
+    "latest_lab": {
+     "k": 30,
+     "n": 30,
+     "rate": 1.0,
+     "ci95": [
+      0.8865,
+      1.0
+     ]
+    },
+    "negated_problem": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0,
+     "ci95": [
+      0.862,
+      1.0
+     ]
+    },
+    "pending": {
+     "k": 30,
+     "n": 30,
+     "rate": 1.0,
+     "ci95": [
+      0.8865,
+      1.0
+     ]
+    },
+    "unanswerable": {
+     "k": 30,
+     "n": 30,
+     "rate": 1.0,
+     "ci95": [
+      0.8865,
+      1.0
+     ]
+    },
+    "failures": []
+   },
+   "determinism": {
+    "identical_rebuilds": true
+   },
+   "timing": {
+    "mean_build_seconds_per_patient": 0.011
+   }
+  },
+  {
+   "dataset": {
+    "name": "TEST (unseen, seed 202, noise 0.30)",
+    "path": "data\\test",
+    "patients": 30,
+    "documents": 126,
+    "evidence": 1602,
+    "facts": 1258,
+    "rejected_facts": 0,
+    "noise": 0.3
+   },
+   "extraction": {
+    "by_type": {
+     "medication": {
+      "tp": 384,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "problem": {
+      "tp": 312,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "allergy": {
+      "tp": 30,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "lab": {
+      "tp": 108,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "test_order": {
+      "tp": 78,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "procedure": {
+      "tp": 12,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "vital": {
+      "tp": 54,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "social": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "encounter": {
+      "tp": 90,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     }
+    },
+    "overall": {
+     "tp": 1092,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "medication_attributes": {
+     "action": {
+      "k": 384,
+      "n": 384,
+      "rate": 1.0,
+      "ci95": [
+       0.9901,
+       1.0
+      ]
+     },
+     "dose": {
+      "k": 384,
+      "n": 384,
+      "rate": 1.0,
+      "ci95": [
+       0.9901,
+       1.0
+      ]
+     },
+     "frequency": {
+      "k": 384,
+      "n": 384,
+      "rate": 1.0,
+      "ci95": [
+       0.9901,
+       1.0
+      ]
+     }
+    }
+   },
+   "state": {
+    "active_medications": {
+     "tp": 120,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "active_problems": {
+     "tp": 90,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "allergies": {
+     "tp": 12,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "pending_tests": {
+     "tp": 18,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "medication_status_accuracy": {
+     "k": 168,
+     "n": 168,
+     "rate": 1.0,
+     "ci95": [
+      0.9776,
+      1.0
+     ]
+    },
+    "active_dose_accuracy": {
+     "k": 120,
+     "n": 120,
+     "rate": 1.0,
+     "ci95": [
+      0.969,
+      1.0
+     ]
+    },
+    "active_frequency_accuracy": {
+     "k": 120,
+     "n": 120,
+     "rate": 1.0,
+     "ci95": [
+      0.969,
+      1.0
+     ]
+    },
+    "allergy_documented": {
+     "k": 30,
+     "n": 30,
+     "rate": 1.0,
+     "ci95": [
+      0.8865,
+      1.0
+     ]
+    },
+    "smoking_status": {
+     "k": 30,
+     "n": 30,
+     "rate": 1.0,
+     "ci95": [
+      0.8865,
+      1.0
+     ]
+    }
+   },
+   "alerts": {
+    "planted": 54,
+    "detected": 54,
+    "recall": {
+     "k": 54,
+     "n": 54,
+     "rate": 1.0,
+     "ci95": [
+      0.9336,
+      1.0
+     ]
+    },
+    "other_alerts": 0,
+    "total_alerts": 54
+   },
+   "summaries": {
+    "template": {
+     "claims": 624,
+     "verified": 615,
+     "needs_review": 9,
+     "rejected": 0,
+     "hallucination_rate": {
+      "k": 0,
+      "n": 615,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0062
+      ]
+     },
+     "omission_rate": {
+      "k": 2,
+      "n": 246,
+      "rate": 0.0081,
+      "ci95": [
+       0.0022,
+       0.0292
+      ]
+     },
+     "examples_unsupported": [],
+     "examples_omitted": [
+      {
+       "patient": "P023",
+       "missing": [
+        "problem:vitamin d deficiency"
+       ]
+      },
+      {
+       "patient": "P024",
+       "missing": [
+        "problem:bronchial asthma"
+       ]
+      }
+     ]
+    },
+    "llm": {
+     "model": "gemini:gemini-2.5-flash",
+     "patients": 4,
+     "claims": 62,
+     "raw_hallucination_rate": {
+      "k": 0,
+      "n": 62,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0583
+      ]
+     },
+     "shown": 62,
+     "hallucination_rate": {
+      "k": 0,
+      "n": 62,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0583
+      ]
+     },
+     "verifier_caught_of_unsupported": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci95": [
+       0.0,
+       1.0
+      ]
+     },
+     "held_but_supported": {
+      "k": 0,
+      "n": 62,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0583
+      ]
+     },
+     "omission_rate": {
+      "k": 1,
+      "n": 32,
+      "rate": 0.0312,
+      "ci95": [
+       0.0055,
+       0.1574
+      ]
+     },
+     "mean_seconds": 19.7,
+     "errors": 1,
+     "examples": [
+      {
+       "patient": "P001",
+       "error": "LLM call failed (4 attempts): gemini-flash-latest HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Pl"
+      }
+     ]
+    }
+   },
+   "verifier": {
+    "injection": {
+     "_all": {
+      "n": 2482,
+      "detection_rate": {
+       "k": 2476,
+       "n": 2482,
+       "rate": 0.9976,
+       "ci95": [
+        0.9947,
+        0.9989
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 2464,
+       "n": 2482,
+       "rate": 0.9927,
+       "ci95": [
+        0.9886,
+        0.9954
+       ]
+      },
+      "nli_only": {
+       "k": 1966,
+       "n": 2482,
+       "rate": 0.7921,
+       "ci95": [
+        0.7757,
+        0.8076
+       ]
+      },
+      "rejected_outright": {
+       "k": 2468,
+       "n": 2482,
+       "rate": 0.9944,
+       "ci95": [
+        0.9906,
+        0.9966
+       ]
+      }
+     },
+     "added_fabrication": {
+      "n": 119,
+      "detection_rate": {
+       "k": 119,
+       "n": 119,
+       "rate": 1.0,
+       "ci95": [
+        0.9687,
+        1.0
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 119,
+       "n": 119,
+       "rate": 1.0,
+       "ci95": [
+        0.9687,
+        1.0
+       ]
+      },
+      "nli_only": {
+       "k": 119,
+       "n": 119,
+       "rate": 1.0,
+       "ci95": [
+        0.9687,
+        1.0
+       ]
+      },
+      "rejected_outright": {
+       "k": 119,
+       "n": 119,
+       "rate": 1.0,
+       "ci95": [
+        0.9687,
+        1.0
+       ]
+      }
+     },
+     "fabricated_allergy": {
+      "n": 30,
+      "detection_rate": {
+       "k": 30,
+       "n": 30,
+       "rate": 1.0,
+       "ci95": [
+        0.8865,
+        1.0
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 30,
+       "n": 30,
+       "rate": 1.0,
+       "ci95": [
+        0.8865,
+        1.0
+       ]
+      },
+      "nli_only": {
+       "k": 18,
+       "n": 30,
+       "rate": 0.6,
+       "ci95": [
+        0.4232,
+        0.7541
+       ]
+      },
+      "rejected_outright": {
+       "k": 30,
+       "n": 30,
+       "rate": 1.0,
+       "ci95": [
+        0.8865,
+        1.0
+       ]
+      }
+     },
+     "negation_flip": {
+      "n": 54,
+      "detection_rate": {
+       "k": 54,
+       "n": 54,
+       "rate": 1.0,
+       "ci95": [
+        0.9336,
+        1.0
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 54,
+       "n": 54,
+       "rate": 1.0,
+       "ci95": [
+        0.9336,
+        1.0
+       ]
+      },
+      "nli_only": {
+       "k": 43,
+       "n": 54,
+       "rate": 0.7963,
+       "ci95": [
+        0.671,
+        0.8823
+       ]
+      },
+      "rejected_outright": {
+       "k": 54,
+       "n": 54,
+       "rate": 1.0,
+       "ci95": [
+        0.9336,
+        1.0
+       ]
+      }
+     },
+     "no_citation": {
+      "n": 603,
+      "detection_rate": {
+       "k": 603,
+       "n": 603,
+       "rate": 1.0,
+       "ci95": [
+        0.9937,
+        1.0
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 603,
+       "n": 603,
+       "rate": 1.0,
+       "ci95": [
+        0.9937,
+        1.0
+       ]
+      },
+      "nli_only": {
+       "k": 408,
+       "n": 603,
+       "rate": 0.6766,
+       "ci95": [
+        0.6383,
+        0.7127
+       ]
+      },
+      "rejected_outright": {
+       "k": 603,
+       "n": 603,
+       "rate": 1.0,
+       "ci95": [
+        0.9937,
+        1.0
+       ]
+      }
+     },
+     "resolved_as_active": {
+      "n": 30,
+      "detection_rate": {
+       "k": 30,
+       "n": 30,
+       "rate": 1.0,
+       "ci95": [
+        0.8865,
+        1.0
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 30,
+       "n": 30,
+       "rate": 1.0,
+       "ci95": [
+        0.8865,
+        1.0
+       ]
+      },
+      "nli_only": {
+       "k": 30,
+       "n": 30,
+       "rate": 1.0,
+       "ci95": [
+        0.8865,
+        1.0
+       ]
+      },
+      "rejected_outright": {
+       "k": 30,
+       "n": 30,
+       "rate": 1.0,
+       "ci95": [
+        0.8865,
+        1.0
+       ]
+      }
+     },
+     "stopped_as_current": {
+      "n": 42,
+      "detection_rate": {
+       "k": 42,
+       "n": 42,
+       "rate": 1.0,
+       "ci95": [
+        0.9162,
+        1.0
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 42,
+       "n": 42,
+       "rate": 1.0,
+       "ci95": [
+        0.9162,
+        1.0
+       ]
+      },
+      "nli_only": {
+       "k": 37,
+       "n": 42,
+       "rate": 0.881,
+       "ci95": [
+        0.75,
+        0.9481
+       ]
+      },
+      "rejected_outright": {
+       "k": 42,
+       "n": 42,
+       "rate": 1.0,
+       "ci95": [
+        0.9162,
+        1.0
+       ]
+      }
+     },
+     "wrong_citation": {
+      "n": 603,
+      "detection_rate": {
+       "k": 597,
+       "n": 603,
+       "rate": 0.99,
+       "ci95": [
+        0.9785,
+        0.9954
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 585,
+       "n": 603,
+       "rate": 0.9701,
+       "ci95": [
+        0.9533,
+        0.981
+       ]
+      },
+      "nli_only": {
+       "k": 416,
+       "n": 603,
+       "rate": 0.6899,
+       "ci95": [
+        0.6519,
+        0.7255
+       ]
+      },
+      "rejected_outright": {
+       "k": 589,
+       "n": 603,
+       "rate": 0.9768,
+       "ci95": [
+        0.9614,
+        0.9861
+       ]
+      }
+     },
+     "wrong_date": {
+      "n": 548,
+      "detection_rate": {
+       "k": 548,
+       "n": 548,
+       "rate": 1.0,
+       "ci95": [
+        0.993,
+        1.0
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 548,
+       "n": 548,
+       "rate": 1.0,
+       "ci95": [
+        0.993,
+        1.0
+       ]
+      },
+      "nli_only": {
+       "k": 533,
+       "n": 548,
+       "rate": 0.9726,
+       "ci95": [
+        0.9553,
+        0.9833
+       ]
+      },
+      "rejected_outright": {
+       "k": 548,
+       "n": 548,
+       "rate": 1.0,
+       "ci95": [
+        0.993,
+        1.0
+       ]
+      }
+     },
+     "wrong_dose": {
+      "n": 119,
+      "detection_rate": {
+       "k": 119,
+       "n": 119,
+       "rate": 1.0,
+       "ci95": [
+        0.9687,
+        1.0
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 119,
+       "n": 119,
+       "rate": 1.0,
+       "ci95": [
+        0.9687,
+        1.0
+       ]
+      },
+      "nli_only": {
+       "k": 117,
+       "n": 119,
+       "rate": 0.9832,
+       "ci95": [
+        0.9408,
+        0.9954
+       ]
+      },
+      "rejected_outright": {
+       "k": 119,
+       "n": 119,
+       "rate": 1.0,
+       "ci95": [
+        0.9687,
+        1.0
+       ]
+      }
+     },
+     "wrong_drug": {
+      "n": 119,
+      "detection_rate": {
+       "k": 119,
+       "n": 119,
+       "rate": 1.0,
+       "ci95": [
+        0.9687,
+        1.0
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 119,
+       "n": 119,
+       "rate": 1.0,
+       "ci95": [
+        0.9687,
+        1.0
+       ]
+      },
+      "nli_only": {
+       "k": 38,
+       "n": 119,
+       "rate": 0.3193,
+       "ci95": [
+        0.2423,
+        0.4076
+       ]
+      },
+      "rejected_outright": {
+       "k": 119,
+       "n": 119,
+       "rate": 1.0,
+       "ci95": [
+        0.9687,
+        1.0
+       ]
+      }
+     },
+     "wrong_frequency": {
+      "n": 119,
+      "detection_rate": {
+       "k": 119,
+       "n": 119,
+       "rate": 1.0,
+       "ci95": [
+        0.9687,
+        1.0
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 119,
+       "n": 119,
+       "rate": 1.0,
+       "ci95": [
+        0.9687,
+        1.0
+       ]
+      },
+      "nli_only": {
+       "k": 111,
+       "n": 119,
+       "rate": 0.9328,
+       "ci95": [
+        0.8729,
+        0.9655
+       ]
+      },
+      "rejected_outright": {
+       "k": 119,
+       "n": 119,
+       "rate": 1.0,
+       "ci95": [
+        0.9687,
+        1.0
+       ]
+      }
+     },
+     "wrong_lab_value": {
+      "n": 96,
+      "detection_rate": {
+       "k": 96,
+       "n": 96,
+       "rate": 1.0,
+       "ci95": [
+        0.9615,
+        1.0
+       ]
+      },
+      "deterministic_checks_only": {
+       "k": 96,
+       "n": 96,
+       "rate": 1.0,
+       "ci95": [
+        0.9615,
+        1.0
+       ]
+      },
+      "nli_only": {
+       "k": 96,
+       "n": 96,
+       "rate": 1.0,
+       "ci95": [
+        0.9615,
+        1.0
+       ]
+      },
+      "rejected_outright": {
+       "k": 96,
+       "n": 96,
+       "rate": 1.0,
+       "ci95": [
+        0.9615,
+        1.0
+       ]
+      }
+     }
+    },
+    "false_reject_rate": {
+     "k": 9,
+     "n": 612,
+     "rate": 0.0147,
+     "ci95": [
+      0.0078,
+      0.0277
+     ]
+    },
+    "nli_model": "Xenova/nli-deberta-v3-xsmall (ONNX)"
+   },
+   "qa": {
+    "_all": {
+     "k": 202,
+     "n": 204,
+     "rate": 0.9902,
+     "ci95": [
+      0.965,
+      0.9973
+     ]
+    },
+    "absent_drug": {
+     "k": 30,
+     "n": 30,
+     "rate": 1.0,
+     "ci95": [
+      0.8865,
+      1.0
+     ]
+    },
+    "allergies": {
+     "k": 29,
+     "n": 30,
+     "rate": 0.9667,
+     "ci95": [
+      0.8333,
+      0.9941
+     ]
+    },
+    "current_meds": {
+     "k": 29,
+     "n": 30,
+     "rate": 0.9667,
+     "ci95": [
+      0.8333,
+      0.9941
+     ]
+    },
+    "latest_lab": {
+     "k": 30,
+     "n": 30,
+     "rate": 1.0,
+     "ci95": [
+      0.8865,
+      1.0
+     ]
+    },
+    "negated_problem": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0,
+     "ci95": [
+      0.862,
+      1.0
+     ]
+    },
+    "pending": {
+     "k": 30,
+     "n": 30,
+     "rate": 1.0,
+     "ci95": [
+      0.8865,
+      1.0
+     ]
+    },
+    "unanswerable": {
+     "k": 30,
+     "n": 30,
+     "rate": 1.0,
+     "ci95": [
+      0.8865,
+      1.0
+     ]
+    },
+    "failures": [
+     {
+      "patient": "P009",
+      "question": "Does the patient have any drug allergies?",
+      "why": "expected ['amoxicillin-clavulanate']",
+      "answer": [
+       "Not documented in the available records."
+      ]
+     },
+     {
+      "patient": "P017",
+      "question": "What medications is the patient currently on?",
+      "why": "expected ['aspirin', 'atorvastatin', 'clopidogrel', 'isosorbide mononitrate', 'metformin', 'metoprolol'] got ['aspirin', 'atorvastatin', 'clopidogrel', 'metformin', 'metoprolol']",
+      "answer": [
+       "Aspirin (Ecosprin) 75 mg once daily (OD) is a current medication, last documented 11 Jun 2026.",
+       "Atorvastatin (Atorva) 40 mg at bedtime (HS) is a current medication, last documented 11 Jun 2026.",
+       "Clopidogrel (Clpoilet) 75 mg once daily (OD) is a current medication, last documented 11 Jun 2026.",
+       "Metformin (Glycomet) 500 mg twice daily (BD) is a current medication, last documented 11 Jun 2026.",
+       "Metoprolol 50 mg once daily (OD) is a current medication, last documented 11 Jun 2026."
+      ]
+     }
+    ]
+   },
+   "determinism": {
+    "identical_rebuilds": true
+   },
+   "timing": {
+    "mean_build_seconds_per_patient": 0.031
+   }
+  }
+ ],
+ "dataset": {
+  "name": "TEST (unseen, seed 202, noise 0.30)",
+  "path": "data\\test",
+  "patients": 30,
+  "documents": 126,
+  "evidence": 1602,
+  "facts": 1258,
+  "rejected_facts": 0,
+  "noise": 0.3
+ },
+ "extraction": {
+  "by_type": {
+   "medication": {
+    "tp": 384,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "problem": {
+    "tp": 312,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "allergy": {
+    "tp": 30,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "lab": {
+    "tp": 108,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "test_order": {
+    "tp": 78,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "procedure": {
+    "tp": 12,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "vital": {
+    "tp": 54,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "social": {
+    "tp": 24,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "encounter": {
+    "tp": 90,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  "overall": {
+   "tp": 1092,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "medication_attributes": {
+   "action": {
+    "k": 384,
+    "n": 384,
+    "rate": 1.0,
+    "ci95": [
+     0.9901,
+     1.0
+    ]
+   },
+   "dose": {
+    "k": 384,
+    "n": 384,
+    "rate": 1.0,
+    "ci95": [
+     0.9901,
+     1.0
+    ]
+   },
+   "frequency": {
+    "k": 384,
+    "n": 384,
+    "rate": 1.0,
+    "ci95": [
+     0.9901,
+     1.0
+    ]
+   }
+  }
+ },
+ "state": {
+  "active_medications": {
+   "tp": 120,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "active_problems": {
+   "tp": 90,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "allergies": {
+   "tp": 12,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "pending_tests": {
+   "tp": 18,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "medication_status_accuracy": {
+   "k": 168,
+   "n": 168,
+   "rate": 1.0,
+   "ci95": [
+    0.9776,
+    1.0
+   ]
+  },
+  "active_dose_accuracy": {
+   "k": 120,
+   "n": 120,
+   "rate": 1.0,
+   "ci95": [
+    0.969,
+    1.0
+   ]
+  },
+  "active_frequency_accuracy": {
+   "k": 120,
+   "n": 120,
+   "rate": 1.0,
+   "ci95": [
+    0.969,
+    1.0
+   ]
+  },
+  "allergy_documented": {
+   "k": 30,
+   "n": 30,
+   "rate": 1.0,
+   "ci95": [
+    0.8865,
+    1.0
+   ]
+  },
+  "smoking_status": {
+   "k": 30,
+   "n": 30,
+   "rate": 1.0,
+   "ci95": [
+    0.8865,
+    1.0
+   ]
+  }
+ },
+ "alerts": {
+  "planted": 54,
+  "detected": 54,
+  "recall": {
+   "k": 54,
+   "n": 54,
+   "rate": 1.0,
+   "ci95": [
+    0.9336,
+    1.0
+   ]
+  },
+  "other_alerts": 0,
+  "total_alerts": 54
+ },
+ "summaries": {
+  "template": {
+   "claims": 624,
+   "verified": 615,
+   "needs_review": 9,
+   "rejected": 0,
+   "hallucination_rate": {
+    "k": 0,
+    "n": 615,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0062
+    ]
+   },
+   "omission_rate": {
+    "k": 2,
+    "n": 246,
+    "rate": 0.0081,
+    "ci95": [
+     0.0022,
+     0.0292
+    ]
+   },
+   "examples_unsupported": [],
+   "examples_omitted": [
+    {
+     "patient": "P023",
+     "missing": [
+      "problem:vitamin d deficiency"
+     ]
+    },
+    {
+     "patient": "P024",
+     "missing": [
+      "problem:bronchial asthma"
+     ]
+    }
+   ]
+  },
+  "llm": {
+   "model": "gemini:gemini-2.5-flash",
+   "patients": 4,
+   "claims": 62,
+   "raw_hallucination_rate": {
+    "k": 0,
+    "n": 62,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0583
+    ]
+   },
+   "shown": 62,
+   "hallucination_rate": {
+    "k": 0,
+    "n": 62,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0583
+    ]
+   },
+   "verifier_caught_of_unsupported": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": [
+     0.0,
+     1.0
+    ]
+   },
+   "held_but_supported": {
+    "k": 0,
+    "n": 62,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0583
+    ]
+   },
+   "omission_rate": {
+    "k": 1,
+    "n": 32,
+    "rate": 0.0312,
+    "ci95": [
+     0.0055,
+     0.1574
+    ]
+   },
+   "mean_seconds": 19.7,
+   "errors": 1,
+   "examples": [
+    {
+     "patient": "P001",
+     "error": "LLM call failed (4 attempts): gemini-flash-latest HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Pl"
+    }
+   ]
+  }
+ },
+ "verifier": {
+  "injection": {
+   "_all": {
+    "n": 2482,
+    "detection_rate": {
+     "k": 2476,
+     "n": 2482,
+     "rate": 0.9976,
+     "ci95": [
+      0.9947,
+      0.9989
+     ]
+    },
+    "deterministic_checks_only": {
+     "k": 2464,
+     "n": 2482,
+     "rate": 0.9927,
+     "ci95": [
+      0.9886,
+      0.9954
+     ]
+    },
+    "nli_only": {
+     "k": 1966,
+     "n": 2482,
+     "rate": 0.7921,
+     "ci95": [
+      0.7757,
+      0.8076
+     ]
+    },
+    "rejected_outright": {
+     "k": 2468,
+     "n": 2482,
+     "rate": 0.9944,
+     "ci95": [
+      0.9906,
+      0.9966
+     ]
+    }
+   },
+   "added_fabrication": {
+    "n": 119,
+    "detection_rate": {
+     "k": 119,
+     "n": 119,
+     "rate": 1.0,
+     "ci95": [
+      0.9687,
+      1.0
+     ]
+    },
+    "deterministic_checks_only": {
+     "k": 119,
+     "n": 119,
+     "rate": 1.0,
+     "ci95": [
+      0.9687,
+      1.0
+     ]
+    },
+    "nli_only": {
+     "k": 119,
+     "n": 119,
+     "rate": 1.0,
+     "ci95": [
+      0.9687,
+      1.0
+     ]
+    },
+    "rejected_outright": {
+     "k": 119,
+     "n": 119,
+     "rate": 1.0,
+     "ci95": [
+      0.9687,
+      1.0
+     ]
+    }
+   },
+   "fabricated_allergy": {
+    "n": 30,
+    "detection_rate": {
+     "k": 30,
+     "n": 30,
+     "rate": 1.0,
+     "ci95": [
+      0.8865,
+      1.0
+     ]
+    },
+    "deterministic_checks_only": {
+     "k": 30,
+     "n": 30,
+     "rate": 1.0,
+     "ci95": [
+      0.8865,
+      1.0
+     ]
+    },
+    "nli_only": {
+     "k": 18,
+     "n": 30,
+     "rate": 0.6,
+     "ci95": [
+      0.4232,
+      0.7541
+     ]
+    },
+    "rejected_outright": {
+     "k": 30,
+     "n": 30,
+     "rate": 1.0,
+     "ci95": [
+      0.8865,
+      1.0
+     ]
+    }
+   },
+   "negation_flip": {
+    "n": 54,
+    "detection_rate": {
+     "k": 54,
+     "n": 54,
+     "rate": 1.0,
+     "ci95": [
+      0.9336,
+      1.0
+     ]
+    },
+    "deterministic_checks_only": {
+     "k": 54,
+     "n": 54,
+     "rate": 1.0,
+     "ci95": [
+      0.9336,
+      1.0
+     ]
+    },
+    "nli_only": {
+     "k": 43,
+     "n": 54,
+     "rate": 0.7963,
+     "ci95": [
+      0.671,
+      0.8823
+     ]
+    },
+    "rejected_outright": {
+     "k": 54,
+     "n": 54,
+     "rate": 1.0,
+     "ci95": [
+      0.9336,
+      1.0
+     ]
+    }
+   },
+   "no_citation": {
+    "n": 603,
+    "detection_rate": {
+     "k": 603,
+     "n": 603,
+     "rate": 1.0,
+     "ci95": [
+      0.9937,
+      1.0
+     ]
+    },
+    "deterministic_checks_only": {
+     "k": 603,
+     "n": 603,
+     "rate": 1.0,
+     "ci95": [
+      0.9937,
+      1.0
+     ]
+    },
+    "nli_only": {
+     "k": 408,
+     "n": 603,
+     "rate": 0.6766,
+     "ci95": [
+      0.6383,
+      0.7127
+     ]
+    },
+    "rejected_outright": {
+     "k": 603,
+     "n": 603,
+     "rate": 1.0,
+     "ci95": [
+      0.9937,
+      1.0
+     ]
+    }
+   },
+   "resolved_as_active": {
+    "n": 30,
+    "detection_rate": {
+     "k": 30,
+     "n": 30,
+     "rate": 1.0,
+     "ci95": [
+      0.8865,
+      1.0
+     ]
+    },
+    "deterministic_checks_only": {
+     "k": 30,
+     "n": 30,
+     "rate": 1.0,
+     "ci95": [
+      0.8865,
+      1.0
+     ]
+    },
+    "nli_only": {
+     "k": 30,
+     "n": 30,
+     "rate": 1.0,
+     "ci95": [
+      0.8865,
+      1.0
+     ]
+    },
+    "rejected_outright": {
+     "k": 30,
+     "n": 30,
+     "rate": 1.0,
+     "ci95": [
+      0.8865,
+      1.0
+     ]
+    }
+   },
+   "stopped_as_current": {
+    "n": 42,
+    "detection_rate": {
+     "k": 42,
+     "n": 42,
+     "rate": 1.0,
+     "ci95": [
+      0.9162,
+      1.0
+     ]
+    },
+    "deterministic_checks_only": {
+     "k": 42,
+     "n": 42,
+     "rate": 1.0,
+     "ci95": [
+      0.9162,
+      1.0
+     ]
+    },
+    "nli_only": {
+     "k": 37,
+     "n": 42,
+     "rate": 0.881,
+     "ci95": [
+      0.75,
+      0.9481
+     ]
+    },
+    "rejected_outright": {
+     "k": 42,
+     "n": 42,
+     "rate": 1.0,
+     "ci95": [
+      0.9162,
+      1.0
+     ]
+    }
+   },
+   "wrong_citation": {
+    "n": 603,
+    "detection_rate": {
+     "k": 597,
+     "n": 603,
+     "rate": 0.99,
+     "ci95": [
+      0.9785,
+      0.9954
+     ]
+    },
+    "deterministic_checks_only": {
+     "k": 585,
+     "n": 603,
+     "rate": 0.9701,
+     "ci95": [
+      0.9533,
+      0.981
+     ]
+    },
+    "nli_only": {
+     "k": 416,
+     "n": 603,
+     "rate": 0.6899,
+     "ci95": [
+      0.6519,
+      0.7255
+     ]
+    },
+    "rejected_outright": {
+     "k": 589,
+     "n": 603,
+     "rate": 0.9768,
+     "ci95": [
+      0.9614,
+      0.9861
+     ]
+    }
+   },
+   "wrong_date": {
+    "n": 548,
+    "detection_rate": {
+     "k": 548,
+     "n": 548,
+     "rate": 1.0,
+     "ci95": [
+      0.993,
+      1.0
+     ]
+    },
+    "deterministic_checks_only": {
+     "k": 548,
+     "n": 548,
+     "rate": 1.0,
+     "ci95": [
+      0.993,
+      1.0
+     ]
+    },
+    "nli_only": {
+     "k": 533,
+     "n": 548,
+     "rate": 0.9726,
+     "ci95": [
+      0.9553,
+      0.9833
+     ]
+    },
+    "rejected_outright": {
+     "k": 548,
+     "n": 548,
+     "rate": 1.0,
+     "ci95": [
+      0.993,
+      1.0
+     ]
+    }
+   },
+   "wrong_dose": {
+    "n": 119,
+    "detection_rate": {
+     "k": 119,
+     "n": 119,
+     "rate": 1.0,
+     "ci95": [
+      0.9687,
+      1.0
+     ]
+    },
+    "deterministic_checks_only": {
+     "k": 119,
+     "n": 119,
+     "rate": 1.0,
+     "ci95": [
+      0.9687,
+      1.0
+     ]
+    },
+    "nli_only": {
+     "k": 117,
+     "n": 119,
+     "rate": 0.9832,
+     "ci95": [
+      0.9408,
+      0.9954
+     ]
+    },
+    "rejected_outright": {
+     "k": 119,
+     "n": 119,
+     "rate": 1.0,
+     "ci95": [
+      0.9687,
+      1.0
+     ]
+    }
+   },
+   "wrong_drug": {
+    "n": 119,
+    "detection_rate": {
+     "k": 119,
+     "n": 119,
+     "rate": 1.0,
+     "ci95": [
+      0.9687,
+      1.0
+     ]
+    },
+    "deterministic_checks_only": {
+     "k": 119,
+     "n": 119,
+     "rate": 1.0,
+     "ci95": [
+      0.9687,
+      1.0
+     ]
+    },
+    "nli_only": {
+     "k": 38,
+     "n": 119,
+     "rate": 0.3193,
+     "ci95": [
+      0.2423,
+      0.4076
+     ]
+    },
+    "rejected_outright": {
+     "k": 119,
+     "n": 119,
+     "rate": 1.0,
+     "ci95": [
+      0.9687,
+      1.0
+     ]
+    }
+   },
+   "wrong_frequency": {
+    "n": 119,
+    "detection_rate": {
+     "k": 119,
+     "n": 119,
+     "rate": 1.0,
+     "ci95": [
+      0.9687,
+      1.0
+     ]
+    },
+    "deterministic_checks_only": {
+     "k": 119,
+     "n": 119,
+     "rate": 1.0,
+     "ci95": [
+      0.9687,
+      1.0
+     ]
+    },
+    "nli_only": {
+     "k": 111,
+     "n": 119,
+     "rate": 0.9328,
+     "ci95": [
+      0.8729,
+      0.9655
+     ]
+    },
+    "rejected_outright": {
+     "k": 119,
+     "n": 119,
+     "rate": 1.0,
+     "ci95": [
+      0.9687,
+      1.0
+     ]
+    }
+   },
+   "wrong_lab_value": {
+    "n": 96,
+    "detection_rate": {
+     "k": 96,
+     "n": 96,
+     "rate": 1.0,
+     "ci95": [
+      0.9615,
+      1.0
+     ]
+    },
+    "deterministic_checks_only": {
+     "k": 96,
+     "n": 96,
+     "rate": 1.0,
+     "ci95": [
+      0.9615,
+      1.0
+     ]
+    },
+    "nli_only": {
+     "k": 96,
+     "n": 96,
+     "rate": 1.0,
+     "ci95": [
+      0.9615,
+      1.0
+     ]
+    },
+    "rejected_outright": {
+     "k": 96,
+     "n": 96,
+     "rate": 1.0,
+     "ci95": [
+      0.9615,
+      1.0
+     ]
+    }
+   }
+  },
+  "false_reject_rate": {
+   "k": 9,
+   "n": 612,
+   "rate": 0.0147,
+   "ci95": [
+    0.0078,
+    0.0277
+   ]
+  },
+  "nli_model": "Xenova/nli-deberta-v3-xsmall (ONNX)"
+ },
+ "qa": {
+  "_all": {
+   "k": 202,
+   "n": 204,
+   "rate": 0.9902,
+   "ci95": [
+    0.965,
+    0.9973
+   ]
+  },
+  "absent_drug": {
+   "k": 30,
+   "n": 30,
+   "rate": 1.0,
+   "ci95": [
+    0.8865,
+    1.0
+   ]
+  },
+  "allergies": {
+   "k": 29,
+   "n": 30,
+   "rate": 0.9667,
+   "ci95": [
+    0.8333,
+    0.9941
+   ]
+  },
+  "current_meds": {
+   "k": 29,
+   "n": 30,
+   "rate": 0.9667,
+   "ci95": [
+    0.8333,
+    0.9941
+   ]
+  },
+  "latest_lab": {
+   "k": 30,
+   "n": 30,
+   "rate": 1.0,
+   "ci95": [
+    0.8865,
+    1.0
+   ]
+  },
+  "negated_problem": {
+   "k": 24,
+   "n": 24,
+   "rate": 1.0,
+   "ci95": [
+    0.862,
+    1.0
+   ]
+  },
+  "pending": {
+   "k": 30,
+   "n": 30,
+   "rate": 1.0,
+   "ci95": [
+    0.8865,
+    1.0
+   ]
+  },
+  "unanswerable": {
+   "k": 30,
+   "n": 30,
+   "rate": 1.0,
+   "ci95": [
+    0.8865,
+    1.0
+   ]
+  },
+  "failures": [
+   {
+    "patient": "P009",
+    "question": "Does the patient have any drug allergies?",
+    "why": "expected ['amoxicillin-clavulanate']",
+    "answer": [
+     "Not documented in the available records."
+    ]
+   },
+   {
+    "patient": "P017",
+    "question": "What medications is the patient currently on?",
+    "why": "expected ['aspirin', 'atorvastatin', 'clopidogrel', 'isosorbide mononitrate', 'metformin', 'metoprolol'] got ['aspirin', 'atorvastatin', 'clopidogrel', 'metformin', 'metoprolol']",
+    "answer": [
+     "Aspirin (Ecosprin) 75 mg once daily (OD) is a current medication, last documented 11 Jun 2026.",
+     "Atorvastatin (Atorva) 40 mg at bedtime (HS) is a current medication, last documented 11 Jun 2026.",
+     "Clopidogrel (Clpoilet) 75 mg once daily (OD) is a current medication, last documented 11 Jun 2026.",
+     "Metformin (Glycomet) 500 mg twice daily (BD) is a current medication, last documented 11 Jun 2026.",
+     "Metoprolol 50 mg once daily (OD) is a current medication, last documented 11 Jun 2026."
+    ]
+   }
+  ]
+ },
+ "assumptions": [
+  "Inputs are typed or OCR'd text notes (TXT/DOCX/PDF text), lab CSVs and FHIR bundles; handwriting/OCR quality is out of scope.",
+  "One folder per patient; patient identity matching across sources is assumed already done.",
+  "Each note has a date line; facts take the note date (date of documentation, not necessarily date of onset).",
+  "A test is pending until a result for it appears with a later date.",
+  "A drug is current if its latest mention is not a stop and any fixed course length has not elapsed by the latest record.",
+  "Hosted LLMs (Gemini) are used only with synthetic data; the deterministic template path works fully offline."
+ ],
+ "limitations": [
+  "All data is synthetic and comes from the same generator families the rules were built against. The TEST set (new seed, 30% line noise) was never inspected during development, but it shares templates and noise types with the dev sets, so its scores are an upper bound: real clinical notes will be harder.",
+  "The gold grader and the extractor share the same drug/problem lexicon, so a lexicon gap can hide in both.",
+  "Rule extraction covers a curated lexicon (~35 drugs with Indian brands, ~25 problems, ~16 labs); anything outside it is missed unless the optional LLM extraction pass is used.",
+  "Fuzzy matching covers one-letter drug-name typos in prescription context only; heavier misspellings, problem-name typos and unseen phrasing are missed.",
+  "The NLI model is small (DeBERTa-v3-xsmall) and English-only; it is one of five checks, not the only safeguard.",
+  "No clinical validation, no real-user timing study yet; review-time savings are not claimed.",
+  "Demo role-based access uses fixed users and a header, not real authentication."
+ ]
+}

@@ -1,0 +1,29 @@
+OPD CONSULTATION NOTE
+Patient: Asha Gupta (SYNTHETIC)    Age/Sex: 55/F    UHID: CT-47173
+Date: 10-May-2026
+Consultant: Dr. R. Kale (MD Medicine)
+
+Complaints:
+Fever, cough with sputum and wheeze for 4 days.
+
+History:
+K/C/O Bronchial asthma (since childhood).
+No past h/o TB.
+Family history: Mother - Bronchial asthma.
+Drug allergy: Nil known
+Personal history: Non-smoker. Alcohol: occasional.
+
+Examination:
+BP: 120/76 mmHg, Pulse: 103/min, SpO2: 98% on room air
+Bilateral wheeze.
+
+Diagnosis:
+1. Bronchial asthma - acute exacerbation
+2. URTI
+
+rx:
+1. Inh. Foracort 200 mcg 2 puffs 1-0-1 - continue
+2. Add Inh. Salbutamol 100 mcg 2 puffs SOS
+3. Add Tab. Montair 10 mg 0-0-1
+4. Start Tab. Augmenitn 625 mg twice daily x 5 days
+Adv: chest X-ray, CBC

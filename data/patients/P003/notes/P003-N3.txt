@@ -1,0 +1,18 @@
+OPD FOLLOW-UP NOTE
+Patient: Anil Shinde (SYNTHETIC)    Age/Sex: 63/M    UHID: CT-49033
+Date: 31-Oct-2026
+Consultant: Dr. R. Kale (MD Medicine)
+
+Complaints:
+Knee pain controlled. Gastric symptoms resolved.
+
+Assessment:
+1. Hypothyroidism
+2. OA knee
+3. Gastritis - resolved
+
+Rx:
+1. Tab. Thyronorm 75 mcg once daily - continue
+2. Tab. Dolo 650 mg SOS
+3. T. Shelcal 500 mg once daily
+Stop Tab. Pantoprazole due to symptoms resolved

@@ -1,0 +1,23 @@
+NEPHROLOGY OPD NOTE
+Patient: Lata Reddy (SYNTHETIC)    Age/Sex: 53/F    UHID: CT-54899
+Date: 05 Apr 2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Oedema reduced. Generalised weakness
+
+Investigations:
+s. potassium: 5.9 mmol/l
+
+Diagnosis:
+1. CKD stage 3
+2. Hyperkalemia - mild
+3. Hypertension
+
+Rx:
+continue tab. telma 40 mg once daily
+T. Istavel 50 mg OD
+Increase Tab. Amlong to 10mg once daily
+T. Lasix 20mg 1-0-0 - continue
+Low potassium diet explained. Repeat electrolytes in 1 week.
+Investigations advised: S. electrolytes

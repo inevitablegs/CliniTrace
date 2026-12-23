@@ -1,0 +1,18 @@
+OPD FOLLOW-UP NOTE
+Patient: Anil Sharma (SYNTHETIC)    Age/Sex: 66/M    UHID: CT-17837
+Date: 29-Oct-2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+Complaints:
+Knee pain controlled. Gastric symptoms resolved.
+
+Assessment:
+1. Hypothyroidism
+2. OA knee
+3. Gastritis - resolved
+
+Rx:
+1. Continue Tab. Thyroonrm 75 mcg 1-0-0
+2. Tab. Parcaetamol 650 mg SOS
+3. Continue T. Shelcal 500 mg 1-0-0
+Stop Tab. Pantoprazole (symptoms resolved)

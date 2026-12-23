@@ -1,0 +1,48 @@
+{
+ "patient_id": "P027",
+ "name": "Asha Iyer",
+ "age": 55,
+ "sex": "F",
+ "uhid": "CT-90752",
+ "archetype": "cad",
+ "synthetic": true,
+ "noise": 0.25,
+ "documents": [
+  {
+   "doc_id": "P027-N1",
+   "kind": "discharge_summary",
+   "title": "Discharge Summary",
+   "date": "2026-03-11",
+   "author": "Dr. A. Rao (DM Cardiology)",
+   "file": "notes/P027-N1.txt"
+  },
+  {
+   "doc_id": "P027-N2",
+   "kind": "note",
+   "title": "Cardiology OPD Note",
+   "date": "2026-03-25",
+   "author": "Dr. A. Rao (DM Cardiology)",
+   "file": "notes/P027-N2.txt"
+  },
+  {
+   "doc_id": "P027-N3",
+   "kind": "note",
+   "title": "Cardiology OPD Note",
+   "date": "2026-05-20",
+   "author": "Dr. A. Rao (DM Cardiology)",
+   "file": "notes/P027-N3.txt"
+  },
+  {
+   "doc_id": "P027-LABS",
+   "kind": "csv",
+   "title": "Lab results",
+   "file": "labs.csv"
+  },
+  {
+   "doc_id": "P027-FHIR",
+   "kind": "fhir",
+   "title": "Previous hospital record (FHIR)",
+   "file": "fhir_bundle.json"
+  }
+ ]
+}

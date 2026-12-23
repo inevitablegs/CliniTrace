@@ -1,0 +1,31 @@
+OPD CONSULTATION NOTE
+Patient: Shobha Iyer (SYNTHETIC)    Age/Sex: 53/F    UHID: CT-20490
+Date: 12/05/2026
+Consultant: Dr. R. Kale (MD Medicine)
+
+complaints:
+Routine follow-up. Increased thirst for 2 months.
+
+History:
+K/C/O DM type 2 (since 3 yrs), HTN (since 3 yrs).
+No h/o TB or Bronchial asthma.
+Family history: Father - CAD.
+Allergies: NKDA
+Personal history: Smoker - 10 cigarettes/day. Alcohol: occasional
+
+examination:
+BP: 159/96 mmHg, Pulse: 77/min, SpO2: 98% on room air
+
+Investigations:
+hba1c: 9.0 %
+FBS: 178 mg/dL
+
+Impression:
+1. DM type 2 - uncontrolled
+2. HTN
+
+Rx:
+1. tab. metformin 500 mg twice daily
+2. Add Tab. Telma 40 mg OD
+investigations advised: lipid profile, kft
+Review after 6 weeks with reports.

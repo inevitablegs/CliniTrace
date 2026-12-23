@@ -1,0 +1,23 @@
+OPD FOLLOW-UP NOTE
+Patient: Sunita Sharma (SYNTHETIC)    Age/Sex: 63/F    UHID: CT-54776
+Date: 25-Jun-2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+Came with reports. No fresh complaints.
+
+Examination:
+BP: 137/83 mmHg, Pulse: 72/min, SpO2: 98% on room air
+Lipid profile and KFT reviewed (see lab report).
+
+assessment:
+1. DM type 2
+2. HTN - better controlled
+3. Dyslipidemia - new
+
+Rx:
+Increase Tab. Glycomet to 1000mg 1-0-1
+Continue Tab. Telmisartan 40 mg once daily
+Start Tab. Atorva 10 mg 0-0-1
+Counselled on smoking cessation
+Advised: HbA1c

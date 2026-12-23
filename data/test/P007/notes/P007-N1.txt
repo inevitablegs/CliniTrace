@@ -1,0 +1,26 @@
+DISCHARGE SUMMARY
+Patient: Kavita Joshi (SYNTHETIC)    Age/Sex: 46/F    UHID: CT-73656
+Date: 10 May 2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Diagnosis:
+1. Acute coronary syndrome - NSTEMI (anterior wall)
+2. coronary artery disease - single vessel (lad)
+3. Type 2 DM
+
+Course in hospital:
+Admitted with retrosternal chest pain for 2 hours. Troponin I was raised. PTCA with stent to LAD done.
+troponin i: 2.79 ng/ml
+2D Echo: EF 40%, hypokinesia of LAD territory
+No history of CVA or CKD stage 3.
+Personal history: Ex-smoker, quit 5 years ago. Alcohol: occasional.
+
+Discharge medications:
+1. Start Tab. Aspirin 75 mg OD
+2. Tab. Clopilet 75 mg 1-0-0 (new)
+3. T. Atorvastatin 80 mg 0-0-1 (new)
+4. Start Tab. Met XL 25 mg OD
+5. Tab. Glycomet 500 mg 1-0-1 - continue
+6. Add T. Pantocid 40 mg once daily
+Investigations advised: lipid profile
+Follow up in cardiology OPD after 2 weeks.

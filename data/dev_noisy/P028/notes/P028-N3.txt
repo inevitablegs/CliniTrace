@@ -1,0 +1,18 @@
+OPD FOLLOW-UP NOTE
+Patient: Rajesh Patil (SYNTHETIC)    Age/Sex: 47/M    UHID: CT-93037
+Date: 06 Aug 2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+Complaints:
+Knee pain controlled. Gastric symptoms resolved.
+
+Impression:
+1. Hypothyroidism
+2. OA knee
+3. Gastritis - resolved
+
+Rx:
+1. Tab. Levothyroxine 75 mcg OD - continue
+2. Tab. Dolo 650 mg SOS - continue
+3. T. Shelcal 500 mg once daily
+Stop Tab. Pantoprazole in view of symptoms resolved

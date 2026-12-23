@@ -1,0 +1,23 @@
+NEPHROLOGY OPD NOTE
+Patient: Ashok Reddy (SYNTHETIC)    Age/Sex: 64/M    UHID: CT-57567
+Date: 30/04/2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Oedema reduced. Generalised weakness.
+
+investigations:
+S. potassium: 5.8 mmol/L
+
+Assessment:
+1. CKD stage 3
+2. Hyperkalemia - mild
+3. HTN
+
+Rx:
+t. telma 40 mg once daily
+Tab. Istavel 50 mg once daily - continue
+T. Amlong dose increased to 10 mg once daily
+Tab. Lasix 20 mg 1-0-0 - continue
+Low potassium diet explained. Repeat electrolytes in 1 week.
+Adv: S. electrolytes

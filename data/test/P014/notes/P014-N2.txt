@@ -1,0 +1,24 @@
+OPD FOLLOW-UP NOTE
+Patient: Lata Patil (SYNTHETIC)    Age/Sex: 49/F    UHID: CT-43811
+Date: 23/04/2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+complaints:
+Itchy red rash over trunk from day 3 of antibiotic. Cough improving.
+
+Investigations:
+Chest X-ray: No consolidation
+
+History:
+Allergies: Amoxicillin-clavulanate (Augmentin) (urticarial rash)
+
+Assessment:
+1. Drug rash - amoxicillin-clavulanate
+2. bronchial asthma - improving
+
+Rx:
+Tab. Augmentin discontinued (drug rash)
+Start Tab. Azithral 500 mg OD x 3 days
+Add T. Cetzine 10 mg at bedtime x 5 days
+Inh. Budesonide/formoterol 200 mcg 2 puffs 1-0-1 - continue
+T. Motnelukast 10 mg at bedtime

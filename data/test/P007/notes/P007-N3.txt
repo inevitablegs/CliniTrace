@@ -1,0 +1,23 @@
+CARDIOLOGY OPD NOTE
+Patient: Kavita Joshi (SYNTHETIC)    Age/Sex: 46/F    UHID: CT-73656
+Date: 14 Jul 2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+Occasional exertional chest tightness.
+
+Examination:
+bp: 117/78 mmhg, pulse: 65/min, spo2: 98% on room air
+
+Diagnosis:
+1. CAD
+2. Type 2 DM
+
+Rx:
+1. Tab. Aspirin 75 mg OD
+2. Tab. Clopilet 75 mg once daily - continue
+3. Continue T. Atorvastatin 40 mg HS
+4. increase tab. met xl to 50 mg 1-0-0
+5. Tab. Glycoemt 500 mg BD
+6. Add Tab. Isosorbide mononitrate 30 mg once daily
+Stop Tab. Pantocid in view of symptoms settled

@@ -1,0 +1,20 @@
+OPD FOLLOW-UP NOTE
+Patient: Vijay Nair (SYNTHETIC)    Age/Sex: 57/M    UHID: CT-44080
+Date: 02/08/2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+Complaints:
+Burning epigastric pain for 2 weeks. Knee pain better.
+
+diagnosis:
+1. Hypothyroidism - now euthyroid
+2. OA knee
+3. Gastritis - NSAID related
+4. Vitamin D deficiency
+
+Rx:
+Discontinue Tab. Zerodol (gastritis)
+Tab. Thyronorm 75 mcg OD
+Start Tab. Pantocid 40 mg once daily
+Continue Tab. Shelcal 500 mg once daily
+Physiotherapy for knees advised.

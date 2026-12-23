@@ -1,0 +1,42 @@
+{
+ "patient_id": "P006",
+ "name": "Sunita Joshi",
+ "age": 61,
+ "sex": "F",
+ "uhid": "CT-36348",
+ "archetype": "diabetes_htn",
+ "synthetic": true,
+ "noise": 0.3,
+ "documents": [
+  {
+   "doc_id": "P006-N1",
+   "kind": "note",
+   "title": "OPD Consultation Note",
+   "date": "2026-06-09",
+   "author": "Dr. P. Nadkarni (MD Medicine)",
+   "file": "notes/P006-N1.txt"
+  },
+  {
+   "doc_id": "P006-N2",
+   "kind": "note",
+   "title": "OPD Follow-up Note",
+   "date": "2026-07-25",
+   "author": "Dr. P. Nadkarni (MD Medicine)",
+   "file": "notes/P006-N2.txt"
+  },
+  {
+   "doc_id": "P006-N3",
+   "kind": "note",
+   "title": "OPD Follow-up Note",
+   "date": "2026-10-01",
+   "author": "Dr. P. Nadkarni (MD Medicine)",
+   "file": "notes/P006-N3.txt"
+  },
+  {
+   "doc_id": "P006-LABS",
+   "kind": "csv",
+   "title": "Lab results",
+   "file": "labs.csv"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+CARDIOLOGY OPD NOTE
+Patient: Lata Nair (SYNTHETIC)    Age/Sex: 45/F    UHID: CT-32442
+Date: 04/06/2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+No chest pain. Mild cough and sore throat for 3 days, low grade fever.
+
+Examination:
+BP: 124/77 mmHg, Pulse: 63/min, SpO2: 98% on room air
+
+Assessment:
+1. CAD - post PTCA
+2. URTI
+
+Rx:
+T. Aspirin 75 mg once daily - continue
+T. Clopilet 75 mg OD - continue
+reduce tab. atorva to 40 mg 0-0-1
+Tab. Met XL 25mg 1-0-0 - continue
+Start Tab. Augmentin 625 mg twice daily x 5 days
+adv: 2d echo

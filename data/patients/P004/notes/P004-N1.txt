@@ -1,0 +1,29 @@
+OPD CONSULTATION NOTE
+Patient: Rajesh Sharma (SYNTHETIC)    Age/Sex: 50/M    UHID: CT-60779
+Date: 18 Mar 2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+Fever, cough with sputum and wheeze for 4 days.
+
+History:
+K/C/O Bronchial asthma (since childhood).
+No past h/o TB.
+Family history: Mother - Bronchial asthma.
+Allergies: No known drug allergies
+Personal history: Non-smoker. Alcohol: occasional.
+
+Examination:
+BP: 124/76 mmHg, Pulse: 102/min, SpO2: 98% on room air
+Bilateral wheeze.
+
+Diagnosis:
+1. Bronchial asthma - acute exacerbation
+2. URTI
+
+Rx:
+1. Inh. Foracort 200 mcg 2 puffs BD - continue
+2. Inh. Asthalin 100 mcg 2 puffs SOS (new)
+3. Add Tab. Montair 10 mg HS
+4. Add Tab. Amoxicillin-clavulanate 625 mg 1-0-1 x 5 days
+Adv: chest X-ray, CBC

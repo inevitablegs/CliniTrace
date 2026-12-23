@@ -1,0 +1,29 @@
+OPD CONSULTATION NOTE
+Patient: Meena Reddy (SYNTHETIC)    Age/Sex: 45/F    UHID: CT-78380
+Date: 22/06/2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Bilateral knee pain for 6 months, worse on climbing stairs. Fatigue.
+
+History:
+K/C/O Hypothyroidism (since 7 yrs)
+No h/o T2DM or HTN.
+
+Examination:
+bp: 131/79 mmhg, pulse: 77/min, spo2: 98% on room air
+Crepitus both knees.
+
+Investigations:
+TSH: 8.7 mIU/L
+
+Assessment:
+1. Hypothyroidism - inadequately replaced
+2. OA knee - bilateral
+
+Rx:
+1. T. Levothyroxine dose increased to 75 mcg once daily
+2. start tab. zerodol 100 mg bd
+3. Start Tab. Dolo 650 mg SOS
+4. Start Tab. Shelcal 1-0-0
+Adv: TSH, Vit D level

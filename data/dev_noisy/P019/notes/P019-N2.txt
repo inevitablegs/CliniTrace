@@ -1,0 +1,24 @@
+OPD FOLLOW-UP NOTE
+Patient: Vijay Kulkarni (SYNTHETIC)    Age/Sex: 42/M    UHID: CT-27289
+Date: 23 Jun 2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Itchy red rash over trunk from day 3 of antibiotic. Cough improving.
+
+Investigations:
+Chest X-ray: No consolidation
+
+History:
+Allergies: Amoxicillin-clavulanate (Augmentin) (urticarial rash)
+
+assessment:
+1. Drug rash - amoxicillin-clavulanate
+2. Bronchial asthma - improving
+
+Rx:
+Stop Tab. Augmentin due to drug rash
+Add T. Azithral 500 mg OD x 3 days
+Tab. Cetzine 10 mg HS x 5 days (new)
+Continue Inh. Budesonide/formoterol 200 mcg 2 puffs BD
+Continue T. Montair 10 mg 0-0-1

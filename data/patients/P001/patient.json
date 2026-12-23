@@ -1,0 +1,42 @@
+{
+ "patient_id": "P001",
+ "name": "Sunita Reddy",
+ "age": 60,
+ "sex": "F",
+ "uhid": "CT-39318",
+ "archetype": "diabetes_htn",
+ "synthetic": true,
+ "noise": 0.0,
+ "documents": [
+  {
+   "doc_id": "P001-N1",
+   "kind": "note",
+   "title": "OPD Consultation Note",
+   "date": "2026-06-12",
+   "author": "Dr. R. Kale (MD Medicine)",
+   "file": "notes/P001-N1.txt"
+  },
+  {
+   "doc_id": "P001-N2",
+   "kind": "note",
+   "title": "OPD Follow-up Note",
+   "date": "2026-07-31",
+   "author": "Dr. R. Kale (MD Medicine)",
+   "file": "notes/P001-N2.txt"
+  },
+  {
+   "doc_id": "P001-N3",
+   "kind": "note",
+   "title": "OPD Follow-up Note",
+   "date": "2026-10-08",
+   "author": "Dr. R. Kale (MD Medicine)",
+   "file": "notes/P001-N3.txt"
+  },
+  {
+   "doc_id": "P001-LABS",
+   "kind": "csv",
+   "title": "Lab results",
+   "file": "labs.csv"
+  }
+ ]
+}

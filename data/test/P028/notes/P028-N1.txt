@@ -1,0 +1,29 @@
+OPD CONSULTATION NOTE
+Patient: Ashok Reddy (SYNTHETIC)    Age/Sex: 54/M    UHID: CT-93482
+Date: 13-Mar-2026
+Consultant: Dr. R. Kale (MD Medicine)
+
+Complaints:
+bilateral knee pain for 6 months, worse on climbing stairs. fatigue.
+
+History:
+K/C/O Hypothyroidism (since 3 yrs).
+No h/o Type 2 DM or HTN
+
+Examination:
+BP: 127/84 mmHg, Pulse: 70/min, SpO2: 98% on room air
+Crepitus both knees.
+
+Investigations:
+TSH: 8.6 mIU/L
+
+Diagnosis:
+1. hypothyroidism - inadequately replaced
+2. OA knee - bilateral
+
+Rx:
+1. Tab. Thyronorm dose increased to 75 mcg OD
+2. Add Tab. Aceclofenac 100 mg BD
+3. Tab. Dolo 650 mg SOS (new)
+4. Add Tab. Shelcal once daily
+Adv: TSH, Vit D level

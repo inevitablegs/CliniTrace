@@ -1,0 +1,42 @@
+{
+ "patient_id": "P003",
+ "name": "Rekha Shinde",
+ "age": 71,
+ "sex": "F",
+ "uhid": "CT-59856",
+ "archetype": "thyroid_oa",
+ "synthetic": true,
+ "noise": 0.3,
+ "documents": [
+  {
+   "doc_id": "P003-N1",
+   "kind": "note",
+   "title": "OPD Consultation Note",
+   "date": "2026-05-08",
+   "author": "Dr. S. Mehta (MD Medicine)",
+   "file": "notes/P003-N1.txt"
+  },
+  {
+   "doc_id": "P003-N2",
+   "kind": "note",
+   "title": "OPD Follow-up Note",
+   "date": "2026-06-26",
+   "author": "Dr. S. Mehta (MD Medicine)",
+   "file": "notes/P003-N2.txt"
+  },
+  {
+   "doc_id": "P003-N3",
+   "kind": "note",
+   "title": "OPD Follow-up Note",
+   "date": "2026-09-06",
+   "author": "Dr. S. Mehta (MD Medicine)",
+   "file": "notes/P003-N3.txt"
+  },
+  {
+   "doc_id": "P003-LABS",
+   "kind": "csv",
+   "title": "Lab results",
+   "file": "labs.csv"
+  }
+ ]
+}

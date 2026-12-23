@@ -1,0 +1,23 @@
+OPD FOLLOW-UP NOTE
+Patient: Anjali Iyer (SYNTHETIC)    Age/Sex: 47/F    UHID: CT-19994
+Date: 13 Jul 2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Mild epigastric discomfort. Did not get HbA1c done.
+
+Examination:
+BP: 130/81 mmHg, Pulse: 78/min, SpO2: 98% on room air
+
+Impression:
+1. T2DM
+2. Hypertension
+3. Dyslipidemia
+4. Gastritis
+
+Rx:
+1. Tab. Glycomet 1000 mg 1-0-1 - continue
+2. T. Telma 40 mg 1-0-0 - continue
+3. Tab. Atorva 10 mg HS
+4. Add T. Pantoprazole 40 mg 1-0-0
+Adv: HbA1c

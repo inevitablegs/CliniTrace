@@ -1,0 +1,18 @@
+OPD FOLLOW-UP NOTE
+Patient: Vijay Iyer (SYNTHETIC)    Age/Sex: 49/M    UHID: CT-25081
+Date: 22/08/2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+Complaints:
+Knee pain controlled. Gastric symptoms resolved.
+
+assessment:
+1. hypothyroidism
+2. OA knee
+3. Gastritis - resolved
+
+Rx:
+1. Continue T. Thyronorm 75 mcg 1-0-0
+2. Continue T. Dolo 650 mg SOS
+3. Tab. Shelcal 500 mg once daily
+Discontinue Tab. Pantocid due to symptoms resolved

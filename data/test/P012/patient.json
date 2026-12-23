@@ -1,0 +1,48 @@
+{
+ "patient_id": "P012",
+ "name": "Pooja Iyer",
+ "age": 64,
+ "sex": "F",
+ "uhid": "CT-26949",
+ "archetype": "cad",
+ "synthetic": true,
+ "noise": 0.3,
+ "documents": [
+  {
+   "doc_id": "P012-N1",
+   "kind": "discharge_summary",
+   "title": "Discharge Summary",
+   "date": "2026-05-04",
+   "author": "Dr. A. Rao (DM Cardiology)",
+   "file": "notes/P012-N1.txt"
+  },
+  {
+   "doc_id": "P012-N2",
+   "kind": "note",
+   "title": "Cardiology OPD Note",
+   "date": "2026-05-23",
+   "author": "Dr. A. Rao (DM Cardiology)",
+   "file": "notes/P012-N2.txt"
+  },
+  {
+   "doc_id": "P012-N3",
+   "kind": "note",
+   "title": "Cardiology OPD Note",
+   "date": "2026-07-21",
+   "author": "Dr. A. Rao (DM Cardiology)",
+   "file": "notes/P012-N3.txt"
+  },
+  {
+   "doc_id": "P012-LABS",
+   "kind": "csv",
+   "title": "Lab results",
+   "file": "labs.csv"
+  },
+  {
+   "doc_id": "P012-FHIR",
+   "kind": "fhir",
+   "title": "Previous hospital record (FHIR)",
+   "file": "fhir_bundle.json"
+  }
+ ]
+}

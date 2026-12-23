@@ -1,0 +1,23 @@
+NEPHROLOGY OPD NOTE
+Patient: Asha Kulkarni (SYNTHETIC)    Age/Sex: 66/F    UHID: CT-50921
+Date: 27/03/2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Feels better.
+
+Examination:
+BP: 136/86 mmHg, Pulse: 79/min, SpO2: 98% on room air
+potassium improved on repeat (see lab report).
+
+impression:
+1. CKD stage 3
+2. DM type 2
+3. HTN
+4. Hyperkalemia - resolved
+
+rx:
+1. T. Telma 40 mg OD
+2. Tab. Istavel 50 mg once daily - continue
+3. Continue T. Amlong 10 mg OD
+4. tab. lasix 20 mg once daily - continue

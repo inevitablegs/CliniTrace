@@ -1,0 +1,23 @@
+NEPHROLOGY OPD NOTE
+Patient: Mahesh Sharma (SYNTHETIC)    Age/Sex: 44/M    UHID: CT-80576
+Date: 29 Apr 2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Feels better.
+
+Examination:
+BP: 138/85 mmHg, Pulse: 79/min, SpO2: 98% on room air
+Potassium improved on repeat (see lab report).
+
+Diagnosis:
+1. CKD stage 3
+2. DM type 2
+3. HTN
+4. Hyperkalemia - resolved
+
+Rx:
+1. continue tab. telma 40 mg once daily
+2. T. Istavel 50mg 1-0-0 - continue
+3. Tab. Amlodipine 10 mg 1-0-0 - continue
+4. T. Lasix 20 mg OD - continue

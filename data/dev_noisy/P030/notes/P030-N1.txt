@@ -1,0 +1,35 @@
+OPD CONSULTATION NOTE
+Patient: Ashok Nair (SYNTHETIC)    Age/Sex: 49/M    UHID: CT-49984
+Date: 25-Mar-2026
+Consultant: Dr. R. Kale (MD Medicine)
+
+Complaints:
+Pedal oedema for 1 month. Reduced urine output.
+
+History:
+K/C/O DM type 2 (since 11 yrs), Hypertension (since 8 yrs).
+Past history: Pulmonary TB treated in 2015, completed ATT.
+Drug allergy: Nil known
+Personal history: Non-smoker. Alcohol: occasional
+
+Examination:
+BP: 163/94 mmHg, Pulse: 78/min, SpO2: 98% on room air
+
+Investigations:
+S. creatinine: 1.7 mg/dL
+eGFR: 42 mL/min/1.73m2
+hba1c: 7.9 %
+
+Assessment:
+1. CKD stage 3 - diabetic nephropathy
+2. DM type 2
+3. Hypertension
+
+Rx:
+Stop Tab. Glycomet (eGFR 42)
+T. Sitagliptin 50 mg 1-0-0 (new)
+Tab. Telma 40 mg 1-0-0
+Add Tab. Amlong 5 mg once daily
+Start Tab. Lasix 20 mg once daily
+Avoid NSAIDs. Low salt diet.
+Investigations advised: S. electrolytes, fundus examination

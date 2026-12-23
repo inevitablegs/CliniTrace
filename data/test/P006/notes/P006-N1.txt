@@ -1,0 +1,31 @@
+OPD CONSULTATION NOTE
+Patient: Sunita Joshi (SYNTHETIC)    Age/Sex: 61/F    UHID: CT-36348
+Date: 09/06/2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+routine follow-up. increased thirst for 2 months.
+
+History:
+K/C/O T2DM (since 9 yrs), HTN (since 3 yrs).
+No h/o TB or Bronchial asthma.
+Family history: Father - CAD.
+Allergies: NKDA
+Personal history: Smoker - 10 cigarettes/day. Alcohol: occasional.
+
+Examination:
+BP: 146/90 mmHg, Pulse: 87/min, SpO2: 98% on room air
+
+investigations:
+HbA1c: 8.7 %
+FBS: 163 mg/dL
+
+Diagnosis:
+1. T2DM - uncontrolled
+2. HTN
+
+Rx:
+1. Continue T. Metformin 500 mg 1-0-1
+2. Start Tab. Telma 40mg 1-0-0
+Advised: lipid profile, KFT
+Review after 6 weeks with reports

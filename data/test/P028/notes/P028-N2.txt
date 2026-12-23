@@ -1,0 +1,20 @@
+OPD FOLLOW-UP NOTE
+Patient: Ashok Reddy (SYNTHETIC)    Age/Sex: 54/M    UHID: CT-93482
+Date: 27-Apr-2026
+Consultant: Dr. R. Kale (MD Medicine)
+
+Complaints:
+Burning epigastric pain for 2 weeks. Knee pain better.
+
+Assessment:
+1. Hypothyroidism - now euthyroid
+2. oa knee
+3. Gastritis - NSAID related
+4. Vitamin D deficiency
+
+Rx:
+Stop Tab. Aceclofenac in view of gastritis
+Continue T. Thyroonrm 75 mcg OD
+Start Tab. Pantoprazole 40 mg 1-0-0
+Tab. Shelcal 500 mg once daily
+Physiotherapy for knees advised

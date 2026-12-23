@@ -1,0 +1,31 @@
+OPD CONSULTATION NOTE
+Patient: Pooja Kulkarni (SYNTHETIC)    Age/Sex: 53/F    UHID: CT-63351
+Date: 03 Apr 2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+Complaints:
+routine follow-up. increased thirst for 2 months.
+
+History:
+k/c/o type 2 dm (since 3 yrs), htn (since 4 yrs).
+No h/o TB or Bronchial asthma.
+Family history: Father - CAD.
+Allergies: NKDA
+Personal history: Smoker - 10 cigarettes/day. Alcohol: occasional.
+
+Examination:
+BP: 147/91 mmHg, Pulse: 80/min, SpO2: 98% on room air
+
+Investigations:
+HbA1c: 8.3 %
+FBS: 175 mg/dL
+
+Impression:
+1. Type 2 DM - uncontrolled
+2. HTN
+
+Rx:
+1. T. Meftormin 500 mg 1-0-1
+2. Start Tab. Telma 40 mg o.d.
+Adv: lipid profile, KFT
+Review after 6 weeks with reports.

@@ -1,0 +1,18 @@
+OPD FOLLOW-UP NOTE
+Patient: Lata Kulkarni (SYNTHETIC)    Age/Sex: 44/F    UHID: CT-31075
+Date: 18/05/2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+Complaints:
+asthma well controlled. rash resolved. night symptoms once a week.
+
+Assessment:
+1. Bronchial asthma - partly controlled
+2. Drug rash - resolved
+3. URTI - resolved
+
+Rx:
+1. Inh. Budesonide/formoterol 200 mcg 2 puffs BD - continue
+2. Inh. Asthalin 100 mcg 2 puffs SOS
+3. Continue Tab. Montair 10 mg HS
+Inhaler technique reviewed.

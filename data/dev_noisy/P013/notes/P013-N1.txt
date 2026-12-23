@@ -1,0 +1,29 @@
+OPD CONSULTATION NOTE
+Patient: Anil Sharma (SYNTHETIC)    Age/Sex: 66/M    UHID: CT-17837
+Date: 29-Jun-2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+Complaints:
+Bilateral knee pain for 6 months, worse on climbing stairs. Fatigue.
+
+History:
+K/C/O Hypothyroidism (since 7 yrs).
+No h/o Type 2 DM or Hypertension.
+
+Examination:
+BP: 124/84 mmHg, Pulse: 77/min, SpO2: 98% on room air
+Crepitus both knees.
+
+Investigations:
+TSH: 9.4 mIU/L
+
+Diagnosis:
+1. Hypothyroidism - inadequately replaced
+2. OA knee - bilateral
+
+rx:
+1. Increase Tab. Thyronorm to 75 mcg once daily
+2. T. Zerodol 100 mg BD (new)
+3. Add Tab. Paracetamol 650 mg SOS
+4. Start Tab. Shelcal once daily
+Investigations advised: TSH, Vit D level

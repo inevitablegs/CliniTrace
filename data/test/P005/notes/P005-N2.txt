@@ -1,0 +1,23 @@
+NEPHROLOGY OPD NOTE
+Patient: Asha Kulkarni (SYNTHETIC)    Age/Sex: 66/F    UHID: CT-50921
+Date: 15/03/2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+complaints:
+Oedema reduced. Generalised weakness.
+
+Investigations:
+S. potassium: 5.9 mmol/L
+
+Impression:
+1. CKD stage 3
+2. Hyperkalemia - mild
+3. HTN
+
+rx:
+Continue Tab. Telma 40 mg 1-0-0
+Continue Tab. Istavel 50 mg 1-0-0
+T. Amlong dose increased to 10 mg OD
+T. Lasix 20 mg once daily - continue
+Low potassium diet explained. Repeat electrolytes in 1 week.
+Adv: S. electrolytes

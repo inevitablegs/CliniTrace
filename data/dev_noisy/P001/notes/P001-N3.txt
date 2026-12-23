@@ -1,0 +1,23 @@
+OPD FOLLOW-UP NOTE
+Patient: Sanjay Patil (SYNTHETIC)    Age/Sex: 71/M    UHID: CT-64619
+Date: 12 Sep 2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+Complaints:
+Mild epigastric discomfort. Did not get HbA1c done.
+
+Examination:
+BP: 136/86 mmHg, Pulse: 72/min, SpO2: 98% on room air
+
+Impression:
+1. type 2 dm
+2. Hypertension
+3. Dyslipidemia
+4. Gastritis
+
+Rx:
+1. Continue Tab. Glycomet 1000 mg twice daily
+2. Tab. Telma 40 mg 1-0-0 - continue
+3. T. Atorvastatin 10mg 0-0-1
+4. Add T. Pantocid 40 mg OD
+Adv: HbA1c

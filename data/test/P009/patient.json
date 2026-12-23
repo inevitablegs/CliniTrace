@@ -1,0 +1,42 @@
+{
+ "patient_id": "P009",
+ "name": "Vijay Joshi",
+ "age": 46,
+ "sex": "M",
+ "uhid": "CT-78176",
+ "archetype": "asthma",
+ "synthetic": true,
+ "noise": 0.3,
+ "documents": [
+  {
+   "doc_id": "P009-N1",
+   "kind": "note",
+   "title": "OPD Consultation Note",
+   "date": "2026-03-14",
+   "author": "Dr. S. Mehta (MD Medicine)",
+   "file": "notes/P009-N1.txt"
+  },
+  {
+   "doc_id": "P009-N2",
+   "kind": "note",
+   "title": "OPD Follow-up Note",
+   "date": "2026-03-23",
+   "author": "Dr. S. Mehta (MD Medicine)",
+   "file": "notes/P009-N2.txt"
+  },
+  {
+   "doc_id": "P009-N3",
+   "kind": "note",
+   "title": "OPD Follow-up Note",
+   "date": "2026-04-26",
+   "author": "Dr. S. Mehta (MD Medicine)",
+   "file": "notes/P009-N3.txt"
+  },
+  {
+   "doc_id": "P009-LABS",
+   "kind": "csv",
+   "title": "Lab results",
+   "file": "labs.csv"
+  }
+ ]
+}

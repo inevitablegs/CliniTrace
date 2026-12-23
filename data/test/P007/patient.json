@@ -1,0 +1,48 @@
+{
+ "patient_id": "P007",
+ "name": "Kavita Joshi",
+ "age": 46,
+ "sex": "F",
+ "uhid": "CT-73656",
+ "archetype": "cad",
+ "synthetic": true,
+ "noise": 0.3,
+ "documents": [
+  {
+   "doc_id": "P007-N1",
+   "kind": "discharge_summary",
+   "title": "Discharge Summary",
+   "date": "2026-05-10",
+   "author": "Dr. A. Rao (DM Cardiology)",
+   "file": "notes/P007-N1.txt"
+  },
+  {
+   "doc_id": "P007-N2",
+   "kind": "note",
+   "title": "Cardiology OPD Note",
+   "date": "2026-05-28",
+   "author": "Dr. A. Rao (DM Cardiology)",
+   "file": "notes/P007-N2.txt"
+  },
+  {
+   "doc_id": "P007-N3",
+   "kind": "note",
+   "title": "Cardiology OPD Note",
+   "date": "2026-07-14",
+   "author": "Dr. A. Rao (DM Cardiology)",
+   "file": "notes/P007-N3.txt"
+  },
+  {
+   "doc_id": "P007-LABS",
+   "kind": "csv",
+   "title": "Lab results",
+   "file": "labs.csv"
+  },
+  {
+   "doc_id": "P007-FHIR",
+   "kind": "fhir",
+   "title": "Previous hospital record (FHIR)",
+   "file": "fhir_bundle.json"
+  }
+ ]
+}

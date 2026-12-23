@@ -1,0 +1,18 @@
+OPD FOLLOW-UP NOTE
+Patient: Rekha Nair (SYNTHETIC)    Age/Sex: 61/F    UHID: CT-42039
+Date: 14-Apr-2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+Asthma well controlled. Rash resolved. Night symptoms once a week
+
+Assessment:
+1. Bronchial asthma - partly controlled
+2. Drug rash - resolved
+3. URTI - resolved
+
+rx:
+1. Continue Inh. Foracort 200 mcg 2 puffs twice daily
+2. Inh. Asthalin 100 mcg 2 puffs SOS
+3. Tab. Montair 10 mg HS - continue
+Inhaler technique reviewed.

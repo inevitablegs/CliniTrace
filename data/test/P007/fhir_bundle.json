@@ -1,0 +1,49 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "P007",
+    "name": [
+     {
+      "text": "Kavita Joshi (SYNTHETIC)"
+     }
+    ],
+    "gender": "female"
+   }
+  },
+  {
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "P007-alg1",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "Penicillin"
+    },
+    "recordedDate": "2025-04-05",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "urticaria"
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "Imported from previous hospital record"
+     }
+    ]
+   }
+  }
+ ]
+}

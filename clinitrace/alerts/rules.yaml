@@ -1,0 +1,77 @@
+# Missing-information and safety alert rules.
+# `check` names a function in clinitrace/alerts/engine.py; `params` are passed to it.
+# Severity: high (could harm if missed), medium (needs follow-up), low (documentation gap).
+
+- id: allergy_status_missing
+  check: allergy_not_documented
+  severity: high
+  message: "Allergy status not documented in any source (no allergy and no NKDA statement)."
+
+- id: allergy_drug_conflict
+  check: allergy_conflict
+  severity: high
+  message: "{drug} prescribed on {date} although an allergy to {allergen} ({reaction}) is recorded."
+
+- id: nkda_then_allergy
+  check: nkda_contradiction
+  severity: medium
+  message: "Records say NKDA on {nkda_date} but an allergy to {allergen} was recorded on {allergy_date}. Use the allergy."
+
+- id: pending_test
+  check: pending_tests
+  severity: medium
+  params: {min_days: 0}
+  message: "{test} ordered on {date}; no result found in the record."
+
+- id: med_dose_missing
+  check: med_missing_field
+  severity: medium
+  params: {field: dose}
+  message: "{drug} prescribed on {date} without a documented dose."
+
+- id: med_frequency_missing
+  check: med_missing_field
+  severity: low
+  params: {field: frequency}
+  message: "{drug} prescribed on {date} without a documented frequency."
+
+- id: hyperkalemia_on_raas
+  check: lab_with_drug_class
+  severity: high
+  params: {lab: serum potassium, above: 5.5, classes: [arb, acei, k_sparing]}
+  message: "Potassium {value} on {date} while on {drug} ({drug_class}). Latest potassium: {latest}."
+
+- id: nsaid_in_ckd
+  check: drug_class_with_problem
+  severity: high
+  params: {classes: [nsaid], problem: chronic kidney disease}
+  message: "{drug} (NSAID) active in a patient with chronic kidney disease."
+
+- id: duplicate_class
+  check: duplicate_class
+  severity: medium
+  params: {classes: [statin, ppi, arb, acei, sulfonylurea, dpp4]}
+  message: "Two active drugs of the same class ({drug_class}): {drugs}."
+
+- id: active_med_not_in_latest_note
+  check: med_not_in_latest_note
+  severity: low
+  message: "{drug} is active but not mentioned in the latest note ({date}). Confirm it is still being taken."
+
+- id: smoking_status_missing
+  check: social_not_documented
+  severity: low
+  params: {item: smoking}
+  message: "Smoking status not documented."
+
+- id: abnormal_lab_no_followup
+  check: abnormal_lab_unaddressed
+  enabled: false   # noisy on short records; kept for later tuning
+  severity: low
+  params: {labs: [HbA1c, serum creatinine, eGFR, TSH, LDL cholesterol, serum potassium, hemoglobin]}
+  message: "{lab} {value} {unit} ({flag}) on {date} is the latest value and is not repeated or reviewed later."
+
+- id: undated_document
+  check: undated_documents
+  severity: low
+  message: "Document {doc} has no date; its facts cannot be placed on the timeline."

@@ -1,0 +1,31 @@
+OPD CONSULTATION NOTE
+Patient: Rajesh Iyer (SYNTHETIC)    Age/Sex: 69/M    UHID: CT-58272
+Date: 23 Apr 2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+Routine follow-up. Increased thirst for 2 months.
+
+History:
+K/C/O Type 2 DM (since 7 yrs), Hypertension (since 3 yrs).
+No h/o TB or Bronchial asthma.
+Family history: Father - CAD.
+Allergies: No known drug allergies
+Personal history: Smoker - 10 cigarettes/day. Alcohol: occasional
+
+Examination:
+BP: 159/98 mmHg, Pulse: 81/min, SpO2: 98% on room air
+
+Investigations:
+HbA1c: 8.3 %
+FBS: 164 mg/dL
+
+Diagnosis:
+1. Type 2 DM - uncontrolled
+2. Hypertension
+
+Rx:
+1. Continue Tab. Glycomet 500 mg 1-0-1
+2. Start Tab. Telma 40 mg o.d.
+Advised: lipid profile, KFT
+Review after 6 weeks with reports.

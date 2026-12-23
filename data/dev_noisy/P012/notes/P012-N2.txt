@@ -1,0 +1,22 @@
+CARDIOLOGY OPD NOTE
+Patient: Pooja Joshi (SYNTHETIC)    Age/Sex: 59/F    UHID: CT-72193
+Date: 14 May 2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+complaints:
+No chest pain. Mild cough and sore throat for 3 days, low grade fever.
+
+Examination:
+BP: 126/78 mmHg, Pulse: 68/min, SpO2: 98% on room air
+
+Diagnosis:
+1. CAD - post PTCA
+2. URTI
+
+Rx:
+Continue Tab. Ecosprin 75 mg 1-0-0
+t. clopidogrel 75 mg once daily - continue
+Tab. Atorva dose reduced to 40 mg HS
+continue t. metoprolol 25 mg 1-0-0
+start t. augmentin 625 mg bd x 5 days
+advised: 2d echo

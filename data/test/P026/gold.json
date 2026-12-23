@@ -1,0 +1,539 @@
+{
+ "patient_id": "P026",
+ "facts": [
+  {
+   "type": "encounter",
+   "name": "note",
+   "doc_id": "P026-N1",
+   "date": "2026-03-23",
+   "assertion": "present",
+   "attrs": {
+    "provider": "Dr. P. Nadkarni (MD Medicine)"
+   },
+   "line": "Date: 23 Mar 2026"
+  },
+  {
+   "type": "problem",
+   "name": "type 2 diabetes mellitus",
+   "doc_id": "P026-N1",
+   "date": "2026-03-23",
+   "assertion": "present",
+   "attrs": {},
+   "line": "K/C/O T2DM (since 4 yrs), Hypertension (since 1 yrs)."
+  },
+  {
+   "type": "problem",
+   "name": "hypertension",
+   "doc_id": "P026-N1",
+   "date": "2026-03-23",
+   "assertion": "present",
+   "attrs": {},
+   "line": "K/C/O T2DM (since 4 yrs), Hypertension (since 1 yrs)."
+  },
+  {
+   "type": "problem",
+   "name": "tuberculosis",
+   "doc_id": "P026-N1",
+   "date": "2026-03-23",
+   "assertion": "negated",
+   "attrs": {},
+   "line": "No h/o TB or Bronchial asthma."
+  },
+  {
+   "type": "problem",
+   "name": "bronchial asthma",
+   "doc_id": "P026-N1",
+   "date": "2026-03-23",
+   "assertion": "negated",
+   "attrs": {},
+   "line": "No h/o TB or Bronchial asthma."
+  },
+  {
+   "type": "problem",
+   "name": "coronary artery disease",
+   "doc_id": "P026-N1",
+   "date": "2026-03-23",
+   "assertion": "family",
+   "attrs": {
+    "relation": "father"
+   },
+   "line": "Family history: Father - CAD."
+  },
+  {
+   "type": "allergy",
+   "name": "no known drug allergies",
+   "doc_id": "P026-N1",
+   "date": "2026-03-23",
+   "assertion": "present",
+   "attrs": {
+    "none": true
+   },
+   "line": "Drug allergy: Nil known"
+  },
+  {
+   "type": "social",
+   "name": "smoking status",
+   "doc_id": "P026-N1",
+   "date": "2026-03-23",
+   "assertion": "present",
+   "attrs": {
+    "value": "current"
+   },
+   "line": "Personal history: Smoker - 10 cigarettes/day. Alcohol: occasional."
+  },
+  {
+   "type": "vital",
+   "name": "blood pressure",
+   "doc_id": "P026-N1",
+   "date": "2026-03-23",
+   "assertion": "present",
+   "attrs": {
+    "value": "159/90",
+    "unit": "mmHg"
+   },
+   "line": "BP: 159/90 mmHg, Pulse: 89/min, SpO2: 98% on room air"
+  },
+  {
+   "type": "lab",
+   "name": "HbA1c",
+   "doc_id": "P026-N1",
+   "date": "2026-03-23",
+   "assertion": "present",
+   "attrs": {
+    "value": "9.4",
+    "unit": "%"
+   },
+   "line": "HbA1c: 9.4 %"
+  },
+  {
+   "type": "lab",
+   "name": "FBS",
+   "doc_id": "P026-N1",
+   "date": "2026-03-23",
+   "assertion": "present",
+   "attrs": {
+    "value": "171",
+    "unit": "mg/dL"
+   },
+   "line": "FBS: 171mg/dL"
+  },
+  {
+   "type": "problem",
+   "name": "type 2 diabetes mellitus",
+   "doc_id": "P026-N1",
+   "date": "2026-03-23",
+   "assertion": "present",
+   "attrs": {},
+   "line": "1. T2DM - uncontrolled"
+  },
+  {
+   "type": "problem",
+   "name": "hypertension",
+   "doc_id": "P026-N1",
+   "date": "2026-03-23",
+   "assertion": "present",
+   "attrs": {},
+   "line": "2. Hypertension"
+  },
+  {
+   "type": "medication",
+   "name": "metformin",
+   "doc_id": "P026-N1",
+   "date": "2026-03-23",
+   "assertion": "present",
+   "attrs": {
+    "action": "continue",
+    "dose": "500",
+    "unit": "mg",
+    "frequency": "BD"
+   },
+   "line": "1. Tab. Glycomet 500 mg BD - continue"
+  },
+  {
+   "type": "medication",
+   "name": "telmisartan",
+   "doc_id": "P026-N1",
+   "date": "2026-03-23",
+   "assertion": "present",
+   "attrs": {
+    "action": "start",
+    "dose": "40",
+    "unit": "mg",
+    "frequency": "OD"
+   },
+   "line": "2. start tab. telma 40 mg once daily"
+  },
+  {
+   "type": "test_order",
+   "name": "lipid profile",
+   "doc_id": "P026-N1",
+   "date": "2026-03-23",
+   "assertion": "present",
+   "attrs": {},
+   "line": "Advised: lipid profile, KFT"
+  },
+  {
+   "type": "test_order",
+   "name": "KFT",
+   "doc_id": "P026-N1",
+   "date": "2026-03-23",
+   "assertion": "present",
+   "attrs": {},
+   "line": "Advised: lipid profile, KFT"
+  },
+  {
+   "type": "encounter",
+   "name": "note",
+   "doc_id": "P026-N2",
+   "date": "2026-05-12",
+   "assertion": "present",
+   "attrs": {
+    "provider": "Dr. P. Nadkarni (MD Medicine)"
+   },
+   "line": "Date: 12 May 2026"
+  },
+  {
+   "type": "vital",
+   "name": "blood pressure",
+   "doc_id": "P026-N2",
+   "date": "2026-05-12",
+   "assertion": "present",
+   "attrs": {
+    "value": "135/84",
+    "unit": "mmHg"
+   },
+   "line": "BP: 135/84 mmHg, Pulse: 83/min, SpO2: 98% on room air"
+  },
+  {
+   "type": "problem",
+   "name": "type 2 diabetes mellitus",
+   "doc_id": "P026-N2",
+   "date": "2026-05-12",
+   "assertion": "present",
+   "attrs": {},
+   "line": "1. T2DM"
+  },
+  {
+   "type": "problem",
+   "name": "hypertension",
+   "doc_id": "P026-N2",
+   "date": "2026-05-12",
+   "assertion": "present",
+   "attrs": {},
+   "line": "2. Hypertension - better controlled"
+  },
+  {
+   "type": "problem",
+   "name": "dyslipidemia",
+   "doc_id": "P026-N2",
+   "date": "2026-05-12",
+   "assertion": "present",
+   "attrs": {},
+   "line": "3. Dyslipidemia - new"
+  },
+  {
+   "type": "medication",
+   "name": "metformin",
+   "doc_id": "P026-N2",
+   "date": "2026-05-12",
+   "assertion": "present",
+   "attrs": {
+    "action": "change",
+    "dose": "1000",
+    "unit": "mg",
+    "frequency": "BD"
+   },
+   "line": "Tab. Glycomet dose increased to 1000 mg twice daily"
+  },
+  {
+   "type": "medication",
+   "name": "telmisartan",
+   "doc_id": "P026-N2",
+   "date": "2026-05-12",
+   "assertion": "present",
+   "attrs": {
+    "action": "continue",
+    "dose": "40",
+    "unit": "mg",
+    "frequency": "OD"
+   },
+   "line": "Tab. Telma 40 mg OD"
+  },
+  {
+   "type": "medication",
+   "name": "atorvastatin",
+   "doc_id": "P026-N2",
+   "date": "2026-05-12",
+   "assertion": "present",
+   "attrs": {
+    "action": "start",
+    "dose": "10",
+    "unit": "mg",
+    "frequency": "HS"
+   },
+   "line": "Start Tab. Aotrva 10 mg 0-0-1"
+  },
+  {
+   "type": "test_order",
+   "name": "HbA1c",
+   "doc_id": "P026-N2",
+   "date": "2026-05-12",
+   "assertion": "present",
+   "attrs": {},
+   "line": "Adv: HbA1c"
+  },
+  {
+   "type": "encounter",
+   "name": "note",
+   "doc_id": "P026-N3",
+   "date": "2026-07-13",
+   "assertion": "present",
+   "attrs": {
+    "provider": "Dr. P. Nadkarni (MD Medicine)"
+   },
+   "line": "Date: 13 Jul 2026"
+  },
+  {
+   "type": "vital",
+   "name": "blood pressure",
+   "doc_id": "P026-N3",
+   "date": "2026-07-13",
+   "assertion": "present",
+   "attrs": {
+    "value": "130/81",
+    "unit": "mmHg"
+   },
+   "line": "BP: 130/81 mmHg, Pulse: 78/min, SpO2: 98% on room air"
+  },
+  {
+   "type": "problem",
+   "name": "type 2 diabetes mellitus",
+   "doc_id": "P026-N3",
+   "date": "2026-07-13",
+   "assertion": "present",
+   "attrs": {},
+   "line": "1. T2DM"
+  },
+  {
+   "type": "problem",
+   "name": "hypertension",
+   "doc_id": "P026-N3",
+   "date": "2026-07-13",
+   "assertion": "present",
+   "attrs": {},
+   "line": "2. Hypertension"
+  },
+  {
+   "type": "problem",
+   "name": "dyslipidemia",
+   "doc_id": "P026-N3",
+   "date": "2026-07-13",
+   "assertion": "present",
+   "attrs": {},
+   "line": "3. Dyslipidemia"
+  },
+  {
+   "type": "problem",
+   "name": "gastritis",
+   "doc_id": "P026-N3",
+   "date": "2026-07-13",
+   "assertion": "present",
+   "attrs": {},
+   "line": "4. Gastritis"
+  },
+  {
+   "type": "medication",
+   "name": "metformin",
+   "doc_id": "P026-N3",
+   "date": "2026-07-13",
+   "assertion": "present",
+   "attrs": {
+    "action": "continue",
+    "dose": "1000",
+    "unit": "mg",
+    "frequency": "BD"
+   },
+   "line": "1. Tab. Glycomet 1000 mg 1-0-1 - continue"
+  },
+  {
+   "type": "medication",
+   "name": "telmisartan",
+   "doc_id": "P026-N3",
+   "date": "2026-07-13",
+   "assertion": "present",
+   "attrs": {
+    "action": "continue",
+    "dose": "40",
+    "unit": "mg",
+    "frequency": "OD"
+   },
+   "line": "2. T. Telma 40 mg 1-0-0 - continue"
+  },
+  {
+   "type": "medication",
+   "name": "atorvastatin",
+   "doc_id": "P026-N3",
+   "date": "2026-07-13",
+   "assertion": "present",
+   "attrs": {
+    "action": "continue",
+    "dose": "10",
+    "unit": "mg",
+    "frequency": "HS"
+   },
+   "line": "3. Tab. Atorva 10 mg HS"
+  },
+  {
+   "type": "medication",
+   "name": "pantoprazole",
+   "doc_id": "P026-N3",
+   "date": "2026-07-13",
+   "assertion": "present",
+   "attrs": {
+    "action": "start",
+    "dose": "40",
+    "unit": "mg",
+    "frequency": "OD"
+   },
+   "line": "4. Add T. Pantoprazole 40 mg 1-0-0"
+  },
+  {
+   "type": "test_order",
+   "name": "HbA1c",
+   "doc_id": "P026-N3",
+   "date": "2026-07-13",
+   "assertion": "present",
+   "attrs": {},
+   "line": "Adv: HbA1c"
+  },
+  {
+   "type": "lab",
+   "name": "LDL cholesterol",
+   "doc_id": "P026-LABS",
+   "date": "2026-05-10",
+   "assertion": "present",
+   "attrs": {
+    "value": "170",
+    "unit": "mg/dL"
+   },
+   "line": "2026-05-10,LDL,170,mg/dL"
+  },
+  {
+   "type": "lab",
+   "name": "total cholesterol",
+   "doc_id": "P026-LABS",
+   "date": "2026-05-10",
+   "assertion": "present",
+   "attrs": {
+    "value": "225",
+    "unit": "mg/dL"
+   },
+   "line": "2026-05-10,Total cholesterol,225,mg/dL"
+  },
+  {
+   "type": "lab",
+   "name": "triglycerides",
+   "doc_id": "P026-LABS",
+   "date": "2026-05-10",
+   "assertion": "present",
+   "attrs": {
+    "value": "216",
+    "unit": "mg/dL"
+   },
+   "line": "2026-05-10,TG,216,mg/dL"
+  },
+  {
+   "type": "lab",
+   "name": "serum creatinine",
+   "doc_id": "P026-LABS",
+   "date": "2026-05-10",
+   "assertion": "present",
+   "attrs": {
+    "value": "0.9",
+    "unit": "mg/dL"
+   },
+   "line": "2026-05-10,S. creatinine,0.9,mg/dL"
+  },
+  {
+   "type": "lab",
+   "name": "eGFR",
+   "doc_id": "P026-LABS",
+   "date": "2026-05-10",
+   "assertion": "present",
+   "attrs": {
+    "value": "93",
+    "unit": "mL/min/1.73m2"
+   },
+   "line": "2026-05-10,eGFR,93,mL/min/1.73m2"
+  }
+ ],
+ "expected": {
+  "as_of": "2026-07-13",
+  "medications": {
+   "atorvastatin": {
+    "status": "active",
+    "dose": "10",
+    "unit": "mg",
+    "frequency": "HS",
+    "stopped_on": null,
+    "reason": ""
+   },
+   "metformin": {
+    "status": "active",
+    "dose": "1000",
+    "unit": "mg",
+    "frequency": "BD",
+    "stopped_on": null,
+    "reason": ""
+   },
+   "pantoprazole": {
+    "status": "active",
+    "dose": "40",
+    "unit": "mg",
+    "frequency": "OD",
+    "stopped_on": null,
+    "reason": ""
+   },
+   "telmisartan": {
+    "status": "active",
+    "dose": "40",
+    "unit": "mg",
+    "frequency": "OD",
+    "stopped_on": null,
+    "reason": ""
+   }
+  },
+  "active_medications": [
+   "atorvastatin",
+   "metformin",
+   "pantoprazole",
+   "telmisartan"
+  ],
+  "problems": {
+   "dyslipidemia": "active",
+   "gastritis": "active",
+   "hypertension": "active",
+   "type 2 diabetes mellitus": "active"
+  },
+  "active_problems": [
+   "dyslipidemia",
+   "gastritis",
+   "hypertension",
+   "type 2 diabetes mellitus"
+  ],
+  "allergies": {},
+  "allergy_documented": true,
+  "smoking_status": "current",
+  "pending_tests": [
+   "HbA1c"
+  ],
+  "missing_info": [],
+  "planted": [
+   {
+    "rule": "pending_test",
+    "subject": "HbA1c",
+    "text": "HbA1c ordered at follow-up, no result in record (pending-test alert)"
+   }
+  ]
+ }
+}

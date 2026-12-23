@@ -1,0 +1,23 @@
+CARDIOLOGY OPD NOTE
+Patient: Sanjay Joshi (SYNTHETIC)    Age/Sex: 56/M    UHID: CT-71862
+Date: 24/08/2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+Occasional exertional chest tightness.
+
+Examination:
+BP: 118/77 mmHg, Pulse: 66/min, SpO2: 98% on room air
+
+Impression:
+1. CAD
+2. T2DM
+
+Rx:
+1. Tab. Ecosprin 75 mg once daily
+2. T. Clopidogrel 75 mg once daily - continue
+3. Continue Tab. Atorva 40 mg at bedtime
+4. Tab. Met XL dose increased to 50 mg 1-0-0
+5. Tab. Glycomet 500 mg twice daily - continue
+6. Add Tab. Monotrate 30 mg 1-0-0
+Discontinue Tab. Pantcoid in view of symptoms settled

@@ -1,0 +1,29 @@
+OPD CONSULTATION NOTE
+Patient: Vijay Joshi (SYNTHETIC)    Age/Sex: 46/M    UHID: CT-78176
+Date: 14 Mar 2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+Complaints:
+Fever, cough with sputum and wheeze for 4 days.
+
+history:
+K/C/O Bronchial asthma (since childhood).
+No past h/o TB
+family history: mother - bronchial asthma.
+Allergies: NKDA
+Personal history: Non-smoker. Alcohol: occasional
+
+examination:
+BP: 119/74 mmHg, Pulse: 104/min, SpO2: 98% on room air
+Bilateral wheeze
+
+Impression:
+1. bronchial asthma - acute exacerbation
+2. URTI
+
+Rx:
+1. Inh. Foracort 200 mcg 2 puffs BD - continue
+2. Inh. Asthalin 100 mcg 2 puffs SOS (new)
+3. Add Tab. Montair 10 mg at bedtime
+4. Add Tab. Augmentin 625 mg BD x 5 days
+Investigations advised: chest X-ray, CBC

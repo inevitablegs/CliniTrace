@@ -1,0 +1,26 @@
+DISCHARGE SUMMARY
+Patient: Mahesh Reddy (SYNTHETIC)    Age/Sex: 64/M    UHID: CT-99434
+Date: 02/06/2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Diagnosis:
+1. Acute coronary syndrome - NSTEMI (anterior wall)
+2. Coronary artery disease - single vessel (LAD)
+3. T2DM
+
+Course in hospital:
+Admitted with retrosternal chest pain for 2 hours. Troponin I was raised. PTCA with stent to LAD done.
+Troponin I: 1.64 ng/mL
+2D Echo: EF 45%, hypokinesia of LAD territory
+No history of CVA or CKD stage 3.
+Personal history: Ex-smoker, quit 5 years ago. Alcohol: occasional.
+
+Discharge medications:
+1. Tab. Aspirin 75 mg 1-0-0 (new)
+2. Start T. Clopilet 75 mg once daily
+3. Start T. Atorvastatin 80 mg HS
+4. Start Tab. Met XL 25 mg OD
+5. Tab. Glycomet 500 mg 1-0-1
+6. Start Tab. Pantoprazole 40 mg 1-0-0
+Adv: lipid profile
+Follow up in cardiology OPD after 2 weeks.

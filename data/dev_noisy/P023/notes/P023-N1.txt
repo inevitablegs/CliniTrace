@@ -1,0 +1,29 @@
+OPD CONSULTATION NOTE
+Patient: Mahesh Deshmukh (SYNTHETIC)    Age/Sex: 63/M    UHID: CT-77902
+Date: 31/03/2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Bilateral knee pain for 6 months, worse on climbing stairs. Fatigue.
+
+history:
+K/C/O Hypothyroidism (since 2 yrs).
+No h/o Type 2 DM or HTN.
+
+Examination:
+BP: 125/81 mmHg, Pulse: 70/min, SpO2: 98% on room air
+Crepitus both knees.
+
+Investigations:
+TSH: 8.6 mIU/L
+
+Impression:
+1. Hypothyroidism - inadequately replaced
+2. OA knee - bilateral
+
+rx:
+1. Increase Tab. Thyronorm to 75mcg 1-0-0
+2. Start T. Aceclofenac 100 mg twice daily
+3. Add Tab. Paracetamol 650 mg SOS
+4. Tab. Shelcal once daily (new)
+Investigations advised: TSH, Vit D level

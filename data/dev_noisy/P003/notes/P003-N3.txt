@@ -1,0 +1,18 @@
+OPD FOLLOW-UP NOTE
+Patient: Suresh Gupta (SYNTHETIC)    Age/Sex: 62/M    UHID: CT-64232
+Date: 13 Oct 2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Knee pain controlled. Gastric symptoms resolved.
+
+Impression:
+1. Hypothyroidism
+2. OA knee
+3. Gastritis - resolved
+
+Rx:
+1. T. Levothyroxine 75 mcg once daily
+2. Tab. Dolo 650 mg SOS - continue
+3. Tab. Shelcal 500 mg once daily - continue
+Discontinue Tab. Pantocid in view of symptoms resolved

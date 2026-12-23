@@ -1,0 +1,31 @@
+OPD CONSULTATION NOTE
+Patient: Deepak Joshi (SYNTHETIC)    Age/Sex: 43/M    UHID: CT-63436
+Date: 06 May 2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+Complaints:
+Routine follow-up. Increased thirst for 2 months.
+
+History:
+K/C/O DM type 2 (since 5 yrs), HTN (since 2 yrs)
+No h/o TB or Bronchial asthma.
+Family history: Father - CAD.
+Allergies: No known drug allergies
+Personal history: Smoker - 10 cigarettes/day. Alcohol: occasional.
+
+Examination:
+BP: 146/95 mmHg, Pulse: 84/min, SpO2: 98% on room air
+
+Investigations:
+HbA1c: 8.8 %
+fbs: 186 mg/dl
+
+assessment:
+1. DM type 2 - uncontrolled
+2. HTN
+
+Rx:
+1. Tab. Glycomet 500 mg BD
+2. start t. telmisartan 40 mg 1-0-0
+Advised: lipid profile, KFT
+Review after 6 weeks with reports.

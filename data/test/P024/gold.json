@@ -1,0 +1,469 @@
+{
+ "patient_id": "P024",
+ "facts": [
+  {
+   "type": "encounter",
+   "name": "note",
+   "doc_id": "P024-N1",
+   "date": "2026-04-17",
+   "assertion": "present",
+   "attrs": {
+    "provider": "Dr. R. Kale (MD Medicine)"
+   },
+   "line": "Date: 17 Apr 2026"
+  },
+  {
+   "type": "problem",
+   "name": "bronchial asthma",
+   "doc_id": "P024-N1",
+   "date": "2026-04-17",
+   "assertion": "present",
+   "attrs": {},
+   "line": "K/C/O Bronchial asthma (since childhood)."
+  },
+  {
+   "type": "problem",
+   "name": "tuberculosis",
+   "doc_id": "P024-N1",
+   "date": "2026-04-17",
+   "assertion": "negated",
+   "attrs": {},
+   "line": "No past h/o TB."
+  },
+  {
+   "type": "problem",
+   "name": "bronchial asthma",
+   "doc_id": "P024-N1",
+   "date": "2026-04-17",
+   "assertion": "family",
+   "attrs": {
+    "relation": "mother"
+   },
+   "line": "Family history: Mother - Bronchial asthma."
+  },
+  {
+   "type": "allergy",
+   "name": "no known drug allergies",
+   "doc_id": "P024-N1",
+   "date": "2026-04-17",
+   "assertion": "present",
+   "attrs": {
+    "none": true
+   },
+   "line": "Drug allergy: Nil known"
+  },
+  {
+   "type": "social",
+   "name": "smoking status",
+   "doc_id": "P024-N1",
+   "date": "2026-04-17",
+   "assertion": "present",
+   "attrs": {
+    "value": "never"
+   },
+   "line": "Personal history: Never smoker. Alcohol: occasional."
+  },
+  {
+   "type": "vital",
+   "name": "blood pressure",
+   "doc_id": "P024-N1",
+   "date": "2026-04-17",
+   "assertion": "present",
+   "attrs": {
+    "value": "123/74",
+    "unit": "mmHg"
+   },
+   "line": "bp: 123/74 mmhg, pulse: 98/min, spo2: 98% on room air"
+  },
+  {
+   "type": "problem",
+   "name": "bronchial asthma",
+   "doc_id": "P024-N1",
+   "date": "2026-04-17",
+   "assertion": "present",
+   "attrs": {},
+   "line": "1. Bronchial asthma - acute exacerbation"
+  },
+  {
+   "type": "problem",
+   "name": "upper respiratory tract infection",
+   "doc_id": "P024-N1",
+   "date": "2026-04-17",
+   "assertion": "present",
+   "attrs": {},
+   "line": "2. URTI"
+  },
+  {
+   "type": "medication",
+   "name": "budesonide-formoterol",
+   "doc_id": "P024-N1",
+   "date": "2026-04-17",
+   "assertion": "present",
+   "attrs": {
+    "action": "continue",
+    "dose": "200",
+    "unit": "mcg",
+    "frequency": "BD"
+   },
+   "line": "1. continue inh. budesonide/formoterol 200 mcg 2 puffs twice daily"
+  },
+  {
+   "type": "medication",
+   "name": "salbutamol",
+   "doc_id": "P024-N1",
+   "date": "2026-04-17",
+   "assertion": "present",
+   "attrs": {
+    "action": "start",
+    "dose": "100",
+    "unit": "mcg",
+    "frequency": "SOS"
+   },
+   "line": "2. inh. asthalin 100 mcg 2 puffs sos (new)"
+  },
+  {
+   "type": "medication",
+   "name": "montelukast",
+   "doc_id": "P024-N1",
+   "date": "2026-04-17",
+   "assertion": "present",
+   "attrs": {
+    "action": "start",
+    "dose": "10",
+    "unit": "mg",
+    "frequency": "HS"
+   },
+   "line": "3. Tab. Montelukast 10mg HS (new)"
+  },
+  {
+   "type": "medication",
+   "name": "amoxicillin-clavulanate",
+   "doc_id": "P024-N1",
+   "date": "2026-04-17",
+   "assertion": "present",
+   "attrs": {
+    "action": "start",
+    "dose": "625",
+    "unit": "mg",
+    "frequency": "BD",
+    "duration_days": 5
+   },
+   "line": "4. Add T. Amoxicillin-clavulanate 625 mg twice daily x 5 days"
+  },
+  {
+   "type": "test_order",
+   "name": "chest X-ray",
+   "doc_id": "P024-N1",
+   "date": "2026-04-17",
+   "assertion": "present",
+   "attrs": {},
+   "line": "Adv: chest X-ray, CBC"
+  },
+  {
+   "type": "test_order",
+   "name": "CBC",
+   "doc_id": "P024-N1",
+   "date": "2026-04-17",
+   "assertion": "present",
+   "attrs": {},
+   "line": "Adv: chest X-ray, CBC"
+  },
+  {
+   "type": "encounter",
+   "name": "note",
+   "doc_id": "P024-N2",
+   "date": "2026-04-23",
+   "assertion": "present",
+   "attrs": {
+    "provider": "Dr. R. Kale (MD Medicine)"
+   },
+   "line": "Date: 23 Apr 2026"
+  },
+  {
+   "type": "procedure",
+   "name": "chest X-ray",
+   "doc_id": "P024-N2",
+   "date": "2026-04-23",
+   "assertion": "present",
+   "attrs": {
+    "result": "No consolidation"
+   },
+   "line": "Chest X-ray: No consolidation"
+  },
+  {
+   "type": "allergy",
+   "name": "amoxicillin-clavulanate",
+   "doc_id": "P024-N2",
+   "date": "2026-04-23",
+   "assertion": "present",
+   "attrs": {
+    "reaction": "urticarial rash"
+   },
+   "line": "Allergies: Amoxicillin-clavulanate (Augmentin) (urticarial rash)"
+  },
+  {
+   "type": "problem",
+   "name": "drug rash",
+   "doc_id": "P024-N2",
+   "date": "2026-04-23",
+   "assertion": "present",
+   "attrs": {},
+   "line": "1. Drug rash - amoxicillin-clavulanate"
+  },
+  {
+   "type": "problem",
+   "name": "bronchial asthma",
+   "doc_id": "P024-N2",
+   "date": "2026-04-23",
+   "assertion": "present",
+   "attrs": {},
+   "line": "2. bronchial asthma - improving"
+  },
+  {
+   "type": "medication",
+   "name": "amoxicillin-clavulanate",
+   "doc_id": "P024-N2",
+   "date": "2026-04-23",
+   "assertion": "present",
+   "attrs": {
+    "action": "stop",
+    "reason": "drug rash"
+   },
+   "line": "Tab. Amoxicillin-clavulanate discontinued due to drug rash"
+  },
+  {
+   "type": "medication",
+   "name": "azithromycin",
+   "doc_id": "P024-N2",
+   "date": "2026-04-23",
+   "assertion": "present",
+   "attrs": {
+    "action": "start",
+    "dose": "500",
+    "unit": "mg",
+    "frequency": "OD",
+    "duration_days": 3
+   },
+   "line": "Add Tab. Azitrhal 500 mg once daily x 3 days"
+  },
+  {
+   "type": "medication",
+   "name": "cetirizine",
+   "doc_id": "P024-N2",
+   "date": "2026-04-23",
+   "assertion": "present",
+   "attrs": {
+    "action": "start",
+    "dose": "10",
+    "unit": "mg",
+    "frequency": "HS",
+    "duration_days": 5
+   },
+   "line": "Add Tab. Cetirizine 10 mg 0-0-1 x 5 days"
+  },
+  {
+   "type": "medication",
+   "name": "budesonide-formoterol",
+   "doc_id": "P024-N2",
+   "date": "2026-04-23",
+   "assertion": "present",
+   "attrs": {
+    "action": "continue",
+    "dose": "200",
+    "unit": "mcg",
+    "frequency": "BD"
+   },
+   "line": "Inh. Budesonide/formoterol 200mcg 2 puffs 1-0-1 - continue"
+  },
+  {
+   "type": "medication",
+   "name": "montelukast",
+   "doc_id": "P024-N2",
+   "date": "2026-04-23",
+   "assertion": "present",
+   "attrs": {
+    "action": "continue",
+    "dose": "10",
+    "unit": "mg",
+    "frequency": "HS"
+   },
+   "line": "Tab. Montelukast 10mg at bedtime"
+  },
+  {
+   "type": "encounter",
+   "name": "note",
+   "doc_id": "P024-N3",
+   "date": "2026-05-27",
+   "assertion": "present",
+   "attrs": {
+    "provider": "Dr. R. Kale (MD Medicine)"
+   },
+   "line": "Date: 27 May 2026"
+  },
+  {
+   "type": "problem",
+   "name": "bronchial asthma",
+   "doc_id": "P024-N3",
+   "date": "2026-05-27",
+   "assertion": "present",
+   "attrs": {},
+   "line": "1. bronchial asthma - partly controlled"
+  },
+  {
+   "type": "problem",
+   "name": "drug rash",
+   "doc_id": "P024-N3",
+   "date": "2026-05-27",
+   "assertion": "present",
+   "attrs": {
+    "status": "resolved"
+   },
+   "line": "2. Drug rash - resolved"
+  },
+  {
+   "type": "problem",
+   "name": "upper respiratory tract infection",
+   "doc_id": "P024-N3",
+   "date": "2026-05-27",
+   "assertion": "present",
+   "attrs": {
+    "status": "resolved"
+   },
+   "line": "3. URTI - resolved"
+  },
+  {
+   "type": "medication",
+   "name": "budesonide-formoterol",
+   "doc_id": "P024-N3",
+   "date": "2026-05-27",
+   "assertion": "present",
+   "attrs": {
+    "action": "continue",
+    "dose": "200",
+    "unit": "mcg",
+    "frequency": "BD"
+   },
+   "line": "1. Inh. Budesonide/formoterol 200mcg 2 puffs BD"
+  },
+  {
+   "type": "medication",
+   "name": "salbutamol",
+   "doc_id": "P024-N3",
+   "date": "2026-05-27",
+   "assertion": "present",
+   "attrs": {
+    "action": "continue",
+    "dose": "100",
+    "unit": "mcg",
+    "frequency": "SOS"
+   },
+   "line": "2. Continue Inh. Asthalin 100 mcg 2 puffs SOS"
+  },
+  {
+   "type": "medication",
+   "name": "montelukast",
+   "doc_id": "P024-N3",
+   "date": "2026-05-27",
+   "assertion": "present",
+   "attrs": {
+    "action": "continue",
+    "dose": "10",
+    "unit": "mg",
+    "frequency": "HS"
+   },
+   "line": "3. Tab. Montelukast 10 mg 0-0-1 - continue"
+  },
+  {
+   "type": "lab",
+   "name": "hemoglobin",
+   "doc_id": "P024-LABS",
+   "date": "2026-04-22",
+   "assertion": "present",
+   "attrs": {
+    "value": "13.2",
+    "unit": "g/dL"
+   },
+   "line": "2026-04-22,Hb,13.2,g/dL"
+  }
+ ],
+ "expected": {
+  "as_of": "2026-05-27",
+  "medications": {
+   "amoxicillin-clavulanate": {
+    "status": "stopped",
+    "dose": "625",
+    "unit": "mg",
+    "frequency": "BD",
+    "stopped_on": "2026-04-23",
+    "reason": "drug rash"
+   },
+   "azithromycin": {
+    "status": "completed",
+    "dose": "500",
+    "unit": "mg",
+    "frequency": "OD",
+    "stopped_on": null,
+    "reason": ""
+   },
+   "budesonide-formoterol": {
+    "status": "active",
+    "dose": "200",
+    "unit": "mcg",
+    "frequency": "BD",
+    "stopped_on": null,
+    "reason": ""
+   },
+   "cetirizine": {
+    "status": "completed",
+    "dose": "10",
+    "unit": "mg",
+    "frequency": "HS",
+    "stopped_on": null,
+    "reason": ""
+   },
+   "montelukast": {
+    "status": "active",
+    "dose": "10",
+    "unit": "mg",
+    "frequency": "HS",
+    "stopped_on": null,
+    "reason": ""
+   },
+   "salbutamol": {
+    "status": "active",
+    "dose": "100",
+    "unit": "mcg",
+    "frequency": "SOS",
+    "stopped_on": null,
+    "reason": ""
+   }
+  },
+  "active_medications": [
+   "budesonide-formoterol",
+   "montelukast",
+   "salbutamol"
+  ],
+  "problems": {
+   "bronchial asthma": "active",
+   "drug rash": "resolved",
+   "upper respiratory tract infection": "resolved"
+  },
+  "active_problems": [
+   "bronchial asthma"
+  ],
+  "allergies": {
+   "amoxicillin-clavulanate": "urticarial rash"
+  },
+  "allergy_documented": true,
+  "smoking_status": "never",
+  "pending_tests": [],
+  "missing_info": [],
+  "planted": [
+   {
+    "rule": "nkda_then_allergy",
+    "subject": "amoxicillin-clavulanate",
+    "text": "NKDA at first visit, then Augmentin rash documented (record contradiction alert)"
+   }
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+NEPHROLOGY OPD NOTE
+Patient: Prakash Reddy (SYNTHETIC)    Age/Sex: 67/M    UHID: CT-19482
+Date: 30-Apr-2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Oedema reduced. Generalised weakness.
+
+investigations:
+S. potassium: 6.0 mmol/L
+
+Diagnosis:
+1. CKD stage 3
+2. Hyperkalemia - mild
+3. Hypertension
+
+Rx:
+Continue Tab. Telma 40 mg 1-0-0
+Continue Tab. Sitagliptin 50 mg 1-0-0
+Tab. Amlong dose increased to 10 mg once daily
+tab. lasix 20 mg once daily
+Low potassium diet explained. Repeat electrolytes in 1 week.
+Investigations advised: S. electrolytes

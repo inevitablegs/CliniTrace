@@ -1,0 +1,18 @@
+OPD FOLLOW-UP NOTE
+Patient: Anil Shinde (SYNTHETIC)    Age/Sex: 47/M    UHID: CT-73002
+Date: 27/07/2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+Complaints:
+Asthma well controlled. Rash resolved. Night symptoms once a week.
+
+diagnosis:
+1. Bronchial asthma - partly controlled
+2. Drug rash - resolved
+3. URTI - resolved
+
+Rx:
+1. Inh. Foracort 200 mcg 2 puffs twice daily
+2. Continue Inh. Salbutamol 100 mcg 2 puffs SOS
+3. continue tab. montair 10 mg hs
+Inhaler technique reviewed

@@ -1,0 +1,26 @@
+DISCHARGE SUMMARY
+Patient: Vandana Joshi (SYNTHETIC)    Age/Sex: 59/F    UHID: CT-58467
+Date: 24 May 2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+diagnosis:
+1. Acute coronary syndrome - NSTEMI (anterior wall)
+2. Coronary artery disease - single vessel (LAD)
+3. T2DM
+
+Course in hospital:
+Admitted with retrosternal chest pain for 2 hours. Troponin I was raised. PTCA with stent to LAD done
+Troponin I: 1.45 ng/mL
+2d echo: ef 40%, hypokinesia of lad territory
+No history of CVA or CKD stage 3.
+Personal history: Ex-smoker, quit 5 years ago. Alcohol: occasional.
+
+Discharge medications:
+1. start tab. ecosprin 75 mg od
+2. Start Tab. Clopidogrel 75 mg OD
+3. Start T. Atorva 80mg at bedtime
+4. Tab. Met XL 25 mg 1-0-0 (new)
+5. Tab. Glycomet 500 mg BD
+6. Add Tab. Pantocid 40 mg once daily
+adv: lipid profile
+Follow up in cardiology OPD after 2 weeks.

@@ -1,0 +1,29 @@
+OPD CONSULTATION NOTE
+Patient: Shobha Deshmukh (SYNTHETIC)    Age/Sex: 69/F    UHID: CT-52182
+Date: 23/04/2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+complaints:
+Fever, cough with sputum and wheeze for 4 days.
+
+History:
+K/C/O Bronchial asthma (since childhood).
+No past h/o TB.
+Family history: Mother - Bronchial asthma.
+Allergies: No known drug allergies
+Personal history: Never smoker. Alcohol: occasional.
+
+Examination:
+BP: 118/78 mmHg, Pulse: 102/min, SpO2: 98% on room air
+Bilateral wheeze.
+
+Impression:
+1. Bronchial asthma - acute exacerbation
+2. URTI
+
+Rx:
+1. Continue Inh. Foracort 200 mcg 2 puffs 1-0-1
+2. Inh. Asthalin 100 mcg 2 puffs SOS (new)
+3. Add Tab. Montair 10 mg at bedtime
+4. T. Augmentin 625 mg 1-0-1 x 5 days (new)
+Investigations advised: chest X-ray, CBC

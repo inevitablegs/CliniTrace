@@ -1,0 +1,35 @@
+OPD CONSULTATION NOTE
+Patient: Ashok Iyer (SYNTHETIC)    Age/Sex: 47/M    UHID: CT-69669
+Date: 17/05/2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Pedal oedema for 1 month. Reduced urine output.
+
+History:
+K/C/O DM type 2 (since 12 yrs), HTN (since 7 yrs).
+Past history: Pulmonary TB treated in 2015, completed ATT.
+Allergies: No known drug allergies
+Personal history: Never smoker. Alcohol: occasional.
+
+Examination:
+BP: 150/92 mmHg, Pulse: 78/min, SpO2: 98% on room air
+
+Investigations:
+S. creatinine: 2.0 mg/dL
+eGFR: 39 mL/min/1.73m2
+HbA1c: 7.7 %
+
+Impression:
+1. CKD stage 3 - diabetic nephropathy
+2. DM type 2
+3. HTN
+
+Rx:
+Discontinue Tab. Glycomet (eGFR 39)
+Tab. Sitagliptin 50 mg OD (new)
+Tab. Telma 40 mg OD - continue
+Start T. Amlodipine 5 mg OD
+Start Tab. Furosemide 20 mg once daily
+Avoid NSAIDs. Low salt diet
+Adv: S. electrolytes, fundus examination

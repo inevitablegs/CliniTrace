@@ -1,0 +1,23 @@
+NEPHROLOGY OPD NOTE
+Patient: Anjali Kulkarni (SYNTHETIC)    Age/Sex: 69/F    UHID: CT-99055
+Date: 30-Jun-2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Feels better.
+
+Examination:
+BP: 137/84 mmHg, Pulse: 77/min, SpO2: 98% on room air
+Potassium improved on repeat (see lab report).
+
+Assessment:
+1. CKD stage 3
+2. T2DM
+3. HTN
+4. Hyperkalemia - resolved
+
+Rx:
+1. Tab. Telmisartan 40 mg 1-0-0
+2. Tab. Sitagliptin 50 mg OD - continue
+3. T. Amlong 10 mg o.d. - continue
+4. Tab. Lasix 20 mg 1-0-0

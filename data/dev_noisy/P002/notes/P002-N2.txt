@@ -1,0 +1,22 @@
+CARDIOLOGY OPD NOTE
+Patient: Sanjay Joshi (SYNTHETIC)    Age/Sex: 56/M    UHID: CT-71862
+Date: 01/07/2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+No chest pain. Mild cough and sore throat for 3 days, low grade fever.
+
+Examination:
+BP: 122/80 mmHg, Pulse: 64/min, SpO2: 98% on room air
+
+Diagnosis:
+1. CAD - post PTCA
+2. URTI
+
+Rx:
+Tab. Ecosprin 75 mg OD - continue
+T. Clopidogrel 75 mg OD - continue
+T. Atorva dose reduced to 40 mg 0-0-1
+Continue Tab. Met XL 25 mg once daily
+Start Tab. Amoxicillin-clavulanate 625 mg BD x 5 days
+Adv: 2D Echo

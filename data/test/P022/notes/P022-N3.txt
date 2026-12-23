@@ -1,0 +1,23 @@
+CARDIOLOGY OPD NOTE
+Patient: Vandana Joshi (SYNTHETIC)    Age/Sex: 59/F    UHID: CT-58467
+Date: 04 Aug 2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+complaints:
+occasional exertional chest tightness.
+
+Examination:
+BP: 123/75 mmHg, Pulse: 60/min, SpO2: 98% on room air
+
+Impression:
+1. CAD
+2. T2DM
+
+Rx:
+1. Tab. Ecosprin 75 mg OD
+2. Tab. Clopidogrel 75 mg 1-0-0 - continue
+3. Tab. Atorva 40 mg HS
+4. Increase Tab. Met XL to 50 mg once daily
+5. Continue T. Glycomet 500 mg twice daily
+6. T. Monotrate 30mg 1-0-0 (new)
+Discontinue Tab. Pantocid due to symptoms settled

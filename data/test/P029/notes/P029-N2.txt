@@ -1,0 +1,24 @@
+OPD FOLLOW-UP NOTE
+Patient: Asha Gupta (SYNTHETIC)    Age/Sex: 55/F    UHID: CT-47173
+Date: 18-May-2026
+Consultant: Dr. R. Kale (MD Medicine)
+
+Complaints:
+Itchy red rash over trunk from day 3 of antibiotic. Cough improving.
+
+Investigations:
+Chest X-ray: No consolidation
+
+History:
+Allergies: Amoxicillin-clavulanate (Augmentin) (urticarial rash)
+
+impression:
+1. Drug rash - amoxicillin-clavulanate
+2. Bronchial asthma - improving
+
+Rx:
+Stop Tab. Augmentin due to drug rash
+Start Tab. Azithral 500 mg 1-0-0 x 3 days
+Start Tab. Cetzine 10 mg at bedtime x 5 days
+Inh. Foracort 200 mcg 2 puffs BD - continue
+Tab. Montair 10mg 0-0-1

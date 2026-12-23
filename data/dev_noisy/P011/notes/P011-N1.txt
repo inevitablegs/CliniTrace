@@ -1,0 +1,31 @@
+OPD CONSULTATION NOTE
+Patient: Sunita Sharma (SYNTHETIC)    Age/Sex: 63/F    UHID: CT-54776
+Date: 08-May-2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+Routine follow-up. Increased thirst for 2 months
+
+History:
+K/C/O DM type 2 (since 5 yrs), HTN (since 2 yrs).
+No h/o TB or Bronchial asthma.
+Family history: Father - CAD.
+Drug allergy: Nil known
+Personal history: Smoker - 10 cigarettes/day. Alcohol: occasional.
+
+Examination:
+BP: 147/92 mmHg, Pulse: 84/min, SpO2: 98% on room air
+
+Investigations:
+HbA1c: 9.3 %
+FBS: 176 mg/dL
+
+Diagnosis:
+1. DM type 2 - uncontrolled
+2. HTN
+
+Rx:
+1. Tab. Glycomet 500 mg twice daily
+2. T. Telmisartan 40 mg once daily (new)
+Investigations advised: lipid profile, KFT
+Review after 6 weeks with reports.

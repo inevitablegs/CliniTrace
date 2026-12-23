@@ -1,0 +1,18 @@
+OPD FOLLOW-UP NOTE
+Patient: Ashok Reddy (SYNTHETIC)    Age/Sex: 54/M    UHID: CT-93482
+Date: 08-Jul-2026
+Consultant: Dr. R. Kale (MD Medicine)
+
+complaints:
+Knee pain controlled. Gastric symptoms resolved.
+
+Impression:
+1. Hypothyroidism
+2. OA knee
+3. gastritis - resolved
+
+Rx:
+1. T. Thyronorm 75 mcg 1-0-0
+2. Continue Tab. Dolo 650 mg SOS
+3. Tab. Shelcal 500 mg OD
+Stop Tab. Pantoprazole due to symptoms resolved

@@ -1,0 +1,35 @@
+OPD CONSULTATION NOTE
+Patient: Rajesh Sharma (SYNTHETIC)    Age/Sex: 52/M    UHID: CT-89434
+Date: 28/03/2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+Pedal oedema for 1 month. Reduced urine output.
+
+History:
+K/C/O DM type 2 (since 15 yrs), Hypertension (since 10 yrs)
+Past history: Pulmonary TB treated in 2015, completed ATT.
+Drug allergy: Nil known
+Personal history: Never smoker. Alcohol: occasional.
+
+Examination:
+bp: 164/94 mmhg, pulse: 74/min, spo2: 98% on room air
+
+Investigations:
+s. creatinine: 1.8 mg/dl
+eGFR: 41 mL/min/1.73m2
+HbA1c: 7.7 %
+
+Impression:
+1. CKD stage 3 - diabetic nephropathy
+2. DM type 2
+3. Hypertension
+
+Rx:
+Tab. Glycomet discontinued due to eGFR 41
+Tab. Istavel 50 mg 1-0-0 (new)
+Tab. Telmisartan 40 mg OD
+Tab. Amlong 5 mg OD (new)
+T. Lasix 20mg 1-0-0 (new)
+Avoid NSAIDs. Low salt diet.
+Adv: S. electrolytes, fundus examination

@@ -1,0 +1,22 @@
+CARDIOLOGY OPD NOTE
+Patient: Pooja Patil (SYNTHETIC)    Age/Sex: 72/F    UHID: CT-98436
+Date: 28/03/2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+No chest pain. Mild cough and sore throat for 3 days, low grade fever.
+
+Examination:
+bp: 121/79 mmhg, pulse: 62/min, spo2: 98% on room air
+
+Impression:
+1. CAD - post PTCA
+2. URTI
+
+Rx:
+Tab. Ecosprin 75 mg once daily - continue
+Tab. Clopilet 75mg once daily
+Tab. Atorva dose reduced to 40 mg 0-0-1
+Tab. Met XL 25 mg once daily - continue
+Start Tab. Augmentin 625 mg BD x 5 days
+Adv: 2D Echo

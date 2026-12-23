@@ -1,0 +1,18 @@
+OPD FOLLOW-UP NOTE
+Patient: Rajesh Sharma (SYNTHETIC)    Age/Sex: 50/M    UHID: CT-60779
+Date: 27 Apr 2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+Asthma well controlled. Rash resolved. Night symptoms once a week.
+
+Impression:
+1. Bronchial asthma - partly controlled
+2. Drug rash - resolved
+3. URTI - resolved
+
+Rx:
+1. Inh. Foracort 200 mcg 2 puffs twice daily - continue
+2. Continue Inh. Asthalin 100 mcg 2 puffs SOS
+3. Continue T. Montair 10 mg 0-0-1
+Inhaler technique reviewed.

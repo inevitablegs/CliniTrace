@@ -1,0 +1,20 @@
+OPD FOLLOW-UP NOTE
+Patient: Pooja Deshmukh (SYNTHETIC)    Age/Sex: 43/F    UHID: CT-15722
+Date: 16 May 2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+complaints:
+Burning epigastric pain for 2 weeks. Knee pain better.
+
+Diagnosis:
+1. hypothyroidism - now euthyroid
+2. OA knee
+3. Gastritis - NSAID related
+4. vitamin d deficiency
+
+Rx:
+Tab. Zerodol discontinued due to gastritis
+T. Thyronorm 75 mcg OD
+Add Tab. Pantocid 40mg once daily
+continue t. shelcal 500 mg od
+Physiotherapy for knees advised.

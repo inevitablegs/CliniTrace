@@ -1,0 +1,22 @@
+CARDIOLOGY OPD NOTE
+Patient: Rajesh Deshmukh (SYNTHETIC)    Age/Sex: 71/M    UHID: CT-89181
+Date: 21-Apr-2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+No chest pain. Mild cough and sore throat for 3 days, low grade fever.
+
+Examination:
+BP: 118/75 mmHg, Pulse: 69/min, SpO2: 98% on room air
+
+Diagnosis:
+1. CAD - post PTCA
+2. URTI
+
+Rx:
+T. Ecosprin 75 mg OD - continue
+Continue T. Clopilet 75 mg OD
+Reduce Tab. Atorva to 40mg HS
+Tab. Metoprolol 25 mg 1-0-0
+Tab. Amoxicillin-clavulanate 625 mg BD x 5 days (new)
+Advised: 2D Echo

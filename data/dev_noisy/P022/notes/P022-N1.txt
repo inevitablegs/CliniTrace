@@ -1,0 +1,26 @@
+DISCHARGE SUMMARY
+Patient: Vandana Shinde (SYNTHETIC)    Age/Sex: 59/F    UHID: CT-16200
+Date: 28 Jun 2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Diagnosis:
+1. Acute coronary syndrome - NSTEMI (anterior wall)
+2. Coronary artery disease - single vessel (LAD)
+3. T2DM
+
+Course in hospital:
+Admitted with retrosternal chest pain for 2 hours. Troponin I was raised. PTCA with stent to LAD done.
+Troponin I: 2.96 ng/mL
+2D Echo: EF 45%, hypokinesia of LAD territory
+no history of cva or ckd stage 3.
+personal history: ex-smoker, quit 5 years ago. alcohol: occasional.
+
+Discharge medications:
+1. T. Aspirin 75 mg once daily (new)
+2. Add T. Clopilet 75mg 1-0-0
+3. Tab. Atorva 80 mg at bedtime (new)
+4. Tab. Metoprolol 25 mg once daily (new)
+5. Tab. Metformin 500 mg BD - continue
+6. Add T. Pantocid 40 mg once daily
+Investigations advised: lipid profile
+follow up in cardiology opd after 2 weeks.

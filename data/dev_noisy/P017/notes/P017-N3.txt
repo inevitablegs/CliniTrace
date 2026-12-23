@@ -1,0 +1,23 @@
+CARDIOLOGY OPD NOTE
+Patient: Vandana Deshmukh (SYNTHETIC)    Age/Sex: 55/F    UHID: CT-94057
+Date: 31/07/2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+Occasional exertional chest tightness.
+
+examination:
+BP: 124/76 mmHg, Pulse: 61/min, SpO2: 98% on room air
+
+Assessment:
+1. CAD
+2. Type 2 DM
+
+Rx:
+1. Tab. Ecosprin 75 mg 1-0-0 - continue
+2. Continue Tab. Clopilet 75 mg once daily
+3. tab. atorva 40 mg hs
+4. Increase T. Metoprolol to 50mg 1-0-0
+5. T. Glycomet 500 mg twice daily
+6. Add Tab. Monotrate 30 mg OD
+Discontinue Tab. Pnatocid (symptoms settled)

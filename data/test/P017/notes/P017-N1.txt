@@ -1,0 +1,26 @@
+DISCHARGE SUMMARY
+Patient: Rajesh Deshmukh (SYNTHETIC)    Age/Sex: 71/M    UHID: CT-89181
+Date: 01-Apr-2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Diagnosis:
+1. Acute coronary syndrome - NSTEMI (anterior wall)
+2. Coronary artery disease - single vessel (LAD)
+3. Type 2 DM
+
+Course in hospital:
+Admitted with retrosternal chest pain for 2 hours. Troponin I was raised. PTCA with stent to LAD done.
+Troponin I: 1.4 ng/mL
+2D Echo: EF 45%, hypokinesia of LAD territory
+No history of CVA or CKD stage 3
+personal history: ex-smoker, quit 5 years ago. alcohol: occasional.
+
+Discharge medications:
+1. T. Ecosprin 75 mg 1-0-0 (new)
+2. Start Tab. Clopilet 75 mg OD
+3. Start Tab. Atorva 80 mg at bedtime
+4. Start Tab. Metoprolol 25 mg once daily
+5. Tab. Glycomet 500 mg 1-0-1 - continue
+6. Add Tab. Pantocid 40 mg OD
+Adv: lipid profile
+Follow up in cardiology OPD after 2 weeks.

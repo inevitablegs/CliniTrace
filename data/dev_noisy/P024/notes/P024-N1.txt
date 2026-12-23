@@ -1,0 +1,29 @@
+OPD CONSULTATION NOTE
+Patient: Pooja Kulkarni (SYNTHETIC)    Age/Sex: 63/F    UHID: CT-66501
+Date: 25/03/2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Fever, cough with sputum and wheeze for 4 days.
+
+History:
+K/C/O Bronchial asthma (since childhood).
+No past h/o TB.
+Family history: Mother - Bronchial asthma.
+Allergies: NKDA
+Personal history: Non-smoker. Alcohol: occasional.
+
+Examination:
+BP: 116/77 mmHg, Pulse: 96/min, SpO2: 98% on room air
+Bilateral wheeze.
+
+Impression:
+1. bronchial asthma - acute exacerbation
+2. URTI
+
+Rx:
+1. Inh. Foracort 200 mcg 2 puffs BD
+2. Start Inh. Asthalin 100 mcg 2 puffs SOS
+3. Add Tab. Monatir 10 mg 0-0-1
+4. Tab. Amoxicillin-clavulanate 625 mg twice daily x 5 days (new)
+Adv: chest X-ray, CBC

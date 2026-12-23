@@ -1,0 +1,23 @@
+OPD FOLLOW-UP NOTE
+Patient: Meena Deshmukh (SYNTHETIC)    Age/Sex: 61/F    UHID: CT-60226
+Date: 07-Aug-2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+Complaints:
+mild epigastric discomfort. did not get hba1c done.
+
+Examination:
+BP: 136/81 mmHg, Pulse: 70/min, SpO2: 98% on room air
+
+Diagnosis:
+1. type 2 dm
+2. Hypertension
+3. Dyslipidemia
+4. Gastritis
+
+Rx:
+1. Tab. Glycomet 1000 mg twice daily
+2. Tab. Telma 40 mg 1-0-0
+3. Continue Tab. Atorva 10 mg HS
+4. T. Pantocid 40 mg 1-0-0 (new)
+Advised: HbA1c

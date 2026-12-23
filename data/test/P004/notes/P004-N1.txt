@@ -1,0 +1,29 @@
+OPD CONSULTATION NOTE
+Patient: Rekha Nair (SYNTHETIC)    Age/Sex: 61/F    UHID: CT-42039
+Date: 02-Mar-2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+Fever, cough with sputum and wheeze for 4 days.
+
+history:
+K/C/O Bronchial asthma (since childhood).
+No past h/o TB
+Family history: Mother - Bronchial asthma.
+Drug allergy: Nil known
+Personal history: Non-smoker. Alcohol: occasional.
+
+Examination:
+BP: 126/77 mmHg, Pulse: 93/min, SpO2: 98% on room air
+Bilateral wheeze.
+
+Diagnosis:
+1. Bronchial asthma - acute exacerbation
+2. URTI
+
+Rx:
+1. Inh. Foracort 200 mcg 2 puffs 1-0-1
+2. Start Inh. Asthalin 100 mcg 2 puffs SOS
+3. Add Tab. Montair 10 mg at bedtime
+4. Start Tab. Augmentin 625mg twice daily x 5 days
+adv: chest x-ray, cbc

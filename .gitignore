@@ -1,0 +1,32 @@
+.venv/
+__pycache__/
+*.pyc
+# run outputs; only the reported evaluation is kept
+out/*
+!out/eval/
+out/eval/*
+!out/eval/official/
+!out/eval/report.json
+!out/eval/report.md
+.pytest_cache/
+.local/
+
+# ~580 MB model file: too big for git. Keep it locally or in release storage.
+ledger/backend/models/**/model.onnx
+
+# Frontend (Next.js)
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/next-env.d.ts
+frontend/*.tsbuildinfo
+
+# NLI model weights (download with scripts/get_models.ps1)
+models/**/model.onnx
+frontend_api_samples/
+
+# uploaded patient records (may contain real data)
+data/uploads/
+
+# public-demo build folder (deploy/stage.py)
+.deploy/

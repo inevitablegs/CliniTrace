@@ -1,0 +1,20 @@
+OPD FOLLOW-UP NOTE
+Patient: Rekha Shinde (SYNTHETIC)    Age/Sex: 71/F    UHID: CT-59856
+Date: 26-Jun-2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+Complaints:
+Burning epigastric pain for 2 weeks. Knee pain better.
+
+Diagnosis:
+1. Hypothyroidism - now euthyroid
+2. OA knee
+3. Gastritis - NSAID related
+4. Vitamin D deficiency
+
+Rx:
+discontinue tab. zerodol (gastritis)
+Continue Tab. Thyronorm 75 mcg o.d.
+T. Pantocid 40 mg OD (new)
+Tab. Shelcal 500 mg o.d. - continue
+Physiotherapy for knees advised

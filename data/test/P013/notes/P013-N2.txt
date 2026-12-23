@@ -1,0 +1,20 @@
+OPD FOLLOW-UP NOTE
+Patient: Vijay Iyer (SYNTHETIC)    Age/Sex: 49/M    UHID: CT-25081
+Date: 12/06/2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+Complaints:
+Burning epigastric pain for 2 weeks. Knee pain better.
+
+Impression:
+1. Hypothyroidism - now euthyroid
+2. OA knee
+3. Gastritis - NSAID related
+4. vitamin d deficiency
+
+Rx:
+Stop Tab. Aceclofenac due to gastritis
+Tab. Thryonorm 75 mcg 1-0-0
+Start Tab. Patnocid 40 mg OD
+Tab. Shelcal 500 mg once daily - continue
+Physiotherapy for knees advised.

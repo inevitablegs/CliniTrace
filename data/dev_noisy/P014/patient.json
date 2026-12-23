@@ -1,0 +1,42 @@
+{
+ "patient_id": "P014",
+ "name": "Lata Kulkarni",
+ "age": 44,
+ "sex": "F",
+ "uhid": "CT-31075",
+ "archetype": "asthma",
+ "synthetic": true,
+ "noise": 0.25,
+ "documents": [
+  {
+   "doc_id": "P014-N1",
+   "kind": "note",
+   "title": "OPD Consultation Note",
+   "date": "2026-04-05",
+   "author": "Dr. S. Mehta (MD Medicine)",
+   "file": "notes/P014-N1.txt"
+  },
+  {
+   "doc_id": "P014-N2",
+   "kind": "note",
+   "title": "OPD Follow-up Note",
+   "date": "2026-04-11",
+   "author": "Dr. S. Mehta (MD Medicine)",
+   "file": "notes/P014-N2.txt"
+  },
+  {
+   "doc_id": "P014-N3",
+   "kind": "note",
+   "title": "OPD Follow-up Note",
+   "date": "2026-05-18",
+   "author": "Dr. S. Mehta (MD Medicine)",
+   "file": "notes/P014-N3.txt"
+  },
+  {
+   "doc_id": "P014-LABS",
+   "kind": "csv",
+   "title": "Lab results",
+   "file": "labs.csv"
+  }
+ ]
+}

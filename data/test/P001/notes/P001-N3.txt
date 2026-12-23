@@ -1,0 +1,23 @@
+OPD FOLLOW-UP NOTE
+Patient: Anjali Kulkarni (SYNTHETIC)    Age/Sex: 64/F    UHID: CT-99642
+Date: 21/09/2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+Complaints:
+Mild epigastric discomfort. Did not get HbA1c done.
+
+Examination:
+bp: 128/83 mmhg, pulse: 72/min, spo2: 98% on room air
+
+Impression:
+1. T2DM
+2. Hypertension
+3. Dyslipidemia
+4. Gastritis
+
+Rx:
+1. T. Metformin 1000 mg twice daily - continue
+2. T. Telma 40 mg 1-0-0
+3. Tab. Atorvastatin 10 mg HS - continue
+4. Add Tab. Pantocid 40 mg once daily
+Investigations advised: HbA1c

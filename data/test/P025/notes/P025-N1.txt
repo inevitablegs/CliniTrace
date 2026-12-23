@@ -1,0 +1,35 @@
+OPD CONSULTATION NOTE
+Patient: Anjali Kulkarni (SYNTHETIC)    Age/Sex: 69/F    UHID: CT-99055
+Date: 08-Jun-2026
+Consultant: Dr. R. Kale (MD Medicine)
+
+Complaints:
+Pedal oedema for 1 month. Reduced urine output.
+
+History:
+k/c/o t2dm (since 13 yrs), htn (since 7 yrs).
+Past history: Pulmonary TB treated in 2015, completed ATT.
+Drug allergy: Nil known
+Personal history: Non-smoker. Alcohol: occasional.
+
+Examination:
+BP: 157/94 mmHg, Pulse: 79/min, SpO2: 98% on room air
+
+Investigations:
+S. creatinine: 1.9 mg/dL
+eGFR: 39 mL/min/1.73m2
+HbA1c: 7.7 %
+
+Diagnosis:
+1. CKD stage 3 - diabetic nephropathy
+2. T2DM
+3. HTN
+
+Rx:
+Discontinue Tab. Glycomet due to eGFR 39
+Start T. Sitagliptin 50 mg 1-0-0
+T. Telmisartan 40 mg once daily - continue
+Start T. Amlong 5 mg once daily
+Start Tab. Lasix 20 mg OD
+avoid nsaids. low salt diet.
+Adv: S. electrolytes, fundus examination

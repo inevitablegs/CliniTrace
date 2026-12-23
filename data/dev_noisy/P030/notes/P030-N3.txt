@@ -1,0 +1,23 @@
+NEPHROLOGY OPD NOTE
+Patient: Ashok Nair (SYNTHETIC)    Age/Sex: 49/M    UHID: CT-49984
+Date: 15-Apr-2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Feels better.
+
+Examination:
+BP: 136/87 mmHg, Pulse: 77/min, SpO2: 98% on room air
+potassium improved on repeat (see lab report).
+
+Diagnosis:
+1. CKD stage 3
+2. dm type 2
+3. Hypertension
+4. Hyperkalemia - resolved
+
+Rx:
+1. Continue T. Telma 40 mg o.d.
+2. Tab. Sitagliptin 50 mg 1-0-0 - continue
+3. T. Amlong 10 mg 1-0-0
+4. Tab. Lasix 20 mg once daily - continue

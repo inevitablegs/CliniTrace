@@ -1,0 +1,42 @@
+{
+ "patient_id": "P024",
+ "name": "Pooja Kulkarni",
+ "age": 63,
+ "sex": "F",
+ "uhid": "CT-66501",
+ "archetype": "asthma",
+ "synthetic": true,
+ "noise": 0.25,
+ "documents": [
+  {
+   "doc_id": "P024-N1",
+   "kind": "note",
+   "title": "OPD Consultation Note",
+   "date": "2026-03-25",
+   "author": "Dr. P. Nadkarni (MD Medicine)",
+   "file": "notes/P024-N1.txt"
+  },
+  {
+   "doc_id": "P024-N2",
+   "kind": "note",
+   "title": "OPD Follow-up Note",
+   "date": "2026-04-03",
+   "author": "Dr. P. Nadkarni (MD Medicine)",
+   "file": "notes/P024-N2.txt"
+  },
+  {
+   "doc_id": "P024-N3",
+   "kind": "note",
+   "title": "OPD Follow-up Note",
+   "date": "2026-05-16",
+   "author": "Dr. P. Nadkarni (MD Medicine)",
+   "file": "notes/P024-N3.txt"
+  },
+  {
+   "doc_id": "P024-LABS",
+   "kind": "csv",
+   "title": "Lab results",
+   "file": "labs.csv"
+  }
+ ]
+}

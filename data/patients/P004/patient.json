@@ -1,0 +1,42 @@
+{
+ "patient_id": "P004",
+ "name": "Rajesh Sharma",
+ "age": 50,
+ "sex": "M",
+ "uhid": "CT-60779",
+ "archetype": "asthma",
+ "synthetic": true,
+ "noise": 0.0,
+ "documents": [
+  {
+   "doc_id": "P004-N1",
+   "kind": "note",
+   "title": "OPD Consultation Note",
+   "date": "2026-03-18",
+   "author": "Dr. A. Rao (DM Cardiology)",
+   "file": "notes/P004-N1.txt"
+  },
+  {
+   "doc_id": "P004-N2",
+   "kind": "note",
+   "title": "OPD Follow-up Note",
+   "date": "2026-03-24",
+   "author": "Dr. A. Rao (DM Cardiology)",
+   "file": "notes/P004-N2.txt"
+  },
+  {
+   "doc_id": "P004-N3",
+   "kind": "note",
+   "title": "OPD Follow-up Note",
+   "date": "2026-04-27",
+   "author": "Dr. A. Rao (DM Cardiology)",
+   "file": "notes/P004-N3.txt"
+  },
+  {
+   "doc_id": "P004-LABS",
+   "kind": "csv",
+   "title": "Lab results",
+   "file": "labs.csv"
+  }
+ ]
+}

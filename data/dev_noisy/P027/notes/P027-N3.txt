@@ -1,0 +1,23 @@
+CARDIOLOGY OPD NOTE
+Patient: Asha Iyer (SYNTHETIC)    Age/Sex: 55/F    UHID: CT-90752
+Date: 20/05/2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+Occasional exertional chest tightness.
+
+Examination:
+BP: 120/72 mmHg, Pulse: 61/min, SpO2: 98% on room air
+
+Assessment:
+1. CAD
+2. DM type 2
+
+Rx:
+1. Tab. Aspirin 75 mg 1-0-0
+2. T. Clopilet 75 mg OD - continue
+3. Continue Tab. Atorvastatin 40 mg 0-0-1
+4. Increase Tab. Met XL to 50 mg OD
+5. T. Metformin 500 mg 1-0-1 - continue
+6. Add Tab. Monotrate 30 mg once daily
+Tab. Pantocid discontinued due to symptoms settled

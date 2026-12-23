@@ -1,0 +1,20 @@
+OPD FOLLOW-UP NOTE
+Patient: Mahesh Deshmukh (SYNTHETIC)    Age/Sex: 63/M    UHID: CT-77902
+Date: 23/05/2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Burning epigastric pain for 2 weeks. Knee pain better.
+
+Impression:
+1. hypothyroidism - now euthyroid
+2. OA knee
+3. Gastritis - NSAID related
+4. Vitamin D deficiency
+
+Rx:
+Tab. Aceclofenac discontinued in view of gastritis
+Continue T. Thyronorm 75 mcg OD
+Add T. Pantocid 40 mg OD
+Tab. Shlecal 500 mg once daily - continue
+physiotherapy for knees advised.

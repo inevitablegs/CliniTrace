@@ -1,0 +1,23 @@
+NEPHROLOGY OPD NOTE
+Patient: Ashok Iyer (SYNTHETIC)    Age/Sex: 47/M    UHID: CT-69669
+Date: 08/06/2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Feels better
+
+Examination:
+BP: 134/86 mmHg, Pulse: 76/min, SpO2: 98% on room air
+Potassium improved on repeat (see lab report).
+
+Impression:
+1. CKD stage 3
+2. dm type 2
+3. HTN
+4. Hyperkalemia - resolved
+
+Rx:
+1. tab. telma 40 mg od - continue
+2. Continue T. Sitgaliptin 50 mg 1-0-0
+3. tab. amlodipine 10 mg once daily - continue
+4. Continue Tab. Furosemide 20 mg once daily

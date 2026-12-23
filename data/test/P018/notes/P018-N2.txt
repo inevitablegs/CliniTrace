@@ -1,0 +1,20 @@
+OPD FOLLOW-UP NOTE
+Patient: Meena Reddy (SYNTHETIC)    Age/Sex: 45/F    UHID: CT-78380
+Date: 08/08/2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Burning epigastric pain for 2 weeks. Knee pain better.
+
+Impression:
+1. hypothyroidism - now euthyroid
+2. OA knee
+3. Gastritis - NSAID related
+4. vitamin d deficiency
+
+Rx:
+discontinue tab. zerodol (gastritis)
+Continue Tab. Levothyroxine 75 mcg OD
+T. Pantocid 40 mg 1-0-0 (new)
+tab. shelcal 500 mg once daily - continue
+Physiotherapy for knees advised.

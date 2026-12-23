@@ -1,0 +1,23 @@
+OPD FOLLOW-UP NOTE
+Patient: Rajesh Iyer (SYNTHETIC)    Age/Sex: 69/M    UHID: CT-58272
+Date: 02 Jun 2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+Came with reports. No fresh complaints.
+
+Examination:
+BP: 132/86 mmHg, Pulse: 79/min, SpO2: 98% on room air
+Lipid profile and KFT reviewed (see lab report).
+
+assessment:
+1. Type 2 DM
+2. Hypertension - better controlled
+3. Dyslipidemia - new
+
+Rx:
+Tab. Glycomet dose increased to 1000 mg 1-0-1
+Tab. Telma 40 mg OD - continue
+Tab. Atorvastatin 10 mg HS (new)
+Counselled on smoking cessation.
+Investigations advised: HbA1c

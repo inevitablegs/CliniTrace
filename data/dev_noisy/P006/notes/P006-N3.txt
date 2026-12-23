@@ -1,0 +1,23 @@
+OPD FOLLOW-UP NOTE
+Patient: Rajesh Iyer (SYNTHETIC)    Age/Sex: 69/M    UHID: CT-58272
+Date: 08 Aug 2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+Mild epigastric discomfort. Did not get HbA1c done.
+
+Examination:
+BP: 135/84 mmHg, Pulse: 77/min, SpO2: 98% on room air
+
+impression:
+1. Type 2 DM
+2. hypertension
+3. dyslipidemia
+4. Gastritis
+
+Rx:
+1. Tab. Glycomet 1000 mg 1-0-1 - continue
+2. Continue Tab. Telma 40 mg 1-0-0
+3. Tab. Atorvastatin 10 mg 0-0-1
+4. Tab. Pantoprazole 40 mg once daily (new)
+Adv: HbA1c

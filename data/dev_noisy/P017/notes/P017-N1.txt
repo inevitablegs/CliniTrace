@@ -1,0 +1,26 @@
+DISCHARGE SUMMARY
+Patient: Vandana Deshmukh (SYNTHETIC)    Age/Sex: 55/F    UHID: CT-94057
+Date: 01/06/2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Diagnosis:
+1. Acute coronary syndrome - NSTEMI (anterior wall)
+2. Coronary artery disease - single vessel (LAD)
+3. Type 2 DM
+
+Course in hospital:
+Admitted with retrosternal chest pain for 2 hours. Troponin I was raised. PTCA with stent to LAD done
+Troponin I: 3.28 ng/mL
+2D Echo: EF 45%, hypokinesia of LAD territory
+No history of CVA or CKD stage 3.
+Personal history: Ex-smoker, quit 5 years ago. Alcohol: occasional.
+
+Discharge medications:
+1. T. Ecosprin 75 mg OD (new)
+2. start tab. clopilet 75 mg od
+3. Tab. Atorva 80 mg at bedtime (new)
+4. Add Tab. Metoprolol 25 mg OD
+5. Tab. Glycomet 500 mg BD - continue
+6. Add T. Pantocid 40 mg 1-0-0
+Advised: lipid profile
+Follow up in cardiology OPD after 2 weeks.

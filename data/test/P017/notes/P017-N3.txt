@@ -1,0 +1,23 @@
+CARDIOLOGY OPD NOTE
+Patient: Rajesh Deshmukh (SYNTHETIC)    Age/Sex: 71/M    UHID: CT-89181
+Date: 11-Jun-2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+Occasional exertional chest tightness.
+
+Examination:
+BP: 118/71 mmHg, Pulse: 65/min, SpO2: 98% on room air
+
+Assessment:
+1. CAD
+2. Type 2 DM
+
+Rx:
+1. Continue Tab. Ecosprin 75 mg once daily
+2. Continue Tab. Clpoilet 75 mg OD
+3. T. Atorva 40 mg at bedtime - continue
+4. Increase Tab. Metoprolol to 50 mg OD
+5. T. Glycomet 500 mg twice daily
+6. Tab. Monotrate 30 mg once daily (new)
+Discontinue Tab. Pantocid (symptoms settled)

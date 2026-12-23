@@ -1,0 +1,49 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "P002",
+    "name": [
+     {
+      "text": "Sanjay Joshi (SYNTHETIC)"
+     }
+    ],
+    "gender": "male"
+   }
+  },
+  {
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "P002-alg1",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "Penicillin"
+    },
+    "recordedDate": "2025-05-08",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "urticaria"
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "Imported from previous hospital record"
+     }
+    ]
+   }
+  }
+ ]
+}

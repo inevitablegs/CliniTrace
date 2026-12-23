@@ -1,0 +1,18 @@
+OPD FOLLOW-UP NOTE
+Patient: Sunita Reddy (SYNTHETIC)    Age/Sex: 48/F    UHID: CT-54294
+Date: 04 Jul 2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+Complaints:
+knee pain controlled. gastric symptoms resolved.
+
+impression:
+1. Hypothyroidism
+2. OA knee
+3. Gastritis - resolved
+
+rx:
+1. Continue Tab. Levothyroxine 75 mcg OD
+2. continue t. dolo 650 mg sos
+3. Tab. Shelcal 500 mg OD - continue
+Tab. Pantocid discontinued due to symptoms resolved

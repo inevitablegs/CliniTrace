@@ -1,0 +1,22 @@
+CARDIOLOGY OPD NOTE
+Patient: Vandana Deshmukh (SYNTHETIC)    Age/Sex: 55/F    UHID: CT-94057
+Date: 16/06/2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+No chest pain. Mild cough and sore throat for 3 days, low grade fever.
+
+Examination:
+BP: 118/74 mmHg, Pulse: 62/min, SpO2: 98% on room air
+
+Impression:
+1. CAD - post PTCA
+2. URTI
+
+rx:
+T. Ecosprin 75mg 1-0-0 - continue
+Tab. Clopilet 75 mg once daily - continue
+Reduce Tab. Atorva to 40 mg at bedtime
+Continue Tab. Metoprolol 25 mg 1-0-0
+Add Tab. Augmentin 625 mg twice daily x 5 days
+investigations advised: 2d echo

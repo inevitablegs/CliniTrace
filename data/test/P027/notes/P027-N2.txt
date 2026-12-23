@@ -1,0 +1,22 @@
+CARDIOLOGY OPD NOTE
+Patient: Ashok Patil (SYNTHETIC)    Age/Sex: 47/M    UHID: CT-99780
+Date: 17-Jul-2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+No chest pain. Mild cough and sore throat for 3 days, low grade fever.
+
+examination:
+BP: 118/75 mmHg, Pulse: 67/min, SpO2: 98% on room air
+
+Impression:
+1. cad - post ptca
+2. URTI
+
+rx:
+Tab. Ecosprin 75 mg OD
+Continue T. Clopilet 75 mg once daily
+T. Atorva dose reduced to 40 mg HS
+Continue T. Met XL 25 mg once daily
+T. Augmentin 625 mg BD x 5 days (new)
+Investigations advised: 2D Echo

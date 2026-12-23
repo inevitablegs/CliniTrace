@@ -1,0 +1,23 @@
+OPD FOLLOW-UP NOTE
+Patient: Sunita Joshi (SYNTHETIC)    Age/Sex: 61/F    UHID: CT-36348
+Date: 25/07/2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+came with reports. no fresh complaints.
+
+Examination:
+BP: 136/83 mmHg, Pulse: 77/min, SpO2: 98% on room air
+Lipid profile and KFT reviewed (see lab report).
+
+Diagnosis:
+1. T2DM
+2. HTN - better controlled
+3. dyslipidemia - new
+
+Rx:
+Increase Tab. Metformin to 1000 mg BD
+Continue Tab. Telma 40 mg OD
+T. Atorvastatin 10 mg 0-0-1 (new)
+Counselled on smoking cessation.
+Adv: HbA1c

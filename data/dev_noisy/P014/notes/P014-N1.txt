@@ -1,0 +1,29 @@
+OPD CONSULTATION NOTE
+Patient: Lata Kulkarni (SYNTHETIC)    Age/Sex: 44/F    UHID: CT-31075
+Date: 05/04/2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+Complaints:
+fever, cough with sputum and wheeze for 4 days.
+
+History:
+K/C/O Bronchial asthma (since childhood).
+no past h/o tb.
+Family history: Mother - Bronchial asthma.
+Allergies: NKDA
+Personal history: Non-smoker. Alcohol: occasional.
+
+Examination:
+BP: 119/75 mmHg, Pulse: 97/min, SpO2: 98% on room air
+Bilateral wheeze.
+
+Diagnosis:
+1. Bronchial asthma - acute exacerbation
+2. URTI
+
+Rx:
+1. inh. budesonide/formoterol 200 mcg 2 puffs bd
+2. Add Inh. Asthalin 100 mcg 2 puffs SOS
+3. Tab. Montair 10 mg HS (new)
+4. Add Tab. Augmentin 625 mg BD x 5 days
+advised: chest x-ray, cbc

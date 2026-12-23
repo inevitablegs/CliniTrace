@@ -1,0 +1,18 @@
+OPD FOLLOW-UP NOTE
+Patient: Lata Patil (SYNTHETIC)    Age/Sex: 49/F    UHID: CT-43811
+Date: 25/05/2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+Asthma well controlled. Rash resolved. Night symptoms once a week.
+
+assessment:
+1. Bronchial asthma - partly controlled
+2. Drug rash - resolved
+3. URTI - resolved
+
+Rx:
+1. Inh. Budesonide/formoterol 200 mcg 2 puffs 1-0-1
+2. Continue Inh. Salbutamol 100 mcg 2 puffs SOS
+3. Continue Tab. Montelukast 10 mg at bedtime
+Inhaler technique reviewed

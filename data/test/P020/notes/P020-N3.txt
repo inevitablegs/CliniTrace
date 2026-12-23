@@ -1,0 +1,23 @@
+NEPHROLOGY OPD NOTE
+Patient: Ashok Reddy (SYNTHETIC)    Age/Sex: 64/M    UHID: CT-57567
+Date: 12/05/2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Feels better.
+
+Examination:
+BP: 135/87 mmHg, Pulse: 80/min, SpO2: 98% on room air
+Potassium improved on repeat (see lab report).
+
+Assessment:
+1. CKD stage 3
+2. Type 2 DM
+3. HTN
+4. hyperkalemia - resolved
+
+rx:
+1. Continue T. Telma 40 mg OD
+2. Tab. Istavel 50 mg OD - continue
+3. Continue T. Amlong 10mg once daily
+4. continue tab. lasix 20 mg od

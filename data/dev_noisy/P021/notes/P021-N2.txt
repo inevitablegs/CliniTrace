@@ -1,0 +1,23 @@
+OPD FOLLOW-UP NOTE
+Patient: Deepak Joshi (SYNTHETIC)    Age/Sex: 43/M    UHID: CT-63436
+Date: 17 Jun 2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+complaints:
+Came with reports. No fresh complaints.
+
+Examination:
+BP: 138/86 mmHg, Pulse: 83/min, SpO2: 98% on room air
+Lipid profile and KFT reviewed (see lab report)
+
+Impression:
+1. dm type 2
+2. HTN - better controlled
+3. Dyslipidemia - new
+
+Rx:
+Tab. Glycomet dose increased to 1000 mg 1-0-1
+T. Telmisartan 40 mg once daily
+Tab. Atorva 10 mg HS (new)
+Counselled on smoking cessation.
+Adv: HbA1c

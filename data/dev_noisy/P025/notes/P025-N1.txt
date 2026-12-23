@@ -1,0 +1,35 @@
+OPD CONSULTATION NOTE
+Patient: Prakash Reddy (SYNTHETIC)    Age/Sex: 67/M    UHID: CT-19482
+Date: 19-Apr-2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+complaints:
+Pedal oedema for 1 month. Reduced urine output.
+
+History:
+K/C/O Type 2 DM (since 10 yrs), Hypertension (since 8 yrs).
+Past history: Pulmonary TB treated in 2015, completed ATT
+Allergies: NKDA
+Personal history: Never smoker. Alcohol: occasional.
+
+Examination:
+BP: 160/91 mmHg, Pulse: 77/min, SpO2: 98% on room air
+
+Investigations:
+S. creatinine: 2.1 mg/dL
+eGFR: 36 mL/min/1.73m2
+HbA1c: 7.6 %
+
+Assessment:
+1. CKD stage 3 - diabetic nephropathy
+2. Type 2 DM
+3. Hypertension
+
+rx:
+Stop Tab. Glycomet (eGFR 36)
+Add T. Sitagliptin 50 mg once daily
+T. Telma 40 mg 1-0-0 - continue
+Add T. Amolng 5 mg once daily
+Add Tab. Lasix 20mg OD
+Avoid NSAIDs. Low salt diet.
+Adv: S. electrolytes, fundus examination

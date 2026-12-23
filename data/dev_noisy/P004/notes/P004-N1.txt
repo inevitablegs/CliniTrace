@@ -1,0 +1,29 @@
+OPD CONSULTATION NOTE
+Patient: Anil Shinde (SYNTHETIC)    Age/Sex: 47/M    UHID: CT-73002
+Date: 13/06/2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+Complaints:
+Fever, cough with sputum and wheeze for 4 days.
+
+History:
+K/C/O Bronchial asthma (since childhood)
+No past h/o TB.
+Family history: Mother - Bronchial asthma.
+Drug allergy: Nil known
+Personal history: Non-smoker. Alcohol: occasional.
+
+examination:
+BP: 122/75 mmHg, Pulse: 94/min, SpO2: 98% on room air
+Bilateral wheeze.
+
+Diagnosis:
+1. Bronchial asthma - acute exacerbation
+2. URTI
+
+Rx:
+1. Inh. Foracort 200 mcg 2 puffs 1-0-1
+2. Add Inh. Salbutamol 100 mcg 2 puffs SOS
+3. Start Tab. Mnotair 10 mg 0-0-1
+4. Add T. Augmentin 625 mg twice daily x 5 days
+Investigations advised: chest X-ray, CBC

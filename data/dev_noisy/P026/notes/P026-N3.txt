@@ -1,0 +1,23 @@
+OPD FOLLOW-UP NOTE
+Patient: Shobha Iyer (SYNTHETIC)    Age/Sex: 53/F    UHID: CT-20490
+Date: 04/09/2026
+Consultant: Dr. R. Kale (MD Medicine)
+
+Complaints:
+Mild epigastric discomfort. Did not get HbA1c done.
+
+Examination:
+BP: 135/82 mmHg, Pulse: 78/min, SpO2: 98% on room air
+
+Impression:
+1. DM type 2
+2. HTN
+3. Dyslipidemia
+4. Gastritis
+
+Rx:
+1. tab. metformin 1000 mg 1-0-1 - continue
+2. Tab. Telma 40 mg once daily - continue
+3. Tab. Atorvastatin 10 mg HS
+4. Add Tab. Pantocid 40 mg OD
+Advised: HbA1c

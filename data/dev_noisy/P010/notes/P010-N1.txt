@@ -1,0 +1,35 @@
+OPD CONSULTATION NOTE
+Patient: Meena Patil (SYNTHETIC)    Age/Sex: 43/F    UHID: CT-69589
+Date: 01 Apr 2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+Complaints:
+pedal oedema for 1 month. reduced urine output.
+
+History:
+K/C/O DM type 2 (since 15 yrs), HTN (since 10 yrs).
+Past history: Pulmonary TB treated in 2015, completed ATT.
+Allergies: No known drug allergies
+personal history: never smoker. alcohol: occasional.
+
+Examination:
+BP: 162/93 mmHg, Pulse: 83/min, SpO2: 98% on room air
+
+investigations:
+s. creatinine: 1.7 mg/dl
+eGFR: 41 mL/min/1.73m2
+HbA1c: 7.6 %
+
+Impression:
+1. CKD stage 3 - diabetic nephropathy
+2. dm type 2
+3. HTN
+
+Rx:
+Discontinue Tab. Glycomet (eGFR 41)
+Add T. Istavel 50mg once daily
+Continue Tab. Telmisartan 40 mg 1-0-0
+Add Tab. Amlodipine 5 mg 1-0-0
+Start Tab. Furosemide 20mg once daily
+Avoid NSAIDs. Low salt diet.
+Advised: S. electrolytes, fundus examination

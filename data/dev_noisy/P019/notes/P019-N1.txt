@@ -1,0 +1,29 @@
+OPD CONSULTATION NOTE
+Patient: Vijay Kulkarni (SYNTHETIC)    Age/Sex: 42/M    UHID: CT-27289
+Date: 15 Jun 2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Fever, cough with sputum and wheeze for 4 days
+
+History:
+K/C/O Bronchial asthma (since childhood).
+No past h/o TB.
+family history: mother - bronchial asthma.
+Allergies: No known drug allergies
+Personal history: Non-smoker. Alcohol: occasional
+
+Examination:
+BP: 117/79 mmHg, Pulse: 101/min, SpO2: 98% on room air
+Bilateral wheeze
+
+Impression:
+1. Bronchial asthma - acute exacerbation
+2. URTI
+
+Rx:
+1. Continue Inh. Budesonide/formoterol 200 mcg 2 puffs twice daily
+2. Start Inh. Salbutamol 100 mcg 2 puffs SOS
+3. Tab. Montair 10 mg 0-0-1 (new)
+4. Start T. Augmentin 625 mg BD x 5 days
+Adv: chest X-ray, CBC

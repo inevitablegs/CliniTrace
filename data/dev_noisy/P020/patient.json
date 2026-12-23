@@ -1,0 +1,42 @@
+{
+ "patient_id": "P020",
+ "name": "Rajesh Sharma",
+ "age": 52,
+ "sex": "M",
+ "uhid": "CT-89434",
+ "archetype": "ckd",
+ "synthetic": true,
+ "noise": 0.25,
+ "documents": [
+  {
+   "doc_id": "P020-N1",
+   "kind": "note",
+   "title": "OPD Consultation Note",
+   "date": "2026-03-28",
+   "author": "Dr. A. Rao (DM Cardiology)",
+   "file": "notes/P020-N1.txt"
+  },
+  {
+   "doc_id": "P020-N2",
+   "kind": "note",
+   "title": "Nephrology OPD Note",
+   "date": "2026-04-07",
+   "author": "Dr. P. Nadkarni (MD Medicine)",
+   "file": "notes/P020-N2.txt"
+  },
+  {
+   "doc_id": "P020-N3",
+   "kind": "note",
+   "title": "Nephrology OPD Note",
+   "date": "2026-04-20",
+   "author": "Dr. P. Nadkarni (MD Medicine)",
+   "file": "notes/P020-N3.txt"
+  },
+  {
+   "doc_id": "P020-LABS",
+   "kind": "csv",
+   "title": "Lab results",
+   "file": "labs.csv"
+  }
+ ]
+}

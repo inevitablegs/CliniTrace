@@ -1,0 +1,26 @@
+DISCHARGE SUMMARY
+Patient: Sanjay Joshi (SYNTHETIC)    Age/Sex: 56/M    UHID: CT-71862
+Date: 12/06/2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Diagnosis:
+1. Acute coronary syndrome - NSTEMI (anterior wall)
+2. Coronary artery disease - single vessel (LAD)
+3. T2DM
+
+course in hospital:
+admitted with retrosternal chest pain for 2 hours. troponin i was raised. ptca with stent to lad done.
+Troponin I: 2.18 ng/mL
+2D Echo: EF 45%, hypokinesia of LAD territory
+No history of CVA or CKD stage 3.
+Personal history: Ex-smoker, quit 5 years ago. Alcohol: occasional.
+
+Discharge medications:
+1. Add Tab. Ecosprin 75 mg 1-0-0
+2. Start Tab. Clopidogrel 75 mg 1-0-0
+3. Start Tab. Atrova 80 mg at bedtime
+4. Tab. Met XL 25 mg 1-0-0 (new)
+5. Continue Tab. Glycomet 500 mg 1-0-1
+6. Add Tab. Panotcid 40 mg 1-0-0
+Investigations advised: lipid profile
+Follow up in cardiology OPD after 2 weeks.

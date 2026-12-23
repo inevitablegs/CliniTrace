@@ -1,0 +1,31 @@
+OPD CONSULTATION NOTE
+Patient: Sanjay Patil (SYNTHETIC)    Age/Sex: 71/M    UHID: CT-64619
+Date: 02 Jun 2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+Complaints:
+Routine follow-up. Increased thirst for 2 months
+
+History:
+k/c/o type 2 dm (since 3 yrs), hypertension (since 1 yrs).
+No h/o TB or Bronchial asthma.
+Family history: Father - CAD.
+Drug allergy: Nil known
+Personal history: Smoker - 10 cigarettes/day. Alcohol: occasional.
+
+Examination:
+BP: 147/95 mmHg, Pulse: 84/min, SpO2: 98% on room air
+
+Investigations:
+hba1c: 9.5 %
+FBS: 182 mg/dL
+
+Assessment:
+1. Type 2 DM - uncontrolled
+2. Hypertension
+
+Rx:
+1. Continue Tab. Glycomet 500 mg BD
+2. T. Telma 40 mg 1-0-0 (new)
+Investigations advised: lipid profile, KFT
+Review after 6 weeks with reports.

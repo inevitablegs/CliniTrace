@@ -1,0 +1,20 @@
+OPD FOLLOW-UP NOTE
+Patient: Anil Sharma (SYNTHETIC)    Age/Sex: 66/M    UHID: CT-17837
+Date: 17-Aug-2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+complaints:
+Burning epigastric pain for 2 weeks. Knee pain better.
+
+Diagnosis:
+1. Hypothyroidism - now euthyroid
+2. OA knee
+3. Gastritis - NSAID related
+4. Vitamin D deficiency
+
+Rx:
+Stop Tab. Zerodol due to gastritis
+Continue Tab. Thyronorm 75 mcg OD
+Tab. Pantoprazole 40 mg 1-0-0 (new)
+T. Shelcal 500 mg OD
+Physiotherapy for knees advised.

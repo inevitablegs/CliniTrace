@@ -1,0 +1,23 @@
+OPD FOLLOW-UP NOTE
+Patient: Prakash Joshi (SYNTHETIC)    Age/Sex: 69/M    UHID: CT-44226
+Date: 17 Apr 2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Came with reports. No fresh complaints
+
+examination:
+BP: 134/83 mmHg, Pulse: 78/min, SpO2: 98% on room air
+Lipid profile and KFT reviewed (see lab report).
+
+Diagnosis:
+1. Type 2 DM
+2. HTN - better controlled
+3. Dyslipidemia - new
+
+Rx:
+Increase T. Glycomet to 1000mg BD
+Tab. Telmisartan 40 mg once daily - continue
+Add T. Atorva 10 mg at bedtime
+Counselled on smoking cessation.
+Advised: HbA1c

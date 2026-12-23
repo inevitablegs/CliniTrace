@@ -1,0 +1,18 @@
+OPD FOLLOW-UP NOTE
+Patient: Rajesh Sharma (SYNTHETIC)    Age/Sex: 43/M    UHID: CT-36097
+Date: 10-Jul-2026
+Consultant: Dr. R. Kale (MD Medicine)
+
+Complaints:
+Knee pain controlled. Gastric symptoms resolved.
+
+Impression:
+1. Hypothyroidism
+2. OA knee
+3. Gastritis - resolved
+
+Rx:
+1. Tab. Thyronorm 75 mcg 1-0-0 - continue
+2. Tab. Dolo 650 mg SOS - continue
+3. Continue Tab. Shelcal 500mg 1-0-0
+Stop Tab. Pantoprazole (symptoms resolved)

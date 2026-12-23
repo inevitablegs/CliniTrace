@@ -1,0 +1,18 @@
+OPD FOLLOW-UP NOTE
+Patient: Mahesh Deshmukh (SYNTHETIC)    Age/Sex: 63/M    UHID: CT-77902
+Date: 10/08/2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Knee pain controlled. Gastric symptoms resolved
+
+Diagnosis:
+1. Hypothyroidism
+2. OA knee
+3. Gastritis - resolved
+
+rx:
+1. T. Thyronorm 75 mcg OD - continue
+2. Tab. Paracetamol 650 mg SOS - continue
+3. Continue T. Shelcal 500 mg 1-0-0
+Stop Tab. Pantocid due to symptoms resolved

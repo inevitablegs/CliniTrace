@@ -1,0 +1,23 @@
+OPD FOLLOW-UP NOTE
+Patient: Pooja Kulkarni (SYNTHETIC)    Age/Sex: 53/F    UHID: CT-63351
+Date: 21 May 2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+Complaints:
+Came with reports. No fresh complaints.
+
+Examination:
+BP: 135/85 mmHg, Pulse: 77/min, SpO2: 98% on room air
+Lipid profile and KFT reviewed (see lab report).
+
+Diagnosis:
+1. type 2 dm
+2. HTN - better controlled
+3. Dyslipidemia - new
+
+Rx:
+Tab. Metformin dose increased to 1000 mg b.d.
+Continue T. Telma 40 mg o.d.
+Start T. Atorva 10 mg HS
+Counselled on smoking cessation.
+Advised: HbA1c

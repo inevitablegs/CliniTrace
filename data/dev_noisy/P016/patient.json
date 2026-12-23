@@ -1,0 +1,42 @@
+{
+ "patient_id": "P016",
+ "name": "Mahesh Gupta",
+ "age": 54,
+ "sex": "M",
+ "uhid": "CT-84682",
+ "archetype": "diabetes_htn",
+ "synthetic": true,
+ "noise": 0.25,
+ "documents": [
+  {
+   "doc_id": "P016-N1",
+   "kind": "note",
+   "title": "OPD Consultation Note",
+   "date": "2026-05-16",
+   "author": "Dr. R. Kale (MD Medicine)",
+   "file": "notes/P016-N1.txt"
+  },
+  {
+   "doc_id": "P016-N2",
+   "kind": "note",
+   "title": "OPD Follow-up Note",
+   "date": "2026-07-05",
+   "author": "Dr. R. Kale (MD Medicine)",
+   "file": "notes/P016-N2.txt"
+  },
+  {
+   "doc_id": "P016-N3",
+   "kind": "note",
+   "title": "OPD Follow-up Note",
+   "date": "2026-09-07",
+   "author": "Dr. R. Kale (MD Medicine)",
+   "file": "notes/P016-N3.txt"
+  },
+  {
+   "doc_id": "P016-LABS",
+   "kind": "csv",
+   "title": "Lab results",
+   "file": "labs.csv"
+  }
+ ]
+}

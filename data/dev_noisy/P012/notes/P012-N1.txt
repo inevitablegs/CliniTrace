@@ -1,0 +1,26 @@
+DISCHARGE SUMMARY
+Patient: Pooja Joshi (SYNTHETIC)    Age/Sex: 59/F    UHID: CT-72193
+Date: 30 Apr 2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Diagnosis:
+1. Acute coronary syndrome - NSTEMI (anterior wall)
+2. Coronary artery disease - single vessel (LAD)
+3. Type 2 DM
+
+course in hospital:
+Admitted with retrosternal chest pain for 2 hours. Troponin I was raised. PTCA with stent to LAD done.
+Troponin I: 1.68 ng/mL
+2D Echo: EF 45%, hypokinesia of LAD territory
+No history of CVA or CKD stage 3.
+personal history: ex-smoker, quit 5 years ago. alcohol: occasional.
+
+Discharge medications:
+1. Add T. Ecosprin 75 mg OD
+2. Add T. Clopidogrel 75 mg OD
+3. T. Atorva 80 mg 0-0-1 (new)
+4. Add Tab. Metoprolol 25 mg OD
+5. Continue Tab. Glycomet 500 mg 1-0-1
+6. T. Pantocid 40 mg OD (new)
+advised: lipid profile
+Follow up in cardiology OPD after 2 weeks.

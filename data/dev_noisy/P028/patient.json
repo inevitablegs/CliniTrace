@@ -1,0 +1,42 @@
+{
+ "patient_id": "P028",
+ "name": "Rajesh Patil",
+ "age": 47,
+ "sex": "M",
+ "uhid": "CT-93037",
+ "archetype": "thyroid_oa",
+ "synthetic": true,
+ "noise": 0.25,
+ "documents": [
+  {
+   "doc_id": "P028-N1",
+   "kind": "note",
+   "title": "OPD Consultation Note",
+   "date": "2026-04-04",
+   "author": "Dr. S. Mehta (MD Medicine)",
+   "file": "notes/P028-N1.txt"
+  },
+  {
+   "doc_id": "P028-N2",
+   "kind": "note",
+   "title": "OPD Follow-up Note",
+   "date": "2026-05-24",
+   "author": "Dr. S. Mehta (MD Medicine)",
+   "file": "notes/P028-N2.txt"
+  },
+  {
+   "doc_id": "P028-N3",
+   "kind": "note",
+   "title": "OPD Follow-up Note",
+   "date": "2026-08-06",
+   "author": "Dr. S. Mehta (MD Medicine)",
+   "file": "notes/P028-N3.txt"
+  },
+  {
+   "doc_id": "P028-LABS",
+   "kind": "csv",
+   "title": "Lab results",
+   "file": "labs.csv"
+  }
+ ]
+}

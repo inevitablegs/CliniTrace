@@ -1,0 +1,26 @@
+DISCHARGE SUMMARY
+Patient: Asha Iyer (SYNTHETIC)    Age/Sex: 55/F    UHID: CT-90752
+Date: 11/03/2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+diagnosis:
+1. Acute coronary syndrome - NSTEMI (anterior wall)
+2. Coronary artery disease - single vessel (LAD)
+3. DM type 2
+
+course in hospital:
+Admitted with retrosternal chest pain for 2 hours. Troponin I was raised. PTCA with stent to LAD done.
+Troponin I: 1.28 ng/mL
+2D Echo: EF 45%, hypokinesia of LAD territory
+No history of CVA or CKD stage 3.
+Personal history: Ex-smoker, quit 5 years ago. Alcohol: occasional.
+
+discharge medications:
+1. add t. aspirin 75 mg 1-0-0
+2. Start Tab. Clopilet 75 mg once daily
+3. Add Tab. Atorvastatin 80 mg at bedtime
+4. Start Tab. Met XL 25 mg 1-0-0
+5. Continue Tab. Metformin 500 mg twice daily
+6. Tab. Pantocid 40 mg OD (new)
+Investigations advised: lipid profile
+Follow up in cardiology OPD after 2 weeks.

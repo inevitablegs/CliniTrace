@@ -1,0 +1,23 @@
+NEPHROLOGY OPD NOTE
+Patient: Ashok Sharma (SYNTHETIC)    Age/Sex: 49/M    UHID: CT-35410
+Date: 21/03/2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Oedema reduced. Generalised weakness.
+
+Investigations:
+S. potassium: 6.0 mmol/L
+
+Assessment:
+1. CKD stage 3
+2. Hyperkalemia - mild
+3. Hypertension
+
+Rx:
+T. Telmisartan 40 mg once daily
+Tab. Sitagliptin 50 mg OD - continue
+T. Amlodipine dose increased to 10 mg once daily
+T. Lasix 20 mg once daily - continue
+Low potassium diet explained. Repeat electrolytes in 1 week.
+Advised: S. electrolytes

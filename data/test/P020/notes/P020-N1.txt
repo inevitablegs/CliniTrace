@@ -1,0 +1,35 @@
+OPD CONSULTATION NOTE
+Patient: Ashok Reddy (SYNTHETIC)    Age/Sex: 64/M    UHID: CT-57567
+Date: 15/04/2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+complaints:
+pedal oedema for 1 month. reduced urine output.
+
+History:
+K/C/O Type 2 DM (since 14 yrs), HTN (since 10 yrs).
+Past history: Pulmonary TB treated in 2015, completed ATT.
+Allergies: NKDA
+Personal history: Non-smoker. Alcohol: occasional.
+
+Examination:
+BP: 161/94 mmHg, Pulse: 86/min, SpO2: 98% on room air
+
+Investigations:
+S. creatinine: 1.8 mg/dL
+egfr: 39 ml/min/1.73m2
+hba1c: 7.6 %
+
+Impression:
+1. ckd stage 3 - diabetic nephropathy
+2. Type 2 DM
+3. HTN
+
+Rx:
+Discontinue Tab. Glycomet (eGFR 39)
+Add T. Itsavel 50 mg OD
+Tab. Telma 40 mg OD - continue
+Tab. Amlong 5 mg OD (new)
+Add Tab. Lasix 20 mg o.d.
+Avoid NSAIDs. Low salt diet.
+Adv: S. electrolytes, fundus examination

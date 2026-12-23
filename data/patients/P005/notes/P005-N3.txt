@@ -1,0 +1,23 @@
+NEPHROLOGY OPD NOTE
+Patient: Ashok Sharma (SYNTHETIC)    Age/Sex: 49/M    UHID: CT-35410
+Date: 30/03/2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Feels better.
+
+Examination:
+BP: 137/87 mmHg, Pulse: 75/min, SpO2: 98% on room air
+Potassium improved on repeat (see lab report).
+
+Impression:
+1. CKD stage 3
+2. T2DM
+3. Hypertension
+4. Hyperkalemia - resolved
+
+Rx:
+1. T. Telmisartan 40 mg 1-0-0 - continue
+2. Continue Tab. Sitagliptin 50 mg once daily
+3. Tab. Amlodipine 10 mg once daily
+4. Tab. Lasix 20 mg once daily - continue

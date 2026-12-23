@@ -1,0 +1,29 @@
+OPD CONSULTATION NOTE
+Patient: Lata Patil (SYNTHETIC)    Age/Sex: 49/F    UHID: CT-43811
+Date: 15/04/2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+Fever, cough with sputum and wheeze for 4 days.
+
+History:
+K/C/O Bronchial asthma (since childhood)
+No past h/o TB.
+Family history: Mother - Bronchial asthma.
+Drug allergy: Nil known
+Personal history: Never smoker. Alcohol: occasional.
+
+Examination:
+BP: 125/77 mmHg, Pulse: 97/min, SpO2: 98% on room air
+Bilateral wheeze.
+
+Impression:
+1. Bronchial asthma - acute exacerbation
+2. URTI
+
+Rx:
+1. Continue Inh. Budesonide/formoterol 200 mcg 2 puffs 1-0-1
+2. Add Inh. Salbutamol 100mcg 2 puffs SOS
+3. Add Tab. Montelukast 10 mg 0-0-1
+4. T. Augmetnin 625 mg twice daily x 5 days (new)
+Investigations advised: chest X-ray, CBC

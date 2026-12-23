@@ -1,0 +1,23 @@
+CARDIOLOGY OPD NOTE
+Patient: Vandana Shinde (SYNTHETIC)    Age/Sex: 59/F    UHID: CT-16200
+Date: 11 Sep 2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+Occasional exertional chest tightness.
+
+Examination:
+BP: 122/70 mmHg, Pulse: 61/min, SpO2: 98% on room air
+
+impression:
+1. CAD
+2. T2DM
+
+Rx:
+1. Tab. Aspiirn 75 mg OD - continue
+2. Tab. Clopilet 75 mg 1-0-0
+3. Tab. Atorva 40 mg HS - continue
+4. Increase Tab. Meotprolol to 50 mg once daily
+5. Tab. Metformin 500 mg twice daily - continue
+6. Add T. Isosorbide mononitrate 30 mg OD
+Stop Tab. Pantocid in view of symptoms settled

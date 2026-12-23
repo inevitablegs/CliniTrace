@@ -1,0 +1,564 @@
+{
+ "patient_id": "P025",
+ "facts": [
+  {
+   "type": "encounter",
+   "name": "note",
+   "doc_id": "P025-N1",
+   "date": "2026-06-08",
+   "assertion": "present",
+   "attrs": {
+    "provider": "Dr. R. Kale (MD Medicine)"
+   },
+   "line": "Date: 08-Jun-2026"
+  },
+  {
+   "type": "problem",
+   "name": "type 2 diabetes mellitus",
+   "doc_id": "P025-N1",
+   "date": "2026-06-08",
+   "assertion": "present",
+   "attrs": {},
+   "line": "k/c/o t2dm (since 13 yrs), htn (since 7 yrs)."
+  },
+  {
+   "type": "problem",
+   "name": "hypertension",
+   "doc_id": "P025-N1",
+   "date": "2026-06-08",
+   "assertion": "present",
+   "attrs": {},
+   "line": "k/c/o t2dm (since 13 yrs), htn (since 7 yrs)."
+  },
+  {
+   "type": "problem",
+   "name": "tuberculosis",
+   "doc_id": "P025-N1",
+   "date": "2026-06-08",
+   "assertion": "historical",
+   "attrs": {},
+   "line": "Past history: Pulmonary TB treated in 2015, completed ATT."
+  },
+  {
+   "type": "allergy",
+   "name": "no known drug allergies",
+   "doc_id": "P025-N1",
+   "date": "2026-06-08",
+   "assertion": "present",
+   "attrs": {
+    "none": true
+   },
+   "line": "Drug allergy: Nil known"
+  },
+  {
+   "type": "social",
+   "name": "smoking status",
+   "doc_id": "P025-N1",
+   "date": "2026-06-08",
+   "assertion": "present",
+   "attrs": {
+    "value": "never"
+   },
+   "line": "Personal history: Non-smoker. Alcohol: occasional."
+  },
+  {
+   "type": "vital",
+   "name": "blood pressure",
+   "doc_id": "P025-N1",
+   "date": "2026-06-08",
+   "assertion": "present",
+   "attrs": {
+    "value": "157/94",
+    "unit": "mmHg"
+   },
+   "line": "BP: 157/94 mmHg, Pulse: 79/min, SpO2: 98% on room air"
+  },
+  {
+   "type": "lab",
+   "name": "serum creatinine",
+   "doc_id": "P025-N1",
+   "date": "2026-06-08",
+   "assertion": "present",
+   "attrs": {
+    "value": "1.9",
+    "unit": "mg/dL"
+   },
+   "line": "S. creatinine: 1.9 mg/dL"
+  },
+  {
+   "type": "lab",
+   "name": "eGFR",
+   "doc_id": "P025-N1",
+   "date": "2026-06-08",
+   "assertion": "present",
+   "attrs": {
+    "value": "39",
+    "unit": "mL/min/1.73m2"
+   },
+   "line": "eGFR: 39 mL/min/1.73m2"
+  },
+  {
+   "type": "lab",
+   "name": "HbA1c",
+   "doc_id": "P025-N1",
+   "date": "2026-06-08",
+   "assertion": "present",
+   "attrs": {
+    "value": "7.7",
+    "unit": "%"
+   },
+   "line": "HbA1c: 7.7 %"
+  },
+  {
+   "type": "problem",
+   "name": "chronic kidney disease",
+   "doc_id": "P025-N1",
+   "date": "2026-06-08",
+   "assertion": "present",
+   "attrs": {},
+   "line": "1. CKD stage 3 - diabetic nephropathy"
+  },
+  {
+   "type": "problem",
+   "name": "type 2 diabetes mellitus",
+   "doc_id": "P025-N1",
+   "date": "2026-06-08",
+   "assertion": "present",
+   "attrs": {},
+   "line": "2. T2DM"
+  },
+  {
+   "type": "problem",
+   "name": "hypertension",
+   "doc_id": "P025-N1",
+   "date": "2026-06-08",
+   "assertion": "present",
+   "attrs": {},
+   "line": "3. HTN"
+  },
+  {
+   "type": "medication",
+   "name": "metformin",
+   "doc_id": "P025-N1",
+   "date": "2026-06-08",
+   "assertion": "present",
+   "attrs": {
+    "action": "stop",
+    "reason": "eGFR 39"
+   },
+   "line": "Discontinue Tab. Glycomet due to eGFR 39"
+  },
+  {
+   "type": "medication",
+   "name": "sitagliptin",
+   "doc_id": "P025-N1",
+   "date": "2026-06-08",
+   "assertion": "present",
+   "attrs": {
+    "action": "start",
+    "dose": "50",
+    "unit": "mg",
+    "frequency": "OD"
+   },
+   "line": "Start T. Sitagliptin 50 mg 1-0-0"
+  },
+  {
+   "type": "medication",
+   "name": "telmisartan",
+   "doc_id": "P025-N1",
+   "date": "2026-06-08",
+   "assertion": "present",
+   "attrs": {
+    "action": "continue",
+    "dose": "40",
+    "unit": "mg",
+    "frequency": "OD"
+   },
+   "line": "T. Telmisartan 40 mg once daily - continue"
+  },
+  {
+   "type": "medication",
+   "name": "amlodipine",
+   "doc_id": "P025-N1",
+   "date": "2026-06-08",
+   "assertion": "present",
+   "attrs": {
+    "action": "start",
+    "dose": "5",
+    "unit": "mg",
+    "frequency": "OD"
+   },
+   "line": "Start T. Amlong 5 mg once daily"
+  },
+  {
+   "type": "medication",
+   "name": "furosemide",
+   "doc_id": "P025-N1",
+   "date": "2026-06-08",
+   "assertion": "present",
+   "attrs": {
+    "action": "start",
+    "dose": "20",
+    "unit": "mg",
+    "frequency": "OD"
+   },
+   "line": "Start Tab. Lasix 20 mg OD"
+  },
+  {
+   "type": "test_order",
+   "name": "serum electrolytes",
+   "doc_id": "P025-N1",
+   "date": "2026-06-08",
+   "assertion": "present",
+   "attrs": {},
+   "line": "Adv: S. electrolytes, fundus examination"
+  },
+  {
+   "type": "test_order",
+   "name": "fundus examination",
+   "doc_id": "P025-N1",
+   "date": "2026-06-08",
+   "assertion": "present",
+   "attrs": {},
+   "line": "Adv: S. electrolytes, fundus examination"
+  },
+  {
+   "type": "encounter",
+   "name": "note",
+   "doc_id": "P025-N2",
+   "date": "2026-06-19",
+   "assertion": "present",
+   "attrs": {
+    "provider": "Dr. P. Nadkarni (MD Medicine)"
+   },
+   "line": "Date: 19-Jun-2026"
+  },
+  {
+   "type": "lab",
+   "name": "serum potassium",
+   "doc_id": "P025-N2",
+   "date": "2026-06-19",
+   "assertion": "present",
+   "attrs": {
+    "value": "5.9",
+    "unit": "mmol/L"
+   },
+   "line": "S. potassium: 5.9 mmol/L"
+  },
+  {
+   "type": "problem",
+   "name": "chronic kidney disease",
+   "doc_id": "P025-N2",
+   "date": "2026-06-19",
+   "assertion": "present",
+   "attrs": {},
+   "line": "1. ckd stage 3"
+  },
+  {
+   "type": "problem",
+   "name": "hyperkalemia",
+   "doc_id": "P025-N2",
+   "date": "2026-06-19",
+   "assertion": "present",
+   "attrs": {},
+   "line": "2. Hyperkalemia - mild"
+  },
+  {
+   "type": "problem",
+   "name": "hypertension",
+   "doc_id": "P025-N2",
+   "date": "2026-06-19",
+   "assertion": "present",
+   "attrs": {},
+   "line": "3. HTN"
+  },
+  {
+   "type": "medication",
+   "name": "telmisartan",
+   "doc_id": "P025-N2",
+   "date": "2026-06-19",
+   "assertion": "present",
+   "attrs": {
+    "action": "continue",
+    "dose": "40",
+    "unit": "mg",
+    "frequency": "OD"
+   },
+   "line": "Continue Tab. Telmiasrtan 40 mg 1-0-0"
+  },
+  {
+   "type": "medication",
+   "name": "sitagliptin",
+   "doc_id": "P025-N2",
+   "date": "2026-06-19",
+   "assertion": "present",
+   "attrs": {
+    "action": "continue",
+    "dose": "50",
+    "unit": "mg",
+    "frequency": "OD"
+   },
+   "line": "Tab. Sitagliptin 50 mg 1-0-0"
+  },
+  {
+   "type": "medication",
+   "name": "amlodipine",
+   "doc_id": "P025-N2",
+   "date": "2026-06-19",
+   "assertion": "present",
+   "attrs": {
+    "action": "change",
+    "dose": "10",
+    "unit": "mg",
+    "frequency": "OD"
+   },
+   "line": "Increase T. Amlong to 10 mg OD"
+  },
+  {
+   "type": "medication",
+   "name": "furosemide",
+   "doc_id": "P025-N2",
+   "date": "2026-06-19",
+   "assertion": "present",
+   "attrs": {
+    "action": "continue",
+    "dose": "20",
+    "unit": "mg",
+    "frequency": "OD"
+   },
+   "line": "Tab. Lasix 20 mg once daily - continue"
+  },
+  {
+   "type": "test_order",
+   "name": "serum electrolytes",
+   "doc_id": "P025-N2",
+   "date": "2026-06-19",
+   "assertion": "present",
+   "attrs": {},
+   "line": "adv: s. electrolytes"
+  },
+  {
+   "type": "encounter",
+   "name": "note",
+   "doc_id": "P025-N3",
+   "date": "2026-06-30",
+   "assertion": "present",
+   "attrs": {
+    "provider": "Dr. P. Nadkarni (MD Medicine)"
+   },
+   "line": "Date: 30-Jun-2026"
+  },
+  {
+   "type": "vital",
+   "name": "blood pressure",
+   "doc_id": "P025-N3",
+   "date": "2026-06-30",
+   "assertion": "present",
+   "attrs": {
+    "value": "137/84",
+    "unit": "mmHg"
+   },
+   "line": "BP: 137/84 mmHg, Pulse: 77/min, SpO2: 98% on room air"
+  },
+  {
+   "type": "problem",
+   "name": "chronic kidney disease",
+   "doc_id": "P025-N3",
+   "date": "2026-06-30",
+   "assertion": "present",
+   "attrs": {},
+   "line": "1. CKD stage 3"
+  },
+  {
+   "type": "problem",
+   "name": "type 2 diabetes mellitus",
+   "doc_id": "P025-N3",
+   "date": "2026-06-30",
+   "assertion": "present",
+   "attrs": {},
+   "line": "2. T2DM"
+  },
+  {
+   "type": "problem",
+   "name": "hypertension",
+   "doc_id": "P025-N3",
+   "date": "2026-06-30",
+   "assertion": "present",
+   "attrs": {},
+   "line": "3. HTN"
+  },
+  {
+   "type": "problem",
+   "name": "hyperkalemia",
+   "doc_id": "P025-N3",
+   "date": "2026-06-30",
+   "assertion": "present",
+   "attrs": {
+    "status": "resolved"
+   },
+   "line": "4. Hyperkalemia - resolved"
+  },
+  {
+   "type": "medication",
+   "name": "telmisartan",
+   "doc_id": "P025-N3",
+   "date": "2026-06-30",
+   "assertion": "present",
+   "attrs": {
+    "action": "continue",
+    "dose": "40",
+    "unit": "mg",
+    "frequency": "OD"
+   },
+   "line": "1. Tab. Telmisartan 40 mg 1-0-0"
+  },
+  {
+   "type": "medication",
+   "name": "sitagliptin",
+   "doc_id": "P025-N3",
+   "date": "2026-06-30",
+   "assertion": "present",
+   "attrs": {
+    "action": "continue",
+    "dose": "50",
+    "unit": "mg",
+    "frequency": "OD"
+   },
+   "line": "2. Tab. Sitagliptin 50 mg OD - continue"
+  },
+  {
+   "type": "medication",
+   "name": "amlodipine",
+   "doc_id": "P025-N3",
+   "date": "2026-06-30",
+   "assertion": "present",
+   "attrs": {
+    "action": "continue",
+    "dose": "10",
+    "unit": "mg",
+    "frequency": "OD"
+   },
+   "line": "3. T. Amlong 10 mg o.d. - continue"
+  },
+  {
+   "type": "medication",
+   "name": "furosemide",
+   "doc_id": "P025-N3",
+   "date": "2026-06-30",
+   "assertion": "present",
+   "attrs": {
+    "action": "continue",
+    "dose": "20",
+    "unit": "mg",
+    "frequency": "OD"
+   },
+   "line": "4. Tab. Lasix 20 mg 1-0-0"
+  },
+  {
+   "type": "lab",
+   "name": "serum potassium",
+   "doc_id": "P025-LABS",
+   "date": "2026-06-18",
+   "assertion": "present",
+   "attrs": {
+    "value": "5.9",
+    "unit": "mmol/L"
+   },
+   "line": "2026-06-18,S. potassium,5.9,mmol/L"
+  },
+  {
+   "type": "lab",
+   "name": "serum potassium",
+   "doc_id": "P025-LABS",
+   "date": "2026-06-29",
+   "assertion": "present",
+   "attrs": {
+    "value": "5.1",
+    "unit": "mmol/L"
+   },
+   "line": "2026-06-29,S. potassium,5.1,mmol/L"
+  }
+ ],
+ "expected": {
+  "as_of": "2026-06-30",
+  "medications": {
+   "amlodipine": {
+    "status": "active",
+    "dose": "10",
+    "unit": "mg",
+    "frequency": "OD",
+    "stopped_on": null,
+    "reason": ""
+   },
+   "furosemide": {
+    "status": "active",
+    "dose": "20",
+    "unit": "mg",
+    "frequency": "OD",
+    "stopped_on": null,
+    "reason": ""
+   },
+   "metformin": {
+    "status": "stopped",
+    "dose": "500",
+    "unit": "mg",
+    "frequency": "BD",
+    "stopped_on": "2026-06-08",
+    "reason": "eGFR 39"
+   },
+   "sitagliptin": {
+    "status": "active",
+    "dose": "50",
+    "unit": "mg",
+    "frequency": "OD",
+    "stopped_on": null,
+    "reason": ""
+   },
+   "telmisartan": {
+    "status": "active",
+    "dose": "40",
+    "unit": "mg",
+    "frequency": "OD",
+    "stopped_on": null,
+    "reason": ""
+   }
+  },
+  "active_medications": [
+   "amlodipine",
+   "furosemide",
+   "sitagliptin",
+   "telmisartan"
+  ],
+  "problems": {
+   "chronic kidney disease": "active",
+   "hyperkalemia": "resolved",
+   "hypertension": "active",
+   "tuberculosis": "historical",
+   "type 2 diabetes mellitus": "active"
+  },
+  "active_problems": [
+   "chronic kidney disease",
+   "hypertension",
+   "type 2 diabetes mellitus"
+  ],
+  "allergies": {},
+  "allergy_documented": true,
+  "smoking_status": "never",
+  "pending_tests": [
+   "fundus examination"
+  ],
+  "missing_info": [],
+  "planted": [
+   {
+    "rule": "pending_test",
+    "subject": "fundus examination",
+    "text": "Fundus examination advised, no result (pending-test alert)"
+   },
+   {
+    "rule": "hyperkalemia_on_raas",
+    "subject": "telmisartan",
+    "text": "Potassium 5.9 while on telmisartan (hyperkalemia + ARB alert)"
+   }
+  ]
+ }
+}

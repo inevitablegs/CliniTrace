@@ -1,0 +1,23 @@
+CARDIOLOGY OPD NOTE
+Patient: Pooja Joshi (SYNTHETIC)    Age/Sex: 59/F    UHID: CT-72193
+Date: 06 Jul 2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+Occasional exertional chest tightness
+
+Examination:
+bp: 125/71 mmhg, pulse: 66/min, spo2: 98% on room air
+
+Diagnosis:
+1. CAD
+2. Type 2 DM
+
+Rx:
+1. Tab. Ecosprin 75 mg OD - continue
+2. Continue T. Clopidogrel 75 mg 1-0-0
+3. tab. atorva 40 mg hs - continue
+4. Increase Tab. Metoprolol to 50 mg once daily
+5. Tab. Glycomet 500 mg 1-0-1
+6. Start T. Monotrate 30 mg OD
+Discontinue Tab. Pantocid (symptoms settled)

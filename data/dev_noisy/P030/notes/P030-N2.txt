@@ -1,0 +1,23 @@
+NEPHROLOGY OPD NOTE
+Patient: Ashok Nair (SYNTHETIC)    Age/Sex: 49/M    UHID: CT-49984
+Date: 04-Apr-2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+complaints:
+Oedema reduced. Generalised weakness.
+
+Investigations:
+S. potassium: 5.7 mmol/L
+
+Assessment:
+1. CKD stage 3
+2. Hyperkalemia - mild
+3. Hypertension
+
+Rx:
+Tab. Telma 40 mg OD
+T. Sitagliptin 50 mg OD - continue
+Increase Tab. Amlong to 10 mg OD
+Tab. Lasix 20 mg 1-0-0 - continue
+Low potassium diet explained. Repeat electrolytes in 1 week.
+adv: s. electrolytes

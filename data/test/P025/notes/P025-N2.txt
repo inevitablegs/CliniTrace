@@ -1,0 +1,23 @@
+NEPHROLOGY OPD NOTE
+Patient: Anjali Kulkarni (SYNTHETIC)    Age/Sex: 69/F    UHID: CT-99055
+Date: 19-Jun-2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+complaints:
+Oedema reduced. Generalised weakness.
+
+Investigations:
+S. potassium: 5.9 mmol/L
+
+Assessment:
+1. ckd stage 3
+2. Hyperkalemia - mild
+3. HTN
+
+rx:
+Continue Tab. Telmiasrtan 40 mg 1-0-0
+Tab. Sitagliptin 50 mg 1-0-0
+Increase T. Amlong to 10 mg OD
+Tab. Lasix 20 mg once daily - continue
+Low potassium diet explained. Repeat electrolytes in 1 week.
+adv: s. electrolytes

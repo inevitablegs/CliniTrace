@@ -1,0 +1,26 @@
+DISCHARGE SUMMARY
+Patient: Pooja Patil (SYNTHETIC)    Age/Sex: 72/F    UHID: CT-98436
+Date: 10/03/2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Diagnosis:
+1. Acute coronary syndrome - NSTEMI (anterior wall)
+2. coronary artery disease - single vessel (lad)
+3. Type 2 DM
+
+Course in hospital:
+Admitted with retrosternal chest pain for 2 hours. Troponin I was raised. PTCA with stent to LAD done.
+Troponin I: 3.25 ng/mL
+2D Echo: EF 45%, hypokinesia of LAD territory
+No history of CVA or CKD stage 3
+Personal history: Ex-smoker, quit 5 years ago. Alcohol: occasional.
+
+Discharge medications:
+1. Tab. Ecosprin 75 mg 1-0-0 (new)
+2. Add Tab. Clopilet 75 mg 1-0-0
+3. Add T. Atorva 80 mg 0-0-1
+4. Start Tab. Met XL 25 mg OD
+5. Continue Tab. Glycomet 500 mg BD
+6. T. Pantoprazole 40 mg 1-0-0 (new)
+Advised: lipid profile
+Follow up in cardiology OPD after 2 weeks

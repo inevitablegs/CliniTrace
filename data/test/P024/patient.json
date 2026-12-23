@@ -1,0 +1,42 @@
+{
+ "patient_id": "P024",
+ "name": "Vijay Joshi",
+ "age": 52,
+ "sex": "M",
+ "uhid": "CT-25759",
+ "archetype": "asthma",
+ "synthetic": true,
+ "noise": 0.3,
+ "documents": [
+  {
+   "doc_id": "P024-N1",
+   "kind": "note",
+   "title": "OPD Consultation Note",
+   "date": "2026-04-17",
+   "author": "Dr. R. Kale (MD Medicine)",
+   "file": "notes/P024-N1.txt"
+  },
+  {
+   "doc_id": "P024-N2",
+   "kind": "note",
+   "title": "OPD Follow-up Note",
+   "date": "2026-04-23",
+   "author": "Dr. R. Kale (MD Medicine)",
+   "file": "notes/P024-N2.txt"
+  },
+  {
+   "doc_id": "P024-N3",
+   "kind": "note",
+   "title": "OPD Follow-up Note",
+   "date": "2026-05-27",
+   "author": "Dr. R. Kale (MD Medicine)",
+   "file": "notes/P024-N3.txt"
+  },
+  {
+   "doc_id": "P024-LABS",
+   "kind": "csv",
+   "title": "Lab results",
+   "file": "labs.csv"
+  }
+ ]
+}

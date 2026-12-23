@@ -1,0 +1,31 @@
+OPD CONSULTATION NOTE
+Patient: Meena Deshmukh (SYNTHETIC)    Age/Sex: 61/F    UHID: CT-60226
+Date: 23-Apr-2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+Complaints:
+Routine follow-up. Increased thirst for 2 months
+
+History:
+K/C/O Type 2 DM (since 5 yrs), Hypertension (since 1 yrs).
+No h/o TB or Bronchial asthma.
+Family history: Father - CAD.
+Allergies: No known drug allergies
+Personal history: Smoker - 10 cigarettes/day. Alcohol: occasional.
+
+examination:
+BP: 157/98 mmHg, Pulse: 87/min, SpO2: 98% on room air
+
+Investigations:
+HbA1c: 8.7 %
+FBS: 169 mg/dL
+
+Impression:
+1. Type 2 DM - uncontrolled
+2. Hypertension
+
+Rx:
+1. T. Glycomet 500 mg twice daily - continue
+2. t. telma 40 mg od (new)
+Advised: lipid profile, KFT
+Review after 6 weeks with reports

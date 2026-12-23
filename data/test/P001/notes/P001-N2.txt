@@ -1,0 +1,23 @@
+OPD FOLLOW-UP NOTE
+Patient: Anjali Kulkarni (SYNTHETIC)    Age/Sex: 64/F    UHID: CT-99642
+Date: 03/07/2026
+Consultant: Dr. S. Mehta (MD Medicine)
+
+Complaints:
+Came with reports. No fresh complaints.
+
+Examination:
+BP: 132/85 mmHg, Pulse: 74/min, SpO2: 98% on room air
+lipid profile and kft reviewed (see lab report).
+
+Assessment:
+1. T2DM
+2. Hypertension - better controlled
+3. dyslipidemia - new
+
+Rx:
+increase t. metformin to 1000 mg twice daily
+T. Telma 40 mg 1-0-0 - continue
+Add Tab. Atorvastatin 10mg 0-0-1
+counselled on smoking cessation.
+Investigations advised: HbA1c

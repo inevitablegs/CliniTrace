@@ -1,0 +1,18 @@
+OPD FOLLOW-UP NOTE
+Patient: Pooja Deshmukh (SYNTHETIC)    Age/Sex: 43/F    UHID: CT-15722
+Date: 13 Aug 2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+knee pain controlled. gastric symptoms resolved.
+
+Assessment:
+1. Hypothyroidism
+2. OA knee
+3. Gastritis - resolved
+
+Rx:
+1. Tab. Thyronorm 75 mcg OD - continue
+2. Tab. Dolo 650 mg SOS
+3. Continue Tab. Sehlcal 500 mg 1-0-0
+Tab. Pantocid discontinued in view of symptoms resolved

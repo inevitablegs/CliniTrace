@@ -1,0 +1,23 @@
+CARDIOLOGY OPD NOTE
+Patient: Ashok Patil (SYNTHETIC)    Age/Sex: 47/M    UHID: CT-99780
+Date: 01-Sep-2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+Occasional exertional chest tightness.
+
+examination:
+BP: 116/74 mmHg, Pulse: 62/min, SpO2: 98% on room air
+
+Diagnosis:
+1. CAD
+2. Type 2 DM
+
+Rx:
+1. continue tab. ecosprin 75 mg 1-0-0
+2. Continue Tab. Clopilet 75 mg once daily
+3. Tab. Atorva 40 mg at bedtime - continue
+4. Tab. Met XL dose increased to 50 mg 1-0-0
+5. Tab. Metformin 500 mg twice daily - continue
+6. Start Tab. Monotrate 30 mg 1-0-0
+Discontinue Tab. Pnatoprazole due to symptoms settled

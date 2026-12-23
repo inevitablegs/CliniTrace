@@ -1,0 +1,23 @@
+OPD FOLLOW-UP NOTE
+Patient: Anjali Iyer (SYNTHETIC)    Age/Sex: 47/F    UHID: CT-19994
+Date: 12 May 2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+came with reports. no fresh complaints.
+
+Examination:
+BP: 135/84 mmHg, Pulse: 83/min, SpO2: 98% on room air
+Lipid profile and KFT reviewed (see lab report)
+
+Assessment:
+1. T2DM
+2. Hypertension - better controlled
+3. Dyslipidemia - new
+
+Rx:
+Tab. Glycomet dose increased to 1000 mg twice daily
+Tab. Telma 40 mg OD
+Start Tab. Aotrva 10 mg 0-0-1
+Counselled on smoking cessation.
+Adv: HbA1c

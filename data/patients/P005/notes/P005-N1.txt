@@ -1,0 +1,35 @@
+OPD CONSULTATION NOTE
+Patient: Ashok Sharma (SYNTHETIC)    Age/Sex: 49/M    UHID: CT-35410
+Date: 11/03/2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+Pedal oedema for 1 month. Reduced urine output.
+
+History:
+K/C/O T2DM (since 10 yrs), Hypertension (since 10 yrs).
+Past history: Pulmonary TB treated in 2015, completed ATT.
+Allergies: No known drug allergies
+Personal history: Non-smoker. Alcohol: occasional.
+
+Examination:
+BP: 160/91 mmHg, Pulse: 75/min, SpO2: 98% on room air
+
+Investigations:
+S. creatinine: 2.0 mg/dL
+eGFR: 38 mL/min/1.73m2
+HbA1c: 8.0 %
+
+Impression:
+1. CKD stage 3 - diabetic nephropathy
+2. T2DM
+3. Hypertension
+
+Rx:
+Stop Tab. Glycomet in view of eGFR 38
+Tab. Sitagliptin 50 mg OD (new)
+Continue T. Telmisartan 40 mg once daily
+Add Tab. Amlodipine 5 mg 1-0-0
+Start T. Lasix 20 mg OD
+Avoid NSAIDs. Low salt diet.
+Adv: S. electrolytes, fundus examination

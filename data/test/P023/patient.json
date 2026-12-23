@@ -1,0 +1,42 @@
+{
+ "patient_id": "P023",
+ "name": "Pooja Deshmukh",
+ "age": 43,
+ "sex": "F",
+ "uhid": "CT-15722",
+ "archetype": "thyroid_oa",
+ "synthetic": true,
+ "noise": 0.3,
+ "documents": [
+  {
+   "doc_id": "P023-N1",
+   "kind": "note",
+   "title": "OPD Consultation Note",
+   "date": "2026-04-04",
+   "author": "Dr. A. Rao (DM Cardiology)",
+   "file": "notes/P023-N1.txt"
+  },
+  {
+   "doc_id": "P023-N2",
+   "kind": "note",
+   "title": "OPD Follow-up Note",
+   "date": "2026-05-16",
+   "author": "Dr. A. Rao (DM Cardiology)",
+   "file": "notes/P023-N2.txt"
+  },
+  {
+   "doc_id": "P023-N3",
+   "kind": "note",
+   "title": "OPD Follow-up Note",
+   "date": "2026-08-13",
+   "author": "Dr. A. Rao (DM Cardiology)",
+   "file": "notes/P023-N3.txt"
+  },
+  {
+   "doc_id": "P023-LABS",
+   "kind": "csv",
+   "title": "Lab results",
+   "file": "labs.csv"
+  }
+ ]
+}

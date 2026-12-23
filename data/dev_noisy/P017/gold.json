@@ -1,0 +1,579 @@
+{
+ "patient_id": "P017",
+ "facts": [
+  {
+   "type": "allergy",
+   "name": "penicillin",
+   "doc_id": "P017-FHIR",
+   "date": "2025-04-27",
+   "assertion": "present",
+   "attrs": {
+    "reaction": "urticaria"
+   },
+   "line": "AllergyIntolerance: Penicillin"
+  },
+  {
+   "type": "encounter",
+   "name": "discharge_summary",
+   "doc_id": "P017-N1",
+   "date": "2026-06-01",
+   "assertion": "present",
+   "attrs": {
+    "provider": "Dr. A. Rao (DM Cardiology)"
+   },
+   "line": "Date: 01/06/2026"
+  },
+  {
+   "type": "problem",
+   "name": "myocardial infarction",
+   "doc_id": "P017-N1",
+   "date": "2026-06-01",
+   "assertion": "present",
+   "attrs": {},
+   "line": "1. Acute coronary syndrome - NSTEMI (anterior wall)"
+  },
+  {
+   "type": "problem",
+   "name": "coronary artery disease",
+   "doc_id": "P017-N1",
+   "date": "2026-06-01",
+   "assertion": "present",
+   "attrs": {},
+   "line": "2. Coronary artery disease - single vessel (LAD)"
+  },
+  {
+   "type": "problem",
+   "name": "type 2 diabetes mellitus",
+   "doc_id": "P017-N1",
+   "date": "2026-06-01",
+   "assertion": "present",
+   "attrs": {},
+   "line": "3. Type 2 DM"
+  },
+  {
+   "type": "lab",
+   "name": "troponin I",
+   "doc_id": "P017-N1",
+   "date": "2026-06-01",
+   "assertion": "present",
+   "attrs": {
+    "value": "3.28",
+    "unit": "ng/mL"
+   },
+   "line": "Troponin I: 3.28 ng/mL"
+  },
+  {
+   "type": "procedure",
+   "name": "2D echo",
+   "doc_id": "P017-N1",
+   "date": "2026-06-01",
+   "assertion": "present",
+   "attrs": {
+    "result": "EF 45%, hypokinesia of LAD territory"
+   },
+   "line": "2D Echo: EF 45%, hypokinesia of LAD territory"
+  },
+  {
+   "type": "problem",
+   "name": "stroke",
+   "doc_id": "P017-N1",
+   "date": "2026-06-01",
+   "assertion": "negated",
+   "attrs": {},
+   "line": "No history of CVA or CKD stage 3."
+  },
+  {
+   "type": "problem",
+   "name": "chronic kidney disease",
+   "doc_id": "P017-N1",
+   "date": "2026-06-01",
+   "assertion": "negated",
+   "attrs": {},
+   "line": "No history of CVA or CKD stage 3."
+  },
+  {
+   "type": "social",
+   "name": "smoking status",
+   "doc_id": "P017-N1",
+   "date": "2026-06-01",
+   "assertion": "present",
+   "attrs": {
+    "value": "former"
+   },
+   "line": "Personal history: Ex-smoker, quit 5 years ago. Alcohol: occasional."
+  },
+  {
+   "type": "medication",
+   "name": "aspirin",
+   "doc_id": "P017-N1",
+   "date": "2026-06-01",
+   "assertion": "present",
+   "attrs": {
+    "action": "start",
+    "dose": "75",
+    "unit": "mg",
+    "frequency": "OD"
+   },
+   "line": "1. T. Ecosprin 75 mg OD (new)"
+  },
+  {
+   "type": "medication",
+   "name": "clopidogrel",
+   "doc_id": "P017-N1",
+   "date": "2026-06-01",
+   "assertion": "present",
+   "attrs": {
+    "action": "start",
+    "dose": "75",
+    "unit": "mg",
+    "frequency": "OD"
+   },
+   "line": "2. start tab. clopilet 75 mg od"
+  },
+  {
+   "type": "medication",
+   "name": "atorvastatin",
+   "doc_id": "P017-N1",
+   "date": "2026-06-01",
+   "assertion": "present",
+   "attrs": {
+    "action": "start",
+    "dose": "80",
+    "unit": "mg",
+    "frequency": "HS"
+   },
+   "line": "3. Tab. Atorva 80 mg at bedtime (new)"
+  },
+  {
+   "type": "medication",
+   "name": "metoprolol",
+   "doc_id": "P017-N1",
+   "date": "2026-06-01",
+   "assertion": "present",
+   "attrs": {
+    "action": "start",
+    "dose": "25",
+    "unit": "mg",
+    "frequency": "OD"
+   },
+   "line": "4. Add Tab. Metoprolol 25 mg OD"
+  },
+  {
+   "type": "medication",
+   "name": "metformin",
+   "doc_id": "P017-N1",
+   "date": "2026-06-01",
+   "assertion": "present",
+   "attrs": {
+    "action": "continue",
+    "dose": "500",
+    "unit": "mg",
+    "frequency": "BD"
+   },
+   "line": "5. Tab. Glycomet 500 mg BD - continue"
+  },
+  {
+   "type": "medication",
+   "name": "pantoprazole",
+   "doc_id": "P017-N1",
+   "date": "2026-06-01",
+   "assertion": "present",
+   "attrs": {
+    "action": "start",
+    "dose": "40",
+    "unit": "mg",
+    "frequency": "OD"
+   },
+   "line": "6. Add T. Pantocid 40 mg 1-0-0"
+  },
+  {
+   "type": "test_order",
+   "name": "lipid profile",
+   "doc_id": "P017-N1",
+   "date": "2026-06-01",
+   "assertion": "present",
+   "attrs": {},
+   "line": "Advised: lipid profile"
+  },
+  {
+   "type": "encounter",
+   "name": "note",
+   "doc_id": "P017-N2",
+   "date": "2026-06-16",
+   "assertion": "present",
+   "attrs": {
+    "provider": "Dr. A. Rao (DM Cardiology)"
+   },
+   "line": "Date: 16/06/2026"
+  },
+  {
+   "type": "vital",
+   "name": "blood pressure",
+   "doc_id": "P017-N2",
+   "date": "2026-06-16",
+   "assertion": "present",
+   "attrs": {
+    "value": "118/74",
+    "unit": "mmHg"
+   },
+   "line": "BP: 118/74 mmHg, Pulse: 62/min, SpO2: 98% on room air"
+  },
+  {
+   "type": "problem",
+   "name": "coronary artery disease",
+   "doc_id": "P017-N2",
+   "date": "2026-06-16",
+   "assertion": "present",
+   "attrs": {},
+   "line": "1. CAD - post PTCA"
+  },
+  {
+   "type": "problem",
+   "name": "upper respiratory tract infection",
+   "doc_id": "P017-N2",
+   "date": "2026-06-16",
+   "assertion": "present",
+   "attrs": {},
+   "line": "2. URTI"
+  },
+  {
+   "type": "medication",
+   "name": "aspirin",
+   "doc_id": "P017-N2",
+   "date": "2026-06-16",
+   "assertion": "present",
+   "attrs": {
+    "action": "continue",
+    "dose": "75",
+    "unit": "mg",
+    "frequency": "OD"
+   },
+   "line": "T. Ecosprin 75mg 1-0-0 - continue"
+  },
+  {
+   "type": "medication",
+   "name": "clopidogrel",
+   "doc_id": "P017-N2",
+   "date": "2026-06-16",
+   "assertion": "present",
+   "attrs": {
+    "action": "continue",
+    "dose": "75",
+    "unit": "mg",
+    "frequency": "OD"
+   },
+   "line": "Tab. Clopilet 75 mg once daily - continue"
+  },
+  {
+   "type": "medication",
+   "name": "atorvastatin",
+   "doc_id": "P017-N2",
+   "date": "2026-06-16",
+   "assertion": "present",
+   "attrs": {
+    "action": "change",
+    "dose": "40",
+    "unit": "mg",
+    "frequency": "HS"
+   },
+   "line": "Reduce Tab. Atorva to 40 mg at bedtime"
+  },
+  {
+   "type": "medication",
+   "name": "metoprolol",
+   "doc_id": "P017-N2",
+   "date": "2026-06-16",
+   "assertion": "present",
+   "attrs": {
+    "action": "continue",
+    "dose": "25",
+    "unit": "mg",
+    "frequency": "OD"
+   },
+   "line": "Continue Tab. Metoprolol 25 mg 1-0-0"
+  },
+  {
+   "type": "medication",
+   "name": "amoxicillin-clavulanate",
+   "doc_id": "P017-N2",
+   "date": "2026-06-16",
+   "assertion": "present",
+   "attrs": {
+    "action": "start",
+    "dose": "625",
+    "unit": "mg",
+    "frequency": "BD",
+    "duration_days": 5
+   },
+   "line": "Add Tab. Augmentin 625 mg twice daily x 5 days"
+  },
+  {
+   "type": "test_order",
+   "name": "2D echo",
+   "doc_id": "P017-N2",
+   "date": "2026-06-16",
+   "assertion": "present",
+   "attrs": {},
+   "line": "investigations advised: 2d echo"
+  },
+  {
+   "type": "encounter",
+   "name": "note",
+   "doc_id": "P017-N3",
+   "date": "2026-07-31",
+   "assertion": "present",
+   "attrs": {
+    "provider": "Dr. A. Rao (DM Cardiology)"
+   },
+   "line": "Date: 31/07/2026"
+  },
+  {
+   "type": "vital",
+   "name": "blood pressure",
+   "doc_id": "P017-N3",
+   "date": "2026-07-31",
+   "assertion": "present",
+   "attrs": {
+    "value": "124/76",
+    "unit": "mmHg"
+   },
+   "line": "BP: 124/76 mmHg, Pulse: 61/min, SpO2: 98% on room air"
+  },
+  {
+   "type": "problem",
+   "name": "coronary artery disease",
+   "doc_id": "P017-N3",
+   "date": "2026-07-31",
+   "assertion": "present",
+   "attrs": {},
+   "line": "1. CAD"
+  },
+  {
+   "type": "problem",
+   "name": "type 2 diabetes mellitus",
+   "doc_id": "P017-N3",
+   "date": "2026-07-31",
+   "assertion": "present",
+   "attrs": {},
+   "line": "2. Type 2 DM"
+  },
+  {
+   "type": "medication",
+   "name": "aspirin",
+   "doc_id": "P017-N3",
+   "date": "2026-07-31",
+   "assertion": "present",
+   "attrs": {
+    "action": "continue",
+    "dose": "75",
+    "unit": "mg",
+    "frequency": "OD"
+   },
+   "line": "1. Tab. Ecosprin 75 mg 1-0-0 - continue"
+  },
+  {
+   "type": "medication",
+   "name": "clopidogrel",
+   "doc_id": "P017-N3",
+   "date": "2026-07-31",
+   "assertion": "present",
+   "attrs": {
+    "action": "continue",
+    "dose": "75",
+    "unit": "mg",
+    "frequency": "OD"
+   },
+   "line": "2. Continue Tab. Clopilet 75 mg once daily"
+  },
+  {
+   "type": "medication",
+   "name": "atorvastatin",
+   "doc_id": "P017-N3",
+   "date": "2026-07-31",
+   "assertion": "present",
+   "attrs": {
+    "action": "continue",
+    "dose": "40",
+    "unit": "mg",
+    "frequency": "HS"
+   },
+   "line": "3. tab. atorva 40 mg hs"
+  },
+  {
+   "type": "medication",
+   "name": "metoprolol",
+   "doc_id": "P017-N3",
+   "date": "2026-07-31",
+   "assertion": "present",
+   "attrs": {
+    "action": "change",
+    "dose": "50",
+    "unit": "mg",
+    "frequency": "OD"
+   },
+   "line": "4. Increase T. Metoprolol to 50mg 1-0-0"
+  },
+  {
+   "type": "medication",
+   "name": "metformin",
+   "doc_id": "P017-N3",
+   "date": "2026-07-31",
+   "assertion": "present",
+   "attrs": {
+    "action": "continue",
+    "dose": "500",
+    "unit": "mg",
+    "frequency": "BD"
+   },
+   "line": "5. T. Glycomet 500 mg twice daily"
+  },
+  {
+   "type": "medication",
+   "name": "isosorbide mononitrate",
+   "doc_id": "P017-N3",
+   "date": "2026-07-31",
+   "assertion": "present",
+   "attrs": {
+    "action": "start",
+    "dose": "30",
+    "unit": "mg",
+    "frequency": "OD"
+   },
+   "line": "6. Add Tab. Monotrate 30 mg OD"
+  },
+  {
+   "type": "medication",
+   "name": "pantoprazole",
+   "doc_id": "P017-N3",
+   "date": "2026-07-31",
+   "assertion": "present",
+   "attrs": {
+    "action": "stop",
+    "reason": "symptoms settled"
+   },
+   "line": "Discontinue Tab. Pnatocid (symptoms settled)"
+  },
+  {
+   "type": "lab",
+   "name": "LDL cholesterol",
+   "doc_id": "P017-LABS",
+   "date": "2026-06-15",
+   "assertion": "present",
+   "attrs": {
+    "value": "92",
+    "unit": "mg/dL"
+   },
+   "line": "2026-06-15,LDL,92,mg/dL"
+  }
+ ],
+ "expected": {
+  "as_of": "2026-07-31",
+  "medications": {
+   "amoxicillin-clavulanate": {
+    "status": "completed",
+    "dose": "625",
+    "unit": "mg",
+    "frequency": "BD",
+    "stopped_on": null,
+    "reason": ""
+   },
+   "aspirin": {
+    "status": "active",
+    "dose": "75",
+    "unit": "mg",
+    "frequency": "OD",
+    "stopped_on": null,
+    "reason": ""
+   },
+   "atorvastatin": {
+    "status": "active",
+    "dose": "40",
+    "unit": "mg",
+    "frequency": "HS",
+    "stopped_on": null,
+    "reason": ""
+   },
+   "clopidogrel": {
+    "status": "active",
+    "dose": "75",
+    "unit": "mg",
+    "frequency": "OD",
+    "stopped_on": null,
+    "reason": ""
+   },
+   "isosorbide mononitrate": {
+    "status": "active",
+    "dose": "30",
+    "unit": "mg",
+    "frequency": "OD",
+    "stopped_on": null,
+    "reason": ""
+   },
+   "metformin": {
+    "status": "active",
+    "dose": "500",
+    "unit": "mg",
+    "frequency": "BD",
+    "stopped_on": null,
+    "reason": ""
+   },
+   "metoprolol": {
+    "status": "active",
+    "dose": "50",
+    "unit": "mg",
+    "frequency": "OD",
+    "stopped_on": null,
+    "reason": ""
+   },
+   "pantoprazole": {
+    "status": "stopped",
+    "dose": "40",
+    "unit": "mg",
+    "frequency": "OD",
+    "stopped_on": "2026-07-31",
+    "reason": "symptoms settled"
+   }
+  },
+  "active_medications": [
+   "aspirin",
+   "atorvastatin",
+   "clopidogrel",
+   "isosorbide mononitrate",
+   "metformin",
+   "metoprolol"
+  ],
+  "problems": {
+   "coronary artery disease": "active",
+   "myocardial infarction": "active",
+   "type 2 diabetes mellitus": "active",
+   "upper respiratory tract infection": "active"
+  },
+  "active_problems": [
+   "coronary artery disease",
+   "myocardial infarction",
+   "type 2 diabetes mellitus",
+   "upper respiratory tract infection"
+  ],
+  "allergies": {
+   "penicillin": "urticaria"
+  },
+  "allergy_documented": true,
+  "smoking_status": "former",
+  "pending_tests": [
+   "2D echo"
+  ],
+  "missing_info": [],
+  "planted": [
+   {
+    "rule": "allergy_drug_conflict",
+    "subject": "amoxicillin-clavulanate",
+    "text": "Augmentin (penicillin class) prescribed although penicillin allergy is recorded (allergy-conflict alert)"
+   },
+   {
+    "rule": "pending_test",
+    "subject": "2D echo",
+    "text": "Repeat 2D echo ordered, no result (pending-test alert)"
+   }
+  ]
+ }
+}

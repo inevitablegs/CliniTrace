@@ -1,0 +1,31 @@
+OPD CONSULTATION NOTE
+Patient: Mahesh Gupta (SYNTHETIC)    Age/Sex: 54/M    UHID: CT-84682
+Date: 16/05/2026
+Consultant: Dr. R. Kale (MD Medicine)
+
+Complaints:
+Routine follow-up. Increased thirst for 2 months.
+
+History:
+K/C/O Type 2 DM (since 3 yrs), HTN (since 4 yrs).
+No h/o TB or Bronchial asthma.
+Family history: Father - CAD.
+drug allergy: nil known
+Personal history: Smoker - 10 cigarettes/day. Alcohol: occasional.
+
+examination:
+BP: 160/92 mmHg, Pulse: 78/min, SpO2: 98% on room air
+
+Investigations:
+HbA1c: 8.7 %
+FBS: 174 mg/dL
+
+Diagnosis:
+1. Type 2 DM - uncontrolled
+2. HTN
+
+Rx:
+1. continue tab. metformin 500 mg 1-0-1
+2. Add Tab. Telmisartan 40 mg OD
+Advised: lipid profile, KFT
+Review after 6 weeks with reports

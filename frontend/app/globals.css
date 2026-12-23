@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light dark;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+body {
+  font-family: "Inter", "Segoe UI Variable Text", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial,
+    sans-serif;
+  font-feature-settings: "cv11", "ss01";
+  background-color: #f6f8fb;
+  background-image:
+    radial-gradient(60rem 30rem at 0% -10%, rgb(20 184 166 / 0.08), transparent 60%),
+    radial-gradient(50rem 28rem at 100% -5%, rgb(99 102 241 / 0.07), transparent 60%);
+  background-attachment: fixed;
+}
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #020617;
+    background-image:
+      radial-gradient(60rem 30rem at 0% -10%, rgb(20 184 166 / 0.12), transparent 60%),
+      radial-gradient(50rem 28rem at 100% -5%, rgb(99 102 241 / 0.1), transparent 60%);
+  }
+}
+
+/* entrance for cards and panels */
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.rise-in {
+  animation: rise-in 0.35s ease-out both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .rise-in {
+    animation: none;
+  }
+}
+
+/* brief pulse on the cited span when the source viewer jumps to it */
+@keyframes cite-flash {
+  0% {
+    box-shadow: 0 0 0 0 rgb(234 179 8 / 0.9);
+  }
+  100% {
+    box-shadow: 0 0 0 8px rgb(234 179 8 / 0);
+  }
+}
+
+.cite-flash {
+  animation: cite-flash 0.9s ease-out 2;
+}
+
+/* visible keyboard focus everywhere */
+:focus-visible {
+  outline: 2px solid #0f766e;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+@media (prefers-color-scheme: dark) {
+  :focus-visible {
+    outline-color: #2dd4bf;
+  }
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.toast-in {
+  animation: toast-in 0.18s ease-out;
+}

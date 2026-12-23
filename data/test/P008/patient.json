@@ -1,0 +1,42 @@
+{
+ "patient_id": "P008",
+ "name": "Vijay Nair",
+ "age": 57,
+ "sex": "M",
+ "uhid": "CT-44080",
+ "archetype": "thyroid_oa",
+ "synthetic": true,
+ "noise": 0.3,
+ "documents": [
+  {
+   "doc_id": "P008-N1",
+   "kind": "note",
+   "title": "OPD Consultation Note",
+   "date": "2026-06-19",
+   "author": "Dr. S. Mehta (MD Medicine)",
+   "file": "notes/P008-N1.txt"
+  },
+  {
+   "doc_id": "P008-N2",
+   "kind": "note",
+   "title": "OPD Follow-up Note",
+   "date": "2026-08-02",
+   "author": "Dr. S. Mehta (MD Medicine)",
+   "file": "notes/P008-N2.txt"
+  },
+  {
+   "doc_id": "P008-N3",
+   "kind": "note",
+   "title": "OPD Follow-up Note",
+   "date": "2026-10-23",
+   "author": "Dr. S. Mehta (MD Medicine)",
+   "file": "notes/P008-N3.txt"
+  },
+  {
+   "doc_id": "P008-LABS",
+   "kind": "csv",
+   "title": "Lab results",
+   "file": "labs.csv"
+  }
+ ]
+}

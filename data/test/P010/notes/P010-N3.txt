@@ -1,0 +1,23 @@
+NEPHROLOGY OPD NOTE
+Patient: Lata Reddy (SYNTHETIC)    Age/Sex: 53/F    UHID: CT-54899
+Date: 16 Apr 2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+feels better.
+
+examination:
+BP: 136/87 mmHg, Pulse: 73/min, SpO2: 98% on room air
+Potassium improved on repeat (see lab report)
+
+Impression:
+1. ckd stage 3
+2. type 2 dm
+3. Hypertension
+4. Hyperkalemia - resolved
+
+Rx:
+1. Tab. Telma 40 mg once daily
+2. Tab. Istavel 50 mg o.d.
+3. Continue Tab. Amlong 10 mg once daily
+4. T. Lasix 20 mg once daily - continue

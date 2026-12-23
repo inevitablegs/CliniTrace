@@ -1,0 +1,49 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "P012",
+    "name": [
+     {
+      "text": "Pooja Joshi (SYNTHETIC)"
+     }
+    ],
+    "gender": "female"
+   }
+  },
+  {
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "P012-alg1",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "Penicillin"
+    },
+    "recordedDate": "2025-03-26",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "urticaria"
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "Imported from previous hospital record"
+     }
+    ]
+   }
+  }
+ ]
+}

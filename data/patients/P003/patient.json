@@ -1,0 +1,42 @@
+{
+ "patient_id": "P003",
+ "name": "Anil Shinde",
+ "age": 63,
+ "sex": "M",
+ "uhid": "CT-49033",
+ "archetype": "thyroid_oa",
+ "synthetic": true,
+ "noise": 0.0,
+ "documents": [
+  {
+   "doc_id": "P003-N1",
+   "kind": "note",
+   "title": "OPD Consultation Note",
+   "date": "2026-06-23",
+   "author": "Dr. R. Kale (MD Medicine)",
+   "file": "notes/P003-N1.txt"
+  },
+  {
+   "doc_id": "P003-N2",
+   "kind": "note",
+   "title": "OPD Follow-up Note",
+   "date": "2026-08-18",
+   "author": "Dr. R. Kale (MD Medicine)",
+   "file": "notes/P003-N2.txt"
+  },
+  {
+   "doc_id": "P003-N3",
+   "kind": "note",
+   "title": "OPD Follow-up Note",
+   "date": "2026-10-31",
+   "author": "Dr. R. Kale (MD Medicine)",
+   "file": "notes/P003-N3.txt"
+  },
+  {
+   "doc_id": "P003-LABS",
+   "kind": "csv",
+   "title": "Lab results",
+   "file": "labs.csv"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+CARDIOLOGY OPD NOTE
+Patient: Kavita Joshi (SYNTHETIC)    Age/Sex: 46/F    UHID: CT-73656
+Date: 28 May 2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+No chest pain. Mild cough and sore throat for 3 days, low grade fever
+
+examination:
+BP: 126/72 mmHg, Pulse: 69/min, SpO2: 98% on room air
+
+Diagnosis:
+1. CAD - post PTCA
+2. URTI
+
+Rx:
+Continue Tab. Aspirin 75 mg once daily
+continue tab. clopilet 75 mg od
+Reduce Tab. Atorvastatin to 40 mg 0-0-1
+continue tab. met xl 25 mg 1-0-0
+Tab. Augmentin 625 mg BD x 5 days (new)
+Investigations advised: 2D Echo

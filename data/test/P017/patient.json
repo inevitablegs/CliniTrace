@@ -1,0 +1,48 @@
+{
+ "patient_id": "P017",
+ "name": "Rajesh Deshmukh",
+ "age": 71,
+ "sex": "M",
+ "uhid": "CT-89181",
+ "archetype": "cad",
+ "synthetic": true,
+ "noise": 0.3,
+ "documents": [
+  {
+   "doc_id": "P017-N1",
+   "kind": "discharge_summary",
+   "title": "Discharge Summary",
+   "date": "2026-04-01",
+   "author": "Dr. A. Rao (DM Cardiology)",
+   "file": "notes/P017-N1.txt"
+  },
+  {
+   "doc_id": "P017-N2",
+   "kind": "note",
+   "title": "Cardiology OPD Note",
+   "date": "2026-04-21",
+   "author": "Dr. A. Rao (DM Cardiology)",
+   "file": "notes/P017-N2.txt"
+  },
+  {
+   "doc_id": "P017-N3",
+   "kind": "note",
+   "title": "Cardiology OPD Note",
+   "date": "2026-06-11",
+   "author": "Dr. A. Rao (DM Cardiology)",
+   "file": "notes/P017-N3.txt"
+  },
+  {
+   "doc_id": "P017-LABS",
+   "kind": "csv",
+   "title": "Lab results",
+   "file": "labs.csv"
+  },
+  {
+   "doc_id": "P017-FHIR",
+   "kind": "fhir",
+   "title": "Previous hospital record (FHIR)",
+   "file": "fhir_bundle.json"
+  }
+ ]
+}

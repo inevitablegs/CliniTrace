@@ -1,0 +1,23 @@
+NEPHROLOGY OPD NOTE
+Patient: Ashok Iyer (SYNTHETIC)    Age/Sex: 47/M    UHID: CT-69669
+Date: 30/05/2026
+Consultant: Dr. P. Nadkarni (MD Medicine)
+
+Complaints:
+Oedema reduced. Generalised weakness.
+
+Investigations:
+s. potassium: 5.7 mmol/l
+
+assessment:
+1. ckd stage 3
+2. Hyperkalemia - mild
+3. HTN
+
+Rx:
+Tab. Telma 40 mg 1-0-0
+tab. sitagliptin 50 mg 1-0-0
+Increase Tab. Amlodipine to 10mg once daily
+continue tab. furosemide 20 mg 1-0-0
+low potassium diet explained. repeat electrolytes in 1 week.
+Advised: S. electrolytes

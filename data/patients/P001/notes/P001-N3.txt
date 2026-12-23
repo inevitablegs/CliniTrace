@@ -1,0 +1,23 @@
+OPD FOLLOW-UP NOTE
+Patient: Sunita Reddy (SYNTHETIC)    Age/Sex: 60/F    UHID: CT-39318
+Date: 08-Oct-2026
+Consultant: Dr. R. Kale (MD Medicine)
+
+Complaints:
+Mild epigastric discomfort. Did not get HbA1c done.
+
+Examination:
+BP: 132/85 mmHg, Pulse: 77/min, SpO2: 98% on room air
+
+Diagnosis:
+1. Type 2 DM
+2. HTN
+3. Dyslipidemia
+4. Gastritis
+
+Rx:
+1. Tab. Metformin 1000 mg BD - continue
+2. T. Telma 40 mg 1-0-0
+3. Tab. Atorva 10 mg 0-0-1
+4. Start Tab. Pantoprazole 40 mg once daily
+Investigations advised: HbA1c

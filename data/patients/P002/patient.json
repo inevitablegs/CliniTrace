@@ -1,0 +1,48 @@
+{
+ "patient_id": "P002",
+ "name": "Mahesh Reddy",
+ "age": 64,
+ "sex": "M",
+ "uhid": "CT-99434",
+ "archetype": "cad",
+ "synthetic": true,
+ "noise": 0.0,
+ "documents": [
+  {
+   "doc_id": "P002-N1",
+   "kind": "discharge_summary",
+   "title": "Discharge Summary",
+   "date": "2026-06-02",
+   "author": "Dr. A. Rao (DM Cardiology)",
+   "file": "notes/P002-N1.txt"
+  },
+  {
+   "doc_id": "P002-N2",
+   "kind": "note",
+   "title": "Cardiology OPD Note",
+   "date": "2026-06-20",
+   "author": "Dr. A. Rao (DM Cardiology)",
+   "file": "notes/P002-N2.txt"
+  },
+  {
+   "doc_id": "P002-N3",
+   "kind": "note",
+   "title": "Cardiology OPD Note",
+   "date": "2026-08-11",
+   "author": "Dr. A. Rao (DM Cardiology)",
+   "file": "notes/P002-N3.txt"
+  },
+  {
+   "doc_id": "P002-LABS",
+   "kind": "csv",
+   "title": "Lab results",
+   "file": "labs.csv"
+  },
+  {
+   "doc_id": "P002-FHIR",
+   "kind": "fhir",
+   "title": "Previous hospital record (FHIR)",
+   "file": "fhir_bundle.json"
+  }
+ ]
+}

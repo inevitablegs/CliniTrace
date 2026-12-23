@@ -1,0 +1,23 @@
+CARDIOLOGY OPD NOTE
+Patient: Mahesh Reddy (SYNTHETIC)    Age/Sex: 64/M    UHID: CT-99434
+Date: 11/08/2026
+Consultant: Dr. A. Rao (DM Cardiology)
+
+Complaints:
+Occasional exertional chest tightness.
+
+Examination:
+BP: 125/72 mmHg, Pulse: 61/min, SpO2: 98% on room air
+
+Impression:
+1. CAD
+2. T2DM
+
+Rx:
+1. Tab. Aspirin 75 mg 1-0-0
+2. Continue Tab. Clopilet 75 mg OD
+3. Continue Tab. Atorvastatin 40 mg HS
+4. Increase T. Met XL to 50 mg 1-0-0
+5. T. Glycomet 500 mg 1-0-1
+6. Start Tab. Monotrate 30 mg once daily
+Discontinue Tab. Pantoprazole in view of symptoms settled
